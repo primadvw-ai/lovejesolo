@@ -1,0 +1,39 @@
+# Aggiorna eventi, notizie e meteo ogni 8 ore e pubblica le notizie riscritte
+# dalla redazione (4 per esecuzione, fino a 12 al giorno).
+# Se i dati cambiano, fa un commit: Cloudflare Pages ripubblica il sito in automatico.
+name: Aggiorna dati
+
+on:
+  schedule:
+    - cron: '17 */8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run aggregate
+      - name: Riscrivi le notizie della redazione
+        run: node scripts/rewrite-news.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.LOVEJESOLO_KEY }}
+          NEWS_PER_DAY: '12'
+          NEWS_PER_RUN: '4'
+      - run: npm run build
+      - name: Salva i dati aggiornati
+        run: |
+          git config user.name "lovejesolo-bot"
+          git config user.email "bot@lovejesolo.eu"
+          git add src/data/eventi.json src/data/feed.json src/data/meteo.json src/data/avvisi.json src/data/notizie-riscritte.json src/content/articoli
+          git diff --cached --quiet || git commit -m "Dati aggiornati $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push
