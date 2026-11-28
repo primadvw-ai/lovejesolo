@@ -1,0 +1,62 @@
+# Estrae il pacchetto del progetto caricato dal browser, scarica le foto con licenza libera
+# elencate in scripts/foto.tsv (Wikimedia Commons) e salva tutto nel repository.
+# Si può rilanciare a mano (Run workflow) per recuperare le foto mancanti.
+name: Estrai progetto
+
+on:
+  push:
+    paths: ['lovejesolo-upload.zip']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai il pacchetto
+        run: |
+          if [ -f lovejesolo-upload.zip ]; then
+            unzip -o -q lovejesolo-upload.zip -d .
+            git rm -q lovejesolo-upload.zip
+            rm -f .github/workflows/aggiorna-dati.yml
+            git checkout HEAD -- .github
+          fi
+      - name: Scarica le foto (Wikimedia Commons, licenze libere)
+        run: |
+          python3 -m pip install --quiet pillow
+          mkdir -p public/img
+          python3 - <<'PY'
+          import os, time, urllib.request
+          from PIL import Image, ImageOps
+          UA = {'User-Agent': 'Lovenetwork-build/1.0 (https://lovejesolo.eu; info@lovejesolo.eu)'}
+          for line in open('scripts/foto.tsv', encoding='utf-8'):
+              if not line.strip(): continue
+              key, src = line.rstrip('\n').split('\t')
+              out = f'public/img/{key}.jpg'
+              if os.path.exists(out): continue
+              data = None
+              for i in range(5):
+                  try:
+                      data = urllib.request.urlopen(urllib.request.Request(src, headers=UA), timeout=60).read(); break
+                  except Exception as e:
+                      print('retry', key, e); time.sleep(20)
+              if not data: print('MANCA', key); continue
+              open('/tmp/f', 'wb').write(data)
+              im = ImageOps.exif_transpose(Image.open('/tmp/f')).convert('RGB')
+              if im.width > 1920: im = im.resize((1920, round(im.height * 1920 / im.width)), Image.LANCZOS)
+              im.save(out, quality=80, optimize=True, progressive=True); print('ok', key, im.size)
+              time.sleep(3)
+          if os.path.exists('public/img/hero-1.jpg') and not os.path.exists('public/img/og.jpg'):
+              ImageOps.fit(Image.open('public/img/hero-1.jpg'), (1200, 630), Image.LANCZOS).save('public/img/og.jpg', quality=82)
+          PY
+          ls public/img
+      - name: Salva
+        run: |
+          git config user.name "lovejesolo-bot"
+          git config user.email "bot@lovejesolo.eu"
+          git add -A
+          git diff --cached --quiet || git commit -m "Estrai il progetto Lovejesolo e scarica le foto"
+          git push
