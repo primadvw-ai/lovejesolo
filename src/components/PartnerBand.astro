@@ -1,0 +1,20 @@
+---
+import { t, url, type Lang } from '../lib/i18n';
+import { settings } from '../lib/data';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const P = t(lang).partners;
+const partners = (settings.partners as { name: string; url?: string; logo?: string }[]);
+const ext = (u?: string) => !!u && /^https?:/.test(u);
+// i link interni puntano alla pagina partner nella lingua corrente, mantenendo l'ancora
+const link = (u?: string) => !u ? url(lang, 'partner') : ext(u) ? u : url(lang, 'partner') + (u.includes('#') ? '#' + u.split('#')[1] : '');
+const slots = partners.length ? partners : Array.from({ length: 6 }, () => ({ name: P.slot, url: url(lang, 'partner') }));
+---
+<section class="partners wrap">
+  <div class="pband">
+    <div class="plabel"><img src="/img/heart.png" alt="" width="26" height="31" /><div><b>{P.label}</b><small>{P.sub}</small></div></div>
+    <div class="marquee"><div class="mtrack" id="mtrack">
+      {slots.map((p) => <a class:list={['plogo', p.logo && 'has']} href={link(p.url)} target={p.logo && ext(p.url) ? '_blank' : undefined} rel={p.logo && ext(p.url) ? 'sponsored noopener' : undefined}>{p.logo ? <img src={p.logo} alt={p.name} loading="lazy" /> : p.name}</a>)}
+    </div></div>
+  </div>
+</section>

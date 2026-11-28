@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import EvRow from '../components/EvRow.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SPONDE, EV_CATS, WEEKDAYS, type Lang, SEO } from '../lib/i18n';
+import { upcomingEvents, mercati, eventi, fmtDate } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const evs = upcomingEvents();
+const today = new Date().toISOString().slice(0, 10);
+// Raggruppa per giorno di inizio (gli eventi già iniziati vanno su "oggi")
+const groups = new Map<string, typeof evs>();
+for (const e of evs) { const k = e.start < today ? today : e.start; if (!groups.has(k)) groups.set(k, []); groups.get(k)!.push(e); }
+const xmasNow = ((mercati as any).christmas || []).filter((c: any) => c.to >= today && c.from <= new Date(Date.now() + 21 * 864e5).toISOString().slice(0, 10));
+const MKMORE = mercati.markets.length > 0 ? { it: 'Tutti i mercati, giorno per giorno', de: 'Alle Märkte, Tag für Tag', en: 'All markets, day by day' }[lang] : { it: 'Date e orari dei mercatini', de: 'Termine und Öffnungszeiten', en: 'Dates and opening times' }[lang];
+const XM = { it: 'Mercatini di Natale', de: 'Weihnachtsmärkte', en: 'Christmas markets' }[lang];
+const xmFmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString({ it: 'it-IT', de: 'de-DE', en: 'en-GB' }[lang], { day: 'numeric', month: 'short' });
+const days = [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const order = [1, 2, 3, 4, 5, 6, 0];
+const W = WEEKDAYS[lang];
+const ord = (n: string) => (lang === 'it' ? n + 'ª' : lang === 'de' ? n + '.' : n + (n === '1' ? 'st' : n === '2' ? 'nd' : n === '3' ? 'rd' : 'th'));
+const weeksLabel = (w: string) => w === 'alterne' ? (lang === 'it' ? 'settimane alterne' : lang === 'de' ? 'alle zwei Wochen' : 'every other week') : `${w.split(',').map(ord).join(lang === 'it' ? ' e ' : lang === 'de' ? ' und ' : ' and ')} ${lang === 'it' ? 'settimana del mese' : lang === 'de' ? 'Woche im Monat' : 'week of the month'}`;
+const MONTHS: Record<string, Record<Lang, string>> = { apr: { it: 'aprile', de: 'April', en: 'April' }, mag: { it: 'maggio', de: 'Mai', en: 'May' }, nov: { it: 'novembre', de: 'November', en: 'November' }, dic: { it: 'dicembre', de: 'Dezember', en: 'December' } };
+const seasonLabel = (s: string) => { const [a, b] = s.split('-'); return `${MONTHS[a]?.[lang] ?? a} → ${MONTHS[b]?.[lang] ?? b}`; };
+const typeLabel = (m: any) => [m.type === 'agricolo' ? T.events.farmers : '', m.type === 'serale' ? T.events.evening : '', m.weeks ? weeksLabel(m.weeks) : '', m.season ? seasonLabel(m.season) : ''].filter(Boolean).join(' · ');
+const updated = eventi.updated ? new Date(eventi.updated).toLocaleString(lang, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' }) : '';
+const evDesc = (e: any) => { const where = [...new Set([e.place, e.town].filter(Boolean))].join(', '); return { it: `${e.title}: ${where}, Veneto. Fonte: ${e.sourceName}.`, de: `${e.title}: ${where}, Venetien. Quelle: ${e.sourceName}.`, en: `${e.title}: ${where}, Veneto. Source: ${e.sourceName}.` }[lang]; };
+const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: evs.slice(0, 30).map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Event', name: e.title, description: evDesc(e), startDate: e.start, endDate: e.end, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', image: ['https://lovejesolo.eu/img/og.jpg'], location: { '@type': 'Place', name: e.place || e.town, address: { '@type': 'PostalAddress', addressLocality: e.town, addressCountry: 'IT' } }, organizer: { '@type': 'Organization', name: e.sourceName, url: e.url }, url: e.url } })) };
+---
+<Base lang={lang} title={SEO.eventi[lang].t} description={SEO.eventi[lang].d} alternates={alternates} current="eventi" jsonld={itemList}>
+  <PageHead eyebrow={T.events.eyebrow} title={T.events.title} intro={T.events.listIntro} crumbs={[['Lovejesolo', url(lang)], [T.nav.eventi, '']]} />
+  <div class="wrap">
+    <div class="toolbar">
+      <label class="sr" for="f-sponda">{T.events.allSponde}</label>
+      <select class="select" id="f-sponda"><option value="">{T.events.allSponde}</option>{Object.entries(SPONDE).filter(([k]) => k !== 'entroterra').map(([k, v]) => <option value={k}>{v[lang]}</option>)}</select>
+      <label class="sr" for="f-cat">{T.events.allCats}</label>
+      <select class="select" id="f-cat"><option value="">{T.events.allCats}</option>{Object.entries(EV_CATS).map(([k, v]) => <option value={k}>{v[lang]}</option>)}</select>
+      {updated && <span class="note"><span class="live" style="font-size:13px"><i></i>{T.news.live}: {updated}</span></span>}
+    </div>
+    <div class="evlayout">
+      <div>
+        <div class="evlist" id="evlist">
+          {days.map(([day, list]) => (
+            <section class="evday">
+              <h3>{day === today ? T.events.today : fmtDate(day, lang, { weekday: 'long', day: 'numeric', month: 'long' })}<small>{list.length}</small></h3>
+              {list.map((e) => <EvRow lang={lang} ev={e} />)}
+            </section>
+          ))}
+        </div>
+        <p class="empty" id="evempty" hidden>{T.events.empty}</p>
+        <p class="verify">{T.events.verify}</p>
+      </div>
+      {(mercati.markets.length > 0 || xmasNow.length > 0) && <aside class="markets" id="mercati">
+        {xmasNow.length > 0 && <div class="xm-side"><h2>{XM}</h2>{xmasNow.map((c: any) => <a class="xrow" style="display:flex;flex-direction:column;gap:3px;padding:12px 0;border-bottom:1px solid var(--filo)" href={url(lang, 'mercati', undefined, 'natale')}><b>{c.town}</b><span>{c.name}</span><em>{xmFmt(c.from)} → {xmFmt(c.to)}</em></a>)}</div>}
+        {mercati.markets.length > 0 && <h2>{T.events.markets}</h2>}
+        {mercati.markets.length > 0 && <p>{T.events.marketsIntro}</p>}
+        {mercati.markets.length > 0 && <div class="mdays" role="group" aria-label={T.events.markets}>
+          {order.map((d) => <button type="button" data-day={String(d)} aria-pressed="false">{W[d].slice(0, 3)}</button>)}
+        </div>}
+        <div class="mlist">
+          {mercati.markets.map((m: any) => (
+            <div class="mrow" data-day={String(m.day)}>
+              <b>{m.town}</b>
+              <span>{m.where} · {SPONDE[m.sponda as keyof typeof SPONDE][lang]}</span>
+              {typeLabel(m) && <em>{typeLabel(m)}</em>}
+            </div>
+          ))}
+        </div>
+        <a class="more" href={url(lang, 'mercati')}>{MKMORE}<svg class="ico"><use href="#i-arrow" /></svg></a>
+        <p>{lang === 'it' ? 'Elenco aggiornato a novembre 2026. Festività e meteo possono far saltare o spostare i mercati.' : lang === 'de' ? 'Stand November 2026. Feiertage und Wetter können Märkte verschieben oder ausfallen lassen.' : 'List as of November 2026. Holidays and weather can move or cancel markets.'}</p>
+      </aside>}
+    </div>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

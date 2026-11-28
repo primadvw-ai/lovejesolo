@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Jesolo",
+   "img": "/img/hero-2.jpg",
+   "cat": "spiagge",
+   "place": "Jesolo",
+   "t": {
+    "it": "Jesolo, tour e attività",
+    "de": "Jesolo, Touren und Aktivitäten",
+    "en": "Jesolo, tours and activities"
+   },
+   "s": {
+    "it": "Escursioni, barche e biglietti",
+    "de": "Ausflüge, Boote und Tickets",
+    "en": "Excursions, boats and tickets"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Venezia da Jesolo",
+   "img": "/img/xp-venezia.jpg",
+   "cat": "barca",
+   "place": "Venezia",
+   "t": {
+    "it": "Gita a Venezia",
+    "de": "Ausflug nach Venedig",
+    "en": "Day trip to Venice"
+   },
+   "s": {
+    "it": "In barca o in pullman da Jesolo",
+    "de": "Mit Boot oder Bus ab Jesolo",
+    "en": "By boat or coach from Jesolo"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Burano Murano",
+   "img": "/img/gyg-burano.jpg",
+   "cat": "barca",
+   "place": "Burano",
+   "t": {
+    "it": "Burano, Murano e Torcello",
+    "de": "Burano, Murano und Torcello",
+    "en": "Burano, Murano and Torcello"
+   },
+   "s": {
+    "it": "Le isole della laguna in barca",
+    "de": "Die Laguneninseln mit dem Boot",
+    "en": "The lagoon islands by boat"
+   },
+   "dur": {
+    "it": "4-8 ore",
+    "de": "4-8 Stunden",
+    "en": "4-8 hours"
+   }
+  },
+  {
+   "q": "Valdobbiadene Prosecco",
+   "img": "/img/gyg-prosecco.jpg",
+   "cat": "gusto",
+   "place": "Valdobbiadene",
+   "t": {
+    "it": "Le colline del Prosecco",
+    "de": "Die Prosecco-Hügel",
+    "en": "The Prosecco hills"
+   },
+   "s": {
+    "it": "Degustazioni e tour in cantina",
+    "de": "Weinproben und Kellertouren",
+    "en": "Tastings and winery tours"
+   },
+   "dur": {
+    "it": "4-8 ore",
+    "de": "4-8 Stunden",
+    "en": "4-8 hours"
+   }
+  }
+ ],
+ "places": {
+  "jesolo-lido": "Jesolo",
+  "jesolo-pineta": "Jesolo",
+  "jesolo-paese": "Jesolo",
+  "cavallino-treporti": "Cavallino-Treporti",
+  "eraclea-mare": "Eraclea"
+ }
+}

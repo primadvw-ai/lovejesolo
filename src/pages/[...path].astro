@@ -1,0 +1,57 @@
+---
+/**
+ * Router unico: genera tutte le pagine nelle tre lingue.
+ * Italiano senza prefisso (/esperienze/...), tedesco /de/erlebnisse/..., inglese /en/experiences/...
+ */
+import Home from '../views/Home.astro';
+import Experiences from '../views/Experiences.astro';
+import Experience from '../views/Experience.astro';
+import News from '../views/News.astro';
+import Article from '../views/Article.astro';
+import Events from '../views/Events.astro';
+import Markets from '../views/Markets.astro';
+import Places from '../views/Places.astro';
+import Place from '../views/Place.astro';
+import Partner from '../views/Partner.astro';
+import Simple from '../views/Simple.astro';
+import Credits from '../views/Credits.astro';
+import Directory from '../views/Directory.astro';
+import DirectoryItem from '../views/DirectoryItem.astro';
+import { DIR } from '../lib/directory';
+import { LANGS, url, t, type Lang, type Section } from '../lib/i18n';
+import { getExperiences, getArticles, getPlaces } from '../lib/data';
+
+export async function getStaticPaths() {
+  const paths: any[] = [];
+  const strip = (u: string) => u.replace(/^\/|\/$/g, '') || undefined;
+  const alt = (section?: Section, slug?: string) => Object.fromEntries(LANGS.map((l) => [l, url(l, section, slug)])) as Record<Lang, string>;
+  for (const lang of LANGS) {
+    paths.push({ params: { path: strip(url(lang)) }, props: { view: 'home', lang, alternates: alt() } });
+    for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'partner', 'chi', 'privacy', 'crediti'] as Section[]) {
+      paths.push({ params: { path: strip(url(lang, s)) }, props: { view: s, lang, alternates: alt(s) } });
+    }
+    for (const xp of await getExperiences(lang)) paths.push({ params: { path: strip(url(lang, 'esperienze', xp.slug)) }, props: { view: 'xp', lang, entry: xp, alternates: alt('esperienze', xp.slug) } });
+    for (const a of await getArticles(lang)) paths.push({ params: { path: strip(url(lang, 'notizie', a.slug)) }, props: { view: 'article', lang, entry: a, alternates: alt('notizie', a.slug) } });
+    for (const p of await getPlaces(lang)) paths.push({ params: { path: strip(url(lang, 'localita', p.slug)) }, props: { view: 'place', lang, entry: p, alternates: alt('localita', p.slug) } });
+  }
+  return paths;
+}
+
+const { view, lang, entry, alternates, d } = Astro.props as { view: string; lang: Lang; entry?: any; d?: any; alternates: Record<Lang, string> };
+const T = t(lang);
+---
+{view === 'home' && <Home lang={lang} alternates={alternates} />}
+{view === 'esperienze' && <Experiences lang={lang} alternates={alternates} />}
+{view === 'xp' && <Experience lang={lang} xp={entry} alternates={alternates} />}
+{view === 'notizie' && <News lang={lang} alternates={alternates} />}
+{view === 'article' && <Article lang={lang} a={entry} alternates={alternates} />}
+{view === 'eventi' && <Events lang={lang} alternates={alternates} />}
+{view === 'mercati' && <Markets lang={lang} alternates={alternates} />}
+{view === 'localita' && <Places lang={lang} alternates={alternates} />}
+{view === 'place' && <Place lang={lang} p={entry} alternates={alternates} />}
+{view === 'partner' && <Partner lang={lang} alternates={alternates} />}
+{view === 'chi' && <Simple lang={lang} alternates={alternates} title={T.about.title} body={T.about.body} />}
+{view === 'privacy' && <Simple lang={lang} alternates={alternates} title={T.privacy.title} body={T.privacy.body} />}
+{(view === 'wedding' || view === 'nightlife') && <Directory lang={lang} d={view} alternates={alternates} />}
+{view === 'diritem' && <DirectoryItem lang={lang} d={d} i={entry} alternates={alternates} />}
+{view === 'crediti' && <Credits lang={lang} alternates={alternates} />}

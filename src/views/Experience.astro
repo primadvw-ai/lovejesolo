@@ -1,0 +1,172 @@
+---
+import Base from '../layouts/Base.astro';
+import XCard from '../components/XCard.astro';
+import { t, url, XP_CATS, SPONDE, LANGS, type Lang } from '../lib/i18n';
+import { getExperiences } from '../lib/data';
+import { render } from 'astro:content';
+import { abs, crumbs } from '../lib/seo';
+interface Props { lang: Lang; xp: any; alternates: Record<Lang, string> }
+const { lang, xp, alternates } = Astro.props;
+const T = t(lang);
+const d = xp.data;
+const { Content } = await render(xp);
+const cat = XP_CATS[d.category as keyof typeof XP_CATS][lang];
+const others = (await getExperiences(lang)).filter((x) => x.slug !== xp.slug).slice(0, 3);
+const addr = { '@type': 'PostalAddress', addressLocality: d.place, addressRegion: 'UD', addressCountry: 'IT' };
+const main = d.category === 'soggiorni'
+  ? { '@context': 'https://schema.org', '@type': 'Hotel', name: d.partner, description: d.summary, image: abs(d.image), address: addr, ...(d.partnerUrl ? { url: d.partnerUrl } : {}) }
+  : { '@context': 'https://schema.org', '@type': 'TouristTrip', name: d.title, description: d.summary, image: abs(d.image), touristType: cat, itinerary: { '@type': 'Place', name: d.place, address: addr },
+      provider: { '@type': d.category === 'gusto' ? 'FoodEstablishment' : d.category === 'sport' ? 'SportsActivityLocation' : 'LocalBusiness', name: d.partner, address: addr, ...(d.partnerUrl ? { url: d.partnerUrl } : {}) },
+      ...(d.priceFrom && !d.comingSoon && !d.example ? { offers: { '@type': 'Offer', price: d.priceFrom, priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: abs(alternates[lang]) } } : {}) };
+const jsonld = [main, crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name: T.nav.esperienze, url: url(lang, 'esperienze') }, { name: d.title, url: alternates[lang] }])];
+const formName = 'richiesta-esperienza';
+const premium = d.sponsored && (d.highlights?.length ?? 0) > 0;
+const G = d.gallery ?? [];
+const C = d.contacts ?? {};
+const L = (o: Record<string, string>) => o[lang];
+const waHref = C.whatsapp ? `https://wa.me/${C.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(L({ it: 'Buongiorno, vi scrivo da Lovejesolo per avere informazioni.', de: 'Guten Tag, ich schreibe über Lovejesolo und hätte gern Informationen.', en: 'Hello, I found you on Lovejesolo and would like some information.' }))}` : '';
+const telHref = C.phone ? `tel:${C.phone.replace(/[^\d+]/g, '')}` : '';
+---
+<Base lang={lang} title={d.title} description={d.summary} image={d.image} alternates={alternates} current="esperienze" jsonld={jsonld} noindex={d.example}>
+  {premium ? (
+  <>
+  <div class="phero">
+    <figure class="ph-main"><img src={d.image} alt={`${d.title}, ${d.place}`} width="1500" height="1000" fetchpriority="high" /></figure>
+    {G.slice(1, 3).map((g) => <figure class="ph-side"><img src={g.src} alt={g.alt} loading="eager" /></figure>)}
+    <span class="ph-pill"><img src="/img/heart.png" alt="" width="16" height="19" />{L({ it: 'Consigliato da Lovejesolo', de: 'Empfohlen von Lovejesolo', en: 'Recommended by Lovejesolo' })}</span>
+    {G.length > 3 && <a class="ph-all" href="#galleria">{L({ it: `Tutte le foto (${G.length})`, de: `Alle Fotos (${G.length})`, en: `All photos (${G.length})` })}</a>}
+  </div>
+  <header class="phead wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, 'esperienze')}>{T.nav.esperienze}</a><span aria-hidden="true">/</span><span>{cat}</span></nav>
+    <span class="tag">{cat} · {T.xp.sponsoredNote}</span>
+    <h1>{d.title}</h1>
+    <p class="lead-text">{d.summary}</p>
+    <ul class="pfacts">
+      <li><span>{T.xp.duration}</span><b>{d.duration}</b></li>
+      <li><span>{T.xp.where}</span><b>{d.place}</b></li>
+      <li><span>{T.places.eyebrow}</span><b>{SPONDE[d.sponda as keyof typeof SPONDE][lang]}</b></li>
+      <li><span>{T.xp.partner}</span><b>{d.partner}</b></li>
+    </ul>
+  </header>
+  <section class="pacts wrap" aria-label={L({ it: 'Le attività', de: 'Die Aktivitäten', en: 'Activities' })}>
+    {d.highlights!.map((h) => (
+      <article class="pact">
+        <div class="pact-img"><img src={h.image} alt={h.title} loading="lazy" /></div>
+        <div class="pact-b"><h2>{h.title}</h2><p>{h.text}</p></div>
+      </article>
+    ))}
+  </section>
+  <div class="detail wrap pdetail">
+    <article class="detail-main">
+      <div class="prose"><Content /></div>
+      {d.perks && d.perks.length > 0 && (
+        <ul class="pperks">{d.perks.map((k) => <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" /></svg><div><b>{k.title}</b><span>{k.text}</span></div></li>)}</ul>
+      )}
+    </article>
+    <aside class="aside pcontact" id="prenota">
+      <span class="tag">{L({ it: 'Informazioni e preventivi', de: 'Infos und Angebote', en: 'Information and quotes' })}</span>
+      <h2>{d.cta?.title ?? L({ it: `Contatta ${d.partner}`, de: `${d.partner} kontaktieren`, en: `Contact ${d.partner}` })}</h2>
+      <p>{d.cta?.text ?? L({ it: 'Per disponibilità, informazioni e preventivi rispondono direttamente loro.', de: 'Für Verfügbarkeit, Infos und Angebote antworten sie direkt.', en: 'They reply directly about availability, information and quotes.' })}</p>
+      {d.bookingUrl && !waHref && <a class="btn btn-primary" href={d.bookingUrl} target="_blank" rel="noopener">{T.xp.bookNow}</a>}
+      {waHref && <a class="btn btn-wa" href={waHref} target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" /><path d="M9 8.6c.2 2.9 2.6 5.6 5.6 6l1-1.2-1.7-.9-.8.8c-1.2-.5-2.1-1.4-2.6-2.6l.8-.8-.9-1.7z" /></svg>WhatsApp</a>}
+      {telHref && <a class="btn btn-ghost" href={telHref}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.6 4.2-2 1.3a11 11 0 0 0 5.4 5.4l1.3-2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>{C.phone}</a>}
+      {C.email && <a class="pmail" href={`mailto:${C.email}`}>{C.email}</a>}
+      {d.partnerUrl && <a class="pmail" href={d.partnerUrl} target="_blank" rel="noopener">{L({ it: 'Sito ufficiale', de: 'Offizielle Website', en: 'Official website' })} →</a>}
+      <small class="pnote">{L({ it: 'Contatto diretto, senza intermediari.', de: 'Direkter Kontakt, ohne Vermittler.', en: 'Direct contact, no middlemen.' })}</small>
+    </aside>
+  </div>
+  {G.length > 0 && (
+    <section class="pgal wrap" id="galleria">
+      <h2>{L({ it: 'Foto', de: 'Fotos', en: 'Photos' })}</h2>
+      <div class="pgal-grid">{G.map((g, i) => <a class:list={['pg', i % 5 === 0 && 'w']} href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g.alt} loading="lazy" /></a>)}</div>
+    </section>
+  )}
+  {(waHref || telHref || d.bookingUrl) && (
+    <section class="pband">
+      <div class="wrap pband-in">
+        <div><span class="eyebrow">{d.partner}</span><h2>{d.cta?.band ?? L({ it: 'Vuoi saperne di più?', de: 'Mehr erfahren?', en: 'Want to know more?' })}</h2></div>
+        <div class="pband-cta">
+          {d.bookingUrl && !waHref && <a class="btn btn-light" href={d.bookingUrl} target="_blank" rel="noopener">{T.xp.bookNow}</a>}
+          {waHref && <a class="btn btn-wa" href={waHref} target="_blank" rel="noopener">WhatsApp</a>}
+          {telHref && <a class="btn btn-light" href={telHref}>{C.phone}</a>}
+        </div>
+      </div>
+    </section>
+  )}
+  {(waHref || telHref) && (
+    <div class="pmbar">
+      {waHref && <a class="btn btn-wa" href={waHref} target="_blank" rel="noopener">WhatsApp</a>}
+      {telHref && <a class="btn btn-ghost" href={telHref}>{L({ it: 'Chiama', de: 'Anrufen', en: 'Call' })}</a>}
+    </div>
+  )}
+  </>
+  ) : (
+  <>
+  <div class="dhero"><img src={d.image} alt={`${d.title}, ${d.place}`} width="1280" height="720" fetchpriority="high" /></div>
+  <div class="detail wrap">
+    <article class="detail-main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, 'esperienze')}>{T.nav.esperienze}</a><span aria-hidden="true">/</span><span>{cat}</span></nav>
+      <span class="tag">{cat}{d.sponsored && <> · {T.xp.sponsoredNote}</>}{d.example && <> · {T.xp.example}</>}</span>
+      <h1>{d.title}</h1>
+      <p class="lead-text">{d.summary}</p>
+      <div class="facts">
+        <div><span>{d.category === 'soggiorni' ? { it: 'Categoria', de: 'Kategorie', en: 'Category' }[lang] : T.xp.duration}</span><b>{d.duration}</b></div>
+        <div><span>{T.xp.where}</span><b>{d.place}</b></div>
+        <div><span>{T.places.eyebrow}</span><b>{SPONDE[d.sponda as keyof typeof SPONDE][lang]}</b></div>
+        <div><span>{T.xp.partner}</span><b>{d.partner}</b></div>
+      </div>
+      <div class="prose"><Content /></div>
+    </article>
+    <aside class="aside" id="prenota">
+      {!d.comingSoon && d.priceFrom != null && <div class="price">{T.xp.from} <strong>{d.priceFrom} €</strong></div>}
+      {d.comingSoon ? (
+        <>
+          <h2 style="font-size:24px">{T.xp.soon}</h2>
+          <p>{T.xp.soonText}</p>
+          <button class="btn btn-primary" type="button" disabled aria-disabled="true">{T.xp.bookNow} · {T.xp.soon}</button>
+          {d.partnerUrl && <a class="btn btn-ghost" href={d.partnerUrl} target="_blank" rel="noopener">{T.xp.visitSite}</a>}
+        </>
+      ) : d.bookingUrl ? (
+        <>
+          <a class="btn btn-primary" href={d.bookingUrl} target="_blank" rel="noopener">{(d.bookingUrl || '').includes('getyourguide') ? { it: 'Prenota ora', de: 'Jetzt buchen', en: 'Book now' }[lang] : T.xp.bookNow}</a>
+          {(d.bookingUrl || '').includes('getyourguide') ? (
+            <>
+              <p>{{ it: 'Biglietti e prenotazioni su GetYourGuide. Orari e informazioni sul sito ufficiale.', de: 'Tickets und Buchung über GetYourGuide. Öffnungszeiten und Infos auf der offiziellen Website.', en: 'Tickets and bookings on GetYourGuide. Hours and information on the official website.' }[lang]}</p>
+              {d.partnerUrl && <a class="btn btn-ghost" href={d.partnerUrl} target="_blank" rel="noopener">{{ it: 'Visita il sito ufficiale', de: 'Zur offiziellen Website', en: 'Visit the official website' }[lang]}</a>}
+            </>
+          ) : (
+            <p>{{ it: `Orari, biglietti e prenotazioni sul sito di ${d.partner}.`, de: `Öffnungszeiten, Tickets und Buchung auf der Website von ${d.partner}.`, en: `Hours, tickets and bookings on the ${d.partner} website.` }[lang]}</p>
+          )}
+        </>
+      ) : (
+        <>
+          <h2 style="font-size:24px">{T.xp.request}</h2>
+          <p>{T.xp.requestText}</p>
+          <form class="fields" name={formName} method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-ajax data-ok={T.xp.sent} data-invalid={T.newsletter.invalid}>
+            <input type="hidden" name="form-name" value={formName} />
+            <input type="hidden" name="esperienza" value={d.title} />
+            <input type="hidden" name="lingua" value={lang} />
+            <p hidden><label>Non compilare <input name="bot-field" /></label></p>
+            <label class="field-l" for="r-name">{T.xp.name}<input id="r-name" name="nome" required autocomplete="name" /></label>
+            <label class="field-l" for="r-email">{T.xp.email}<input id="r-email" name="email" type="email" required autocomplete="email" /></label>
+            <div class="row">
+              <label class="field-l" for="r-date">{T.xp.date}<input id="r-date" name="data" type="date" required /></label>
+              <label class="field-l" for="r-people">{T.xp.people}<input id="r-people" name="persone" type="number" min="1" max="30" value="2" required /></label>
+            </div>
+            <label class="field-l" for="r-msg">{T.xp.message}<textarea id="r-msg" name="messaggio"></textarea></label>
+            <button class="btn btn-primary" type="submit">{T.xp.send}</button>
+            <small class="note" data-msg></small>
+          </form>
+        </>
+      )}
+    </aside>
+  </div>
+  </>
+  )}
+  {others.length > 0 && (
+    <section class="related wrap">
+      <h2>{T.xp.others}</h2>
+      <div class="xgrid" style="padding-bottom:0">{others.map((x) => <XCard lang={lang} xp={x} />)}</div>
+    </section>
+  )}
+</Base>

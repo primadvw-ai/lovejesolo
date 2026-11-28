@@ -1,0 +1,182 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SPONDE, WEEKDAYS, SEO, type Lang } from '../lib/i18n';
+import { mercati, getPlaces, townMatch } from '../lib/data';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const W = WEEKDAYS[lang];
+const M: any = mercati;
+const P = M.page;
+const order = [1, 2, 3, 4, 5, 6, 0];
+const L = (o: Record<Lang, string>) => o?.[lang] ?? '';
+const loc = { it: 'it-IT', de: 'de-DE', en: 'en-GB' }[lang];
+const ord = (n: string) => (lang === 'it' ? n + 'ª' : lang === 'de' ? n + '.' : n + (n === '1' ? 'st' : n === '2' ? 'nd' : n === '3' ? 'rd' : 'th'));
+const weeksLabel = (w: string) => w === 'alterne' ? L({ it: 'settimane alterne', de: 'alle zwei Wochen', en: 'every other week' }) : `${w.split(',').map(ord).join(L({ it: ' e ', de: ' und ', en: ' and ' }))} ${L({ it: 'settimana del mese', de: 'Woche im Monat', en: 'week of the month' })}`;
+const MON: Record<string, number> = { gen: 1, feb: 2, mar: 3, apr: 4, mag: 5, giu: 6, lug: 7, ago: 8, set: 9, ott: 10, nov: 11, dic: 12 };
+const monthName = (m: string) => new Date(2027, MON[m] - 1, 15).toLocaleDateString(loc, { month: 'long' });
+const TYPES: Record<string, Record<Lang, string>> = {
+  agricolo: { it: 'Mercato contadino, km zero', de: 'Bauernmarkt, regional', en: "Farmers' market, local produce" },
+  alimentare: { it: 'Frutta, verdura, formaggi e alimentari', de: 'Obst, Gemüse, Käse und Lebensmittel', en: 'Fruit, vegetables, cheese and deli' },
+  serale: { it: 'Mercatino serale', de: 'Abendmarkt', en: 'Evening market' },
+  artigianato: { it: 'Artigianato e creatività', de: 'Kunsthandwerk', en: 'Handmade and crafts' },
+};
+const seasonLabel = (s: string) => { const [a, b] = s.split('-'); return `${L({ it: 'da', de: 'von', en: 'from' })} ${monthName(a)} ${L({ it: 'a', de: 'bis', en: 'to' })} ${monthName(b)}`; };
+const typeLabel = (m: any) => [TYPES[m.type]?.[lang] ?? '', m.hours ? m.hours.replace('-', ' - ') : '', m.weeks ? weeksLabel(m.weeks) : '', m.season ? seasonLabel(m.season) : ''].filter(Boolean).join(' · ');
+const seasonAttr = (s?: string | null) => { if (!s) return undefined; const [a, b] = s.split('-'); return `${MON[a]}-${MON[b]}`; };
+const places = await getPlaces(lang);
+const placeFor = (town: string) => places.find((p) => p.data.towns.length === 1 && townMatch(town, p.data.towns[0].toLowerCase()));
+const sponde = Object.keys(SPONDE).filter((s) => (M.markets || []).some((m: any) => m.sponda === s));
+const byDay = order.map((d) => ({ d, list: (M.markets || []).filter((m: any) => m.day === d).sort((a: any, b: any) => a.town.localeCompare(b.town)) })).filter((x) => x.list.length);
+
+// Mercatini di Natale ancora in corso o in arrivo (la pagina si ricostruisce più volte al giorno)
+const today = new Date().toISOString().slice(0, 10);
+const xmas = (M.christmas || []).filter((c: any) => c.to >= today).sort((a: any, b: any) => (a.away ? 1 : 0) - (b.away ? 1 : 0) || a.from.localeCompare(b.from));
+const fmt = (d: string, y = false) => new Date(d + 'T12:00:00').toLocaleDateString(loc, { day: 'numeric', month: 'long', ...(y ? { year: 'numeric' } : {}) });
+const range = (c: any) => `${fmt(c.from, c.from.slice(0, 4) !== c.to.slice(0, 4))} → ${fmt(c.to, true)}`;
+const isOpen = (c: any) => c.from <= today && (!c.dates || c.dates.includes(today));
+
+const jsonld = [
+  crumbs([{ name: P.brand, url: url(lang) }, { name: T.nav.mercati, url: alternates[lang] }]),
+  ...xmas.map((c: any) => ({
+    '@context': 'https://schema.org', '@type': 'Event', name: c.name, startDate: c.from, endDate: c.to,
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
+    location: { '@type': 'Place', name: c.where, address: { '@type': 'PostalAddress', addressLocality: c.town, addressCountry: 'IT' } },
+    description: L(c.text), url: c.url, isAccessibleForFree: true,
+  })),
+];
+const LB = {
+  open: L({ it: 'Aperto oggi', de: 'Heute geöffnet', en: 'Open today' }),
+  xmas: L({ it: 'Mercatini di Natale', de: 'Weihnachtsmärkte', en: 'Christmas markets' }),
+  natale: L({ it: 'Natale', de: 'Weihnachten', en: 'Christmas' }),
+  prog: L({ it: 'Programma ufficiale', de: 'Offizielles Programm', en: 'Official programme' }),
+  weekly: L({ it: 'I mercati settimanali, giorno per giorno', de: 'Die Wochenmärkte, Tag für Tag', en: 'Weekly markets, day by day' }),
+  tomorrow: L({ it: 'Domani', de: 'Morgen', en: 'Tomorrow' }),
+  eyebrow: L({ it: 'Mercati e mercatini', de: 'Märkte', en: 'Markets' }),
+};
+const anchors = [xmas.length && ['natale', L({ it: 'Mercatini di Natale', de: 'Weihnachtsmärkte', en: 'Christmas markets' })], byDay.length && ['settimanali', T.events.markets]].filter(Boolean) as [string, string][];
+---
+<Base lang={lang} title={SEO.mercati[lang].t} description={SEO.mercati[lang].d} alternates={alternates} current="mercati" jsonld={jsonld}>
+  <PageHead eyebrow={LB.eyebrow} title={L(P.title)} intro={L(P.intro)} crumbs={[[P.brand, url(lang)], [T.nav.mercati, '']]}>
+    {anchors.length > 1 && <nav class="mk-jump" aria-label={T.nav.mercati}>{anchors.map(([id, label]) => <a class="chip" href={`#${id}`}>{label}</a>)}</nav>}
+  </PageHead>
+  <div class="wrap mk-page">
+    {xmas.length > 0 && (
+      <section class="xm" id="natale">
+        <div class="xm-head">
+          <div class="eyebrow">{LB.natale}</div>
+          <h2>{LB.xmas}</h2>
+        </div>
+        <div class="xm-grid">
+          {xmas.map((c: any) => (
+            <article class="xm-card">
+              <div class="xm-top">
+                <span class="xm-town">{c.town}{c.away && <small> · {L(c.away)}</small>}</span>
+                {isOpen(c) && <span class="xm-open">{LB.open}</span>}
+              </div>
+              <h3>{c.name}</h3>
+              <p class="xm-when">{range(c)}</p>
+              <p class="xm-where">{c.where}</p>
+              {c.days && <p class="xm-days">{L(c.days)}</p>}
+              {c.hours && <p class="xm-days">{L(c.hours)}</p>}
+              <p>{L(c.text)}</p>
+              <a class="xm-link" href={c.url} target="_blank" rel="noopener">{LB.prog} ↗</a>
+            </article>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {byDay.length > 0 ? (
+      <section id="settimanali">
+        <div class="xm-head">
+          <div class="eyebrow">{T.events.markets}</div>
+          <h2>{LB.weekly}</h2>
+          <p>{L(P.weeklyIntro)}</p>
+        </div>
+        <div class="mk-now" id="mknow" hidden>
+          <div class="mk-now-col"><h2>{T.events.today} <small id="mk-today-name"></small></h2><div id="mk-today"></div></div>
+          <div class="mk-now-col"><h2>{LB.tomorrow} <small id="mk-tomorrow-name"></small></h2><div id="mk-tomorrow"></div></div>
+        </div>
+        {sponde.length > 1 && (
+          <div class="mk-filter" role="group" aria-label={T.events.allSponde}>
+            <button type="button" data-sp="" aria-pressed="true">{T.events.allSponde}</button>
+            {sponde.map((s) => <button type="button" data-sp={s} aria-pressed="false">{(SPONDE as any)[s][lang]}</button>)}
+          </div>
+        )}
+        {byDay.map(({ d, list }) => (
+          <section class="mk-day" id={`giorno-${d}`} data-day={String(d)}>
+            <h2>{W[d]} <small>{list.length}</small></h2>
+            <div class="mk-list">
+              {list.map((m: any) => { const p = placeFor(m.town); return (
+                <div class="mk-row" data-sp={m.sponda} data-day={String(d)} data-season={seasonAttr(m.season)} data-weeks={m.weeks && m.weeks !== 'alterne' ? m.weeks : undefined}>
+                  <b>{p ? <a href={url(lang, 'localita', p.slug)}>{m.town}</a> : m.town}</b>
+                  <span>{m.where} · {(SPONDE as any)[m.sponda][lang]}</span>
+                  {typeLabel(m) && <em>{typeLabel(m)}</em>}
+                </div>
+              ); })}
+            </div>
+          </section>
+        ))}
+      </section>
+    ) : P.weeklyLater && <p class="xm-later">{L(P.weeklyLater)}</p>}
+
+    <p class="verify">{L({ it: `Elenco aggiornato a novembre 2026 con le fonti di Comuni, uffici turistici e organizzatori. Date e orari possono cambiare per meteo e festività: verifica sempre il programma ufficiale. Se un dato non è corretto, scrivici a ${P.email}.`, de: `Stand November 2026, nach Angaben von Gemeinden, Tourismusbüros und Veranstaltern. Termine und Zeiten können sich wegen Wetter und Feiertagen ändern: bitte immer das offizielle Programm prüfen. Falls etwas nicht stimmt, schreiben Sie uns an ${P.email}.`, en: `List as of November 2026, from town halls, tourist offices and organisers. Dates and times can change because of weather and holidays: always check the official programme. If something is wrong, write to ${P.email}.` })}</p>
+  </div>
+  <Newsletter lang={lang} />
+  <script is:inline>
+    (function () {
+      var box = document.getElementById('mknow');
+      if (!box) return;
+      var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Rome' }));
+      var d0 = now.getDay(), d1 = (d0 + 1) % 7;
+      function fill(day, el, nameEl) {
+        var dt = new Date(now); dt.setDate(now.getDate() + (day === d0 ? 0 : 1)); var wk = Math.ceil(dt.getDate() / 7);
+        var sec = document.querySelector('.mk-day[data-day="' + day + '"]');
+        nameEl.textContent = dt.toLocaleDateString(document.documentElement.lang || 'it', { weekday: 'long' });
+        if (!sec) { el.innerHTML = '<p class="mk-none">–</p>'; return; }
+        var mo = dt.getMonth() + 1, n = 0;
+        sec.querySelectorAll('.mk-row').forEach(function (r) { var se = r.dataset.season; if (se) { var p = se.split('-'); if (mo < +p[0] || mo > +p[1]) return; } if (r.dataset.weeks && r.dataset.weeks.split(',').indexOf(String(wk)) < 0) return; el.appendChild(r.cloneNode(true)); n++; });
+        if (!n) el.innerHTML = '<p class="mk-none">–</p>';
+        sec.classList.add(day === d0 ? 'is-today' : 'is-tomorrow');
+      }
+      fill(d0, document.getElementById('mk-today'), document.getElementById('mk-today-name'));
+      fill(d1, document.getElementById('mk-tomorrow'), document.getElementById('mk-tomorrow-name'));
+      box.hidden = false;
+      var btns = document.querySelectorAll('.mk-filter button');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var sp = b.dataset.sp;
+          btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          document.querySelectorAll('.mk-day .mk-row').forEach(function (r) { r.hidden = !!sp && r.dataset.sp !== sp; });
+        });
+      });
+    })();
+  </script>
+</Base>
+
+<style>
+  .mk-jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .xm{margin:8px 0 64px}
+  .xm-head{margin:0 0 22px;max-width:760px}
+  .xm-head h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:6px 0 10px}
+  .xm-head p{color:var(--grigio);line-height:1.55;margin:0}
+  .xm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .xm-card{background:var(--carta);border:1px solid var(--filo);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:8px}
+  .xm-card p{margin:0;line-height:1.5}
+  .xm-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .xm-town{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--lampone)}
+  .xm-town small{font-size:inherit;color:var(--grigio)}
+  .xm-open{font-size:12px;font-weight:700;background:var(--rosa);color:var(--lampone-scuro);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .xm-card h3{font-family:var(--display);font-weight:600;font-size:24px;line-height:1.15;margin:2px 0 4px}
+  .xm-when{font-weight:700}
+  .xm-where,.xm-days{color:var(--grigio);font-size:15px}
+  .xm-link{margin-top:auto;padding-top:8px;font-weight:600;color:var(--lampone)}
+  .xm-later{background:var(--carta);border:1px solid var(--filo);border-radius:16px;padding:20px 24px;max-width:760px;line-height:1.55}
+  .mk-none{color:var(--grigio);margin:0}
+  #settimanali .mk-filter{margin:20px 0 8px}
+  @media (max-width:980px){.xm-grid{grid-template-columns:1fr}}
+</style>

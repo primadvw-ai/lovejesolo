@@ -1,0 +1,22 @@
+---
+import { t, url, XP_CATS, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; xp: any; eager?: boolean }
+const { lang, xp, eager = false } = Astro.props;
+const T = t(lang);
+const d = xp.data;
+const cat = XP_CATS[d.category as keyof typeof XP_CATS][lang];
+---
+<a class="xcard" href={url(lang, 'esperienze', xp.slug)} data-c={d.category} data-s={d.sponsored ? '1' : undefined} data-text={`${d.title} ${d.summary} ${d.place} ${cat}`} draggable="false">
+  <div class="foto">
+    <img class="in" src={d.image} alt={d.title} loading={eager ? 'eager' : 'lazy'} width="640" height="460" />
+    <span class="badge">{d.sponsored ? <><img src="/img/heart.png" alt="" width="16" height="19" />{T.xp.recommended}</> : cat}</span>
+    {d.example && <span class="example">{T.xp.example}</span>}
+    {d.comingSoon && !d.example && <span class="example">{T.xp.soon}</span>}
+  </div>
+  <div class="xbody">
+    <span class="tag">{cat}</span>
+    <h3>{d.title}</h3>
+    <div class="meta"><span><svg class="ico"><use href="#i-clock" /></svg>{d.duration}</span><span><svg class="ico"><use href="#i-pin" /></svg>{d.place}</span></div>
+    <div class="xfoot"><span class="partner"><i></i>{d.partner}</span>{!d.comingSoon && d.priceFrom != null && <span class="price">{T.xp.from} <strong>{d.priceFrom} €</strong></span>}</div>
+  </div>
+</a>

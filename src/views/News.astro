@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, artCat, type Lang, SEO } from '../lib/i18n';
+import { getArticles, feed, fmtDate, readingTime } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const articles = await getArticles(lang);
+const [lead, ...all] = articles;
+const rest = all.slice(0, 40);
+const hasNews = articles.some((a) => a.data.news);
+---
+<Base lang={lang} title={SEO.notizie[lang].t} description={SEO.notizie[lang].d} alternates={alternates} current="notizie">
+  <PageHead eyebrow={T.news.eyebrow} title={T.news.title} intro={T.news.listIntro} crumbs={[['Lovejesolo', url(lang)], [T.nav.notizie, '']]} />
+  <section class="news wrap" style="padding-top:8px">
+    <div class="ngrid">
+      {lead && (
+        <a class="lead" href={url(lang, 'notizie', lead.slug)}>
+          <div class="foto"><img class="in" src={lead.data.image} alt={lead.data.title} width="1100" height="800" /></div>
+          <span class="tag">{artCat(lead.data.category, lang)}</span>
+          <div><h3>{lead.data.title}</h3></div>
+          <p>{lead.data.summary}</p>
+        </a>
+      )}
+      <div class="side">
+        <div class="eyebrow">{hasNews ? T.news.latest : T.news.guides}</div>
+        {rest.map((a) => (
+          <a class="sitem" href={url(lang, 'notizie', a.slug)}>
+            <div class="foto"><img class="in" src={a.data.image} alt={a.data.title} loading="lazy" width="300" height="220" /></div>
+            <div><span class="tag">{artCat(a.data.category, lang)}</span><h3>{a.data.title}</h3><span class="date">{fmtDate(a.data.date.toISOString().slice(0, 10), lang)} · {a.data.news && a.data.source ? `${T.news.source}: ${a.data.source}` : `${readingTime(a.body ?? '')} ${T.news.read}`}</span></div>
+          </a>
+        ))}
+      </div>
+    </div>
+    <div class="feed" id="testate">
+      <div class="top"><span class="eyebrow">{T.news.others}</span><span class="live"><i></i>{T.news.live}</span></div>
+      <p class="note" style="margin:6px 0 4px">{T.news.feedNote}</p>
+      {feed.items.length === 0 && <p class="empty" style="padding:20px 0">{T.news.empty}</p>}
+      <div>
+        {feed.items.map((n) => (
+          <a class="fitem" href={n.url} target="_blank" rel="noopener">
+            <span><b>{n.title}</b><small>{n.sourceName} · {fmtDate(n.date.slice(0, 10), lang, { day: 'numeric', month: 'short' })}{n.town ? ` · ${n.town}` : ''}</small></span>
+            <svg class="ico" style="color:var(--grigio)"><use href="#i-ext" /></svg>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Newsletter lang={lang} />
+</Base>

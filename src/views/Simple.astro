@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { url, type Lang } from '../lib/i18n';
+import { settings } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string>; title: string; body: string[]; noindex?: boolean }
+const { lang, alternates, title, body, noindex } = Astro.props;
+---
+<Base lang={lang} title={title} alternates={alternates} noindex={noindex}>
+  <PageHead title={title} crumbs={[['Lovejesolo', url(lang)], [title, '']]} />
+  <div class="simple wrap prose">
+    {body.map((p) => <p>{p}</p>)}
+    <p><a href={'mailto:' + settings.contactEmail}>{settings.contactEmail}</a></p>
+  </div>
+</Base>

@@ -1,0 +1,63 @@
+---
+/**
+ * Dove dormire: mappa degli alloggi Stay22 (affiliazione).
+ * La mappa si carica solo quando il visitatore preme il pulsante: prima nessuna richiesta a terzi.
+ */
+import type { Lang } from '../lib/i18n';
+interface Props { lang: Lang; place: string; campaign: string; zoom?: number; img?: string; lat?: number; lng?: number }
+const { lang, place, campaign, zoom = 13, img = '/img/hero-2.jpg', lat, lng } = Astro.props;
+const LAKES: Record<string, [string, string]> = { 'Lago di Garda': ['Gardasee', 'Lake Garda'], "Lago d'Iseo": ['Iseosee', 'Lake Iseo'], 'Lago di Como': ['Comer See', 'Lake Como'] };
+const AID = 'uniquesrl';
+const addr = encodeURIComponent(`${place}, Italia`);
+const where = lat != null && lng != null ? `lat=${lat}&lng=${lng}` : `address=${addr}`;
+const map = `https://www.stay22.com/embed/gm?aid=${AID}&${where}&campaign=${encodeURIComponent(campaign)}&ljs=${lang}&maincolor=AC1F40&zoom=${zoom}&currency=EUR`;
+const roam = `https://www.stay22.com/allez/roam?aid=${AID}&address=${addr}&campaign=${encodeURIComponent(campaign)}`;
+const L = (o: Record<Lang, string>) => o[lang];
+---
+<section class="s22 wrap" aria-label={L({ it: 'Dove dormire', de: 'Übernachten', en: 'Where to stay' })}>
+  <div class="s22-card">
+    <div class="s22-box" data-src={map} style={`background-image:url(${img})`}>
+      <div class="s22-veil"></div>
+      <div class="s22-pins" aria-hidden="true"><span style="left:20%;top:28%">Hotel</span><span style="left:60%;top:20%">B&amp;B</span><span style="left:36%;top:62%">{L({ it: 'Case vacanza', de: 'Ferienwohnung', en: 'Holiday home' })}</span><span style="left:70%;top:60%">Hotel</span></div>
+      <button class="btn btn-primary s22-load" type="button"><svg class="ico"><use href="#i-pin" /></svg>{L({ it: 'Mostra la mappa degli alloggi', de: 'Unterkunftskarte anzeigen', en: 'Show the accommodation map' })}</button>
+    </div>
+    <div class="s22-text">
+      <div class="eyebrow">{L({ it: 'Dove dormire', de: 'Übernachten', en: 'Where to stay' })}</div>
+      <h2>{L(LAKES[place] ? { it: `Hotel e alloggi sul ${place}`, de: `Hotels und Unterkünfte am ${LAKES[place][0]}`, en: `Hotels and stays on ${LAKES[place][1]}` } : { it: `Hotel e alloggi a ${place}`, de: `Hotels und Unterkünfte in ${place}`, en: `Hotels and stays in ${place}` })}</h2>
+      <p>{L({ it: 'Prezzi e disponibilità di Booking.com e degli altri siti a confronto, direttamente sulla mappa.', de: 'Preise und Verfügbarkeit von Booking.com und anderen Seiten im Vergleich, direkt auf der Karte.', en: 'Prices and availability from Booking.com and other sites side by side, right on the map.' })}</p>
+      <ul class="s22-types">
+        <li>{L({ it: 'Hotel', de: 'Hotels', en: 'Hotels' })}</li><li>B&amp;B</li><li>{L({ it: 'Case vacanza', de: 'Ferienwohnungen', en: 'Holiday homes' })}</li><li>{L({ it: 'Campeggi', de: 'Campingplätze', en: 'Campsites' })}</li>
+      </ul>
+      <a class="lnk" href={roam} target="_blank" rel="sponsored noopener">{L({ it: 'Cerca un alloggio', de: 'Unterkunft suchen', en: 'Find a place to stay' })} →</a>
+      <small>{L({ it: 'In collaborazione con Stay22 · la mappa si carica solo quando premi il pulsante', de: 'In Zusammenarbeit mit Stay22 · die Karte wird erst beim Klick geladen', en: 'In partnership with Stay22 · the map only loads when you press the button' })}</small>
+    </div>
+  </div>
+</section>
+<script is:inline>
+  document.querySelectorAll('.s22-box').forEach(function (b) {
+    var btn = b.querySelector('.s22-load'); if (!btn || b.dataset.ready) return; b.dataset.ready = '1';
+    btn.addEventListener('click', function () {
+      var f = document.createElement('iframe'); f.src = b.dataset.src; f.title = btn.textContent; f.loading = 'lazy'; f.setAttribute('allow', 'geolocation'); f.style.cssText = 'width:100%;height:520px;border:0;display:block';
+      b.innerHTML = ''; b.style.backgroundImage = 'none'; b.appendChild(f); b.classList.add('on'); var c = b.closest('.s22-card'); if (c) c.classList.add('open');
+    });
+  });
+</script>
+<style>
+  .s22{padding-block:24px 96px}
+  .s22-card{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--carta);border:1px solid var(--filo);border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(43,42,40,.06)}
+  .s22-card.open{grid-template-columns:minmax(0,1fr)}
+  .s22-card.open .s22-text{display:none}
+  .s22-box{position:relative;min-height:380px;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+  .s22-veil{position:absolute;inset:0;background:linear-gradient(135deg,rgba(43,42,40,.55),rgba(43,42,40,.15))}
+  .s22-pins span{position:absolute;background:#fff;color:#2b2a28;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);filter:blur(.3px)}
+  .s22-pins span::after{content:'';position:absolute;left:50%;bottom:-6px;width:10px;height:10px;background:#fff;transform:translateX(-50%) rotate(45deg)}
+  .s22-load{position:relative;z-index:2;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .s22-box.on{min-height:0;display:block}
+  .s22-text{padding:40px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+  .s22-text h2{margin:0;font-size:clamp(28px,3vw,40px);line-height:1.1}
+  .s22-text p{margin:0;color:var(--grigio)}
+  .s22-types{list-style:none;margin:4px 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .s22-types li{border:1px solid var(--filo);border-radius:999px;padding:6px 14px;font-size:14px;background:var(--panna, #f6f2ec)}
+  .s22-text small{color:var(--grigio);font-size:12px}
+  @container site (max-width:900px){.s22-card{grid-template-columns:minmax(0,1fr)}.s22-box{min-height:260px}.s22-text{padding:28px 22px}}
+</style>

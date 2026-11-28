@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { t, url, type Lang } from '../lib/i18n';
+import { credits } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const C = t(lang).credits;
+---
+<Base lang={lang} title={C.title} alternates={alternates}>
+  <PageHead title={C.title} intro={C.intro} crumbs={[['Lovejesolo', url(lang)], [C.title, '']]} />
+  <div class="creditlist wrap">
+    {credits.map((c: any) => <p style="margin:0"><a href={c.url} target="_blank" rel="noopener">{c.title}</a>, {c.author}, {c.lic}</p>)}
+  </div>
+</Base>

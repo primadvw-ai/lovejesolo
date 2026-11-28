@@ -1,0 +1,41 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | sitemap | opencity | municipium | jsonld | sagr | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Jesolo%22%20OR%20%22Cavallino-Treporti%22%20OR%20%22Eraclea%20Mare%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "eventiesagre-ve",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Veneto/VE/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Veneto/VE/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 80
+  }
+ ],
+ "weather": [
+  {
+   "id": "jesolo",
+   "name": "Jesolo",
+   "lat": 45.5066,
+   "lon": 12.646
+  },
+  {
+   "id": "cavallino",
+   "name": "Cavallino-Treporti",
+   "lat": 45.4573,
+   "lon": 12.5373
+  }
+ ]
+}

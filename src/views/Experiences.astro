@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import XCard from '../components/XCard.astro';
+import GygCard from '../components/GygCard.astro';
+import gyg from '../data/gyg.json';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, XP_CATS, type Lang, SEO } from '../lib/i18n';
+import { getExperiences } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const xps = await getExperiences(lang);
+const hasPaid = xps.some((x) => x.data.sponsored);
+const cats = Object.keys(XP_CATS).filter((c) => xps.some((x) => x.data.category === c) || gyg.themes.some((g: any) => g.cat === c));
+---
+<Base lang={lang} title={SEO.esperienze[lang].t} description={SEO.esperienze[lang].d} alternates={alternates} current="esperienze">
+  <PageHead eyebrow={T.xp.eyebrow} title={T.xp.title} intro={T.xp.listIntro} crumbs={[['Lovejesolo', url(lang)], [T.nav.esperienze, '']]} />
+  <div class="wrap">
+    <div class="toolbar" data-filter-group="#xgrid" data-search="#q" data-empty="#xempty">
+      <label class="searchbox" for="q"><svg class="ico"><use href="#i-search" /></svg><span class="sr">{T.search}</span><input id="q" type="search" placeholder={T.form.whatPh} autocomplete="off" /></label>
+      <div class="chips" role="group" aria-label={T.xp.filter}>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">{T.xp.all}</button>
+        {cats.map((c) => <button class="chip" type="button" data-f={c} aria-pressed="false">{XP_CATS[c as keyof typeof XP_CATS][lang]}</button>)}
+      </div>
+    </div>
+    <div class="xgrid" id="xgrid">{gyg.themes.map((g: any) => <GygCard lang={lang} x={g} premium={true} campaign="lovejesolo-esperienze" />)}{xps.map((x, i) => <XCard lang={lang} xp={x} eager={i < 3} />)}</div>
+    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}s.concat(q,r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("xgrid"))</script>
+    <p class="empty" id="xempty" hidden>{T.xp.noResults}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

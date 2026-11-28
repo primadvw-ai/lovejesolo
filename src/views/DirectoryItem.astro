@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, url, type Lang } from '../lib/i18n';
+import { DIR, kindLabel, zoneLabel, claimMail, type DirKey, type DirItem } from '../lib/directory';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; d: DirKey; i: DirItem; alternates: Record<Lang, string> }
+const { lang, d, i, alternates } = Astro.props;
+const T = t(lang);
+const C = DIR[d];
+const L = (o: Record<Lang, string>) => o[lang];
+const name = T.nav[d];
+const kind = kindLabel(d, i.kind, lang);
+const zone = zoneLabel(i.group, lang);
+const title = C.itemTitle(i, kind)[lang];
+const near = C.items.filter((x) => x.slug !== i.slug).sort((a, b) => (Number(b.group === i.group) + Number(b.kind === i.kind)) - (Number(a.group === i.group) + Number(a.kind === i.kind))).slice(0, 4);
+const type = d === 'nightlife' ? (i.kind === 'discoteca' ? 'NightClub' : 'BarOrPub') : i.kind === 'planner' ? 'LocalBusiness' : 'EventVenue';
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': type, name: i.name, description: i.desc[lang], url: i.site, address: { '@type': 'PostalAddress', addressLocality: i.town.replace(/\s*\(.*\)/, ''), addressCountry: 'IT' } },
+  crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name, url: url(lang, d) }, { name: i.name, url: alternates[lang] }]),
+];
+const blockKey = d === 'wedding' && i.kind === 'planner' ? 'planner' : i.group;
+---
+<Base lang={lang} title={title} description={i.desc[lang].slice(0, 158)} image={C.image} alternates={alternates} current={d} jsonld={jsonld}>
+  <div class="detail wrap br-detail">
+    <article class="detail-main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, d)}>{name}</a><span aria-hidden="true">/</span><a href={`${url(lang, d)}#${blockKey}`}>{d === 'wedding' && i.kind === 'planner' ? kind : zone}</a></nav>
+      <span class="tag">{kind} · {i.town}</span>
+      <h1>{i.name}</h1>
+      <p class="lead-text">{i.desc[lang]}</p>
+      <div class="facts">
+        <div><span>{L({ it: 'Tipo', de: 'Art', en: 'Type' })}</span><b>{kind}</b></div>
+        <div><span>{L({ it: 'Dove', de: 'Wo', en: 'Where' })}</span><b>{i.town}</b></div>
+        <div><span>{L({ it: 'Zona', de: 'Gebiet', en: 'Area' })}</span><b>{zone}</b></div>
+      </div>
+      <div class="prose">
+        <p>{C.verify[lang]}</p>
+      </div>
+    </article>
+    <aside class="aside">
+      <h2 style="font-size:24px">{C.cta[lang]}</h2>
+      <p>{L({ it: 'Informazioni e contatti direttamente sul sito ufficiale.', de: 'Informationen und Kontakt direkt auf der offiziellen Website.', en: 'Information and contacts directly on the official website.' })}</p>
+      <a class="btn btn-primary" href={i.site} target="_blank" rel="noopener nofollow">{L({ it: 'Sito ufficiale', de: 'Offizielle Website', en: 'Official website' })}</a>
+      <div class="gf-owner">
+        <b>{C.owner[lang]}</b>
+        <p>{L({ it: 'Scheda compilata dalla redazione con informazioni pubbliche. Completatela con foto, testi vostri in tre lingue e richieste dirette.', de: 'Eintrag der Redaktion aus öffentlichen Informationen. Ergänzen Sie ihn mit Fotos, eigenen Texten in drei Sprachen und direkten Anfragen.', en: 'Listing compiled by our editors from public information. Complete it with photos, your own texts in three languages and direct enquiries.' })}</p>
+        <a class="lnk" href={claimMail(i.name)}>{L({ it: 'Completa la scheda', de: 'Eintrag vervollständigen', en: 'Complete the listing' })} →</a>
+      </div>
+    </aside>
+  </div>
+  <section class="wrap br-more">
+    <h2>{C.more[lang]}</h2>
+    <div class="bk-grid">
+      {near.map((x) => (
+        <a class="bk-card gf-card" href={url(lang, d, x.slug)}>
+          <div class={`gf-top dr-top k-${x.kind}`}><span class="dr-kind">{kindLabel(d, x.kind, lang)}</span></div>
+          <div class="bk-body"><h3>{x.name}</h3><p>{x.town}</p></div>
+        </a>
+      ))}
+    </div>
+    <p><a class="lnk" href={url(lang, d)}>{L({ it: `Tutti i ${C.items.length} indirizzi`, de: `Alle ${C.items.length} Adressen`, en: `All ${C.items.length} addresses` })} →</a></p>
+  </section>
+</Base>

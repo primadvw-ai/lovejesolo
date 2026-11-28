@@ -1,0 +1,26 @@
+---
+import { t, type Lang } from '../lib/i18n';
+import { settings } from '../lib/data';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const N = t(lang).newsletter;
+const external = !!settings.newsletter.action;
+---
+{external && <section class="nlw wrap">
+  <div class="nl">
+    <img class="bgheart" src="/img/heart.png" alt="" width="300" height="358" loading="lazy" />
+    <div class="copy"><div class="eyebrow">{N.eyebrow}</div><h2>{N.title}</h2><p>{N.text}</p></div>
+    <form name="newsletter" method="POST" action={external ? settings.newsletter.action : '/'} data-netlify={external ? undefined : 'true'} netlify-honeypot="bot-field" data-ajax data-ok={lang === 'it' ? 'Iscrizione ricevuta. Controlla la tua email per confermare.' : lang === 'de' ? 'Anmeldung erhalten. Bitte bestätige sie in deiner E-Mail.' : 'Subscription received. Check your email to confirm.'} data-invalid={N.invalid} novalidate>
+      <input type="hidden" name="form-name" value="newsletter" />
+      <p hidden><label>Non compilare <input name="bot-field" /></label></p>
+      <label class="em" for={`nl-email-${lang}`}>{N.email}<input id={`nl-email-${lang}`} name="email" type="email" placeholder={N.ph} required autocomplete="email" /></label>
+      <div class="radios" role="radiogroup" aria-label={N.lang}>
+        <label for="nl-it"><input id="nl-it" type="radio" name="lingua" value="it" checked={lang === 'it'} />Italiano</label>
+        <label for="nl-de"><input id="nl-de" type="radio" name="lingua" value="de" checked={lang === 'de'} />Deutsch</label>
+        <label for="nl-en"><input id="nl-en" type="radio" name="lingua" value="en" checked={lang === 'en'} />English</label>
+      </div>
+      <button class="btn" type="submit">{N.submit}</button>
+      <small data-msg>{N.privacy}</small>
+    </form>
+  </div>
+</section>}

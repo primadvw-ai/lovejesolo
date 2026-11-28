@@ -1,0 +1,40 @@
+{
+ "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: jesolosandnativity.it, visitjesolo.it. Mercati settimanali da aggiungere e verificare con il Comune.",
+ "updated": "2026-11-28",
+ "page": {
+  "brand": "Lovejesolo",
+  "email": "info@lovejesolo.eu",
+  "title": {
+   "it": "Mercati a Jesolo.",
+   "de": "Märkte in Jesolo.",
+   "en": "Markets in Jesolo."
+  },
+  "intro": {
+   "it": "I mercatini di Natale di Jesolo e, a breve, i mercati settimanali giorno per giorno.",
+   "de": "Die Weihnachtsmärkte von Jesolo und bald die Wochenmärkte, Tag für Tag.",
+   "en": "Jesolo's Christmas markets and, soon, the weekly markets day by day."
+  },
+  "weeklyLater": {
+   "it": "Giorni, luoghi e orari dei mercati settimanali di Jesolo e Cavallino-Treporti arrivano qui a breve, verificati con i Comuni.",
+   "de": "Tage, Orte und Zeiten der Wochenmärkte in Jesolo und Cavallino-Treporti folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "Days, places and times of the weekly markets in Jesolo and Cavallino-Treporti are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Jesolo Christmas Village",
+   "town": "Jesolo",
+   "where": "Via Silvio Trentin, tra Piazza Mazzini e Piazza Aurora",
+   "sponda": "lido",
+   "from": "2026-11-27",
+   "to": "2027-01-06",
+   "text": {
+    "it": "Oltre settanta casette di legno, in buona parte di artigianato, lungo via Silvio Trentin tra Piazza Mazzini e Piazza Aurora. A pochi passi il presepe di sabbia in Piazza Brescia (fino al 7 febbraio, ingresso libero) e il presepe di ghiaccio nel centro storico dal 5 dicembre al 10 gennaio.",
+    "de": "Über siebzig Holzhütten, überwiegend mit Kunsthandwerk, entlang der Via Silvio Trentin zwischen Piazza Mazzini und Piazza Aurora. Ganz in der Nähe die Sandkrippe auf der Piazza Brescia (bis 7. Februar, Eintritt frei) und vom 5. Dezember bis 10. Januar die Eiskrippe in der Altstadt.",
+    "en": "More than seventy wooden huts, most of them selling crafts, along Via Silvio Trentin between Piazza Mazzini and Piazza Aurora. Close by are the sand nativity in Piazza Brescia (until 7 February, free entry) and, from 5 December to 10 January, the ice nativity in the old town."
+   },
+   "url": "https://www.visitjesolo.it/natale-a-jesolo/"
+  }
+ ],
+ "markets": []
+}

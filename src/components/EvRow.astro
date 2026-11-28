@@ -1,0 +1,23 @@
+---
+import { EV_CATS, t, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; ev: any }
+const { lang, ev } = Astro.props;
+const T = t(lang);
+const d = new Date(ev.start + 'T12:00:00');
+const loc = lang === 'it' ? 'it-IT' : lang === 'de' ? 'de-DE' : 'en-GB';
+const multi = ev.end && ev.end !== ev.start;
+const endTxt = multi ? new Date(ev.end + 'T12:00:00').toLocaleDateString(loc, { day: 'numeric', month: 'short' }) : '';
+---
+<a class="ev" href={ev.url} target="_blank" rel="noopener" data-sponda={ev.sponda} data-cat={ev.category}>
+  <span class="d"><b>{d.getDate()}</b><span>{d.toLocaleDateString(loc, { month: 'short' }).replace('.', '')}</span></span>
+  <span class="b">
+    <strong>{ev.title}</strong>
+    <span class="m">
+      <span class={`pill ${ev.category}`}>{EV_CATS[ev.category as keyof typeof EV_CATS]?.[lang] ?? ev.category}</span>
+      <span><svg class="ico"><use href="#i-pin" /></svg>{ev.town}{ev.place ? `, ${ev.place}` : ''}</span>
+      {multi && <span><svg class="ico"><use href="#i-cal" /></svg>→ {endTxt}</span>}
+      <span>{T.events.source}: {ev.sourceName}</span>
+    </span>
+  </span>
+  <svg class="ico go"><use href="#i-ext" /></svg>
+</a>

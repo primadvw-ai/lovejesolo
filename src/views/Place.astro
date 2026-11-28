@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import XCard from '../components/XCard.astro';
+import GygFeature from '../components/GygFeature.astro';
+import Stay22 from '../components/Stay22.astro';
+import gyg from '../data/gyg.json';
+import EvRow from '../components/EvRow.astro';
+import { t, url, SPONDE, WEEKDAYS, type Lang, PLACE_SEO, PLACE_DESC } from '../lib/i18n';
+import { getExperiences, upcomingEvents, mercati, townMatch } from '../lib/data';
+import { render } from 'astro:content';
+import { abs, crumbs } from '../lib/seo';
+interface Props { lang: Lang; p: any; alternates: Record<Lang, string> }
+const { lang, p, alternates } = Astro.props;
+const T = t(lang);
+const d = p.data;
+const { Content } = await render(p);
+const pslug = String(p.id).split('/').pop() as string;
+const gygPlace = (gyg.places as Record<string, string>)[pslug];
+const towns: string[] = d.towns.length ? d.towns : [d.name];
+const low = towns.map((x) => x.toLowerCase());
+const near = (s: string) => low.some((x) => townMatch(s, x));
+const xps = (await getExperiences(lang)).filter((x) => near(x.data.place) || (towns.length > 3 && x.data.sponda === d.sponda)).slice(0, 3);
+const evs = upcomingEvents({ towns }).slice(0, 8);
+const mk = mercati.markets.filter((m: any) => near(m.town));
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'TouristDestination', name: d.name, description: d.tagline, image: abs(d.image), url: abs(alternates[lang]), containedInPlace: { '@type': 'Place', name: { it: 'Litorale veneto', de: 'Venezianische Küste', en: 'Venetian coast' }[lang] } },
+  crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name: T.nav.localita, url: url(lang, 'localita') }, { name: d.name, url: alternates[lang] }]),
+];
+---
+<Base lang={lang} title={PLACE_SEO[lang](d.name)} description={PLACE_DESC[lang](d.name, d.tagline)} image={d.image} alternates={alternates} current="localita" jsonld={jsonld}>
+  <div class="dhero"><img src={d.image} alt={`${d.name}, ${d.tagline}`} width="1280" height="720" fetchpriority="high" /></div>
+  <div class="wrap" style="padding-block:48px 56px">
+    <article class="detail-main" style="max-width:820px">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, 'localita')}>{T.nav.localita}</a></nav>
+      <span class="tag">{SPONDE[d.sponda as keyof typeof SPONDE][lang]}</span>
+      <h1>{d.name}</h1>
+      <p class="lead-text">{d.tagline}</p>
+      <div class="prose"><Content /></div>
+      {mk.length > 0 && (
+        <div class="facts" style="flex-direction:column;gap:10px">
+          <div><span>{T.places.marketsHere}</span></div>
+          {mk.map((m: any) => <div style="flex-direction:row;gap:10px;align-items:baseline"><b>{WEEKDAYS[lang][m.day]}</b><span style="text-transform:none;letter-spacing:0;font-weight:400;font-size:15px">{m.town}, {m.where}</span></div>)}
+        </div>
+      )}
+    </article>
+  </div>
+  {evs.length > 0 && (
+    <section class="related wrap">
+      <div class="shead"><h2>{T.places.evHere}</h2><a class="more" href={url(lang, 'eventi') + '?sponda=' + d.sponda}>{T.events.all}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+      <div class="evlist">{evs.map((e) => <EvRow lang={lang} ev={e} />)}</div>
+    </section>
+  )}
+  {gygPlace && <GygFeature lang={lang} place={gygPlace} campaign={`lovejesolo-${pslug}`} />}
+  {gygPlace && <Stay22 lang={lang} place={gygPlace} campaign={`lovejesolo-${pslug}`} img={d.image} />}
+  {xps.length > 0 && (
+    <section class="related wrap">
+      <h2>{T.places.xpHere}</h2>
+      <div class="xgrid" style="padding-bottom:0">{xps.map((x) => <XCard lang={lang} xp={x} />)}</div>
+    </section>
+  )}
+</Base>

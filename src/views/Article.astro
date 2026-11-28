@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, url, artCat, type Lang } from '../lib/i18n';
+import { getArticles, fmtDate, readingTime } from '../lib/data';
+import { render } from 'astro:content';
+interface Props { lang: Lang; a: any; alternates: Record<Lang, string> }
+const { lang, a, alternates } = Astro.props;
+const T = t(lang);
+const d = a.data;
+const { Content } = await render(a);
+const others = (await getArticles(lang)).filter((x) => x.slug !== a.slug).slice(0, 3);
+const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, image: 'https://lovejesolo.eu' + d.image, datePublished: d.date.toISOString(), author: { '@type': 'Organization', name: d.author }, publisher: { '@type': 'Organization', name: 'Lovejesolo', logo: { '@type': 'ImageObject', url: 'https://lovejesolo.eu/img/logo-light.png' } }, inLanguage: lang, ...(d.news && d.sourceUrl ? { isBasedOn: d.sourceUrl } : {}), mainEntityOfPage: 'https://lovejesolo.eu' + alternates[lang] };
+---
+<Base lang={lang} title={d.title} description={d.summary} image={d.image} alternates={alternates} current="notizie" jsonld={jsonld}>
+  <div class="dhero"><img src={d.image} alt={d.title} width="1280" height="720" fetchpriority="high" /></div>
+  <div class="wrap" style="padding-block:48px 72px">
+    <article class="detail-main" style="max-width:820px;margin:0 auto">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, 'notizie')}>{T.nav.notizie}</a></nav>
+      <span class="tag">{artCat(d.category, lang)}</span>
+      <h1>{d.title}</h1>
+      <p class="lead-text">{d.summary}</p>
+      <div class="facts"><div><span>{d.author}</span><b>{fmtDate(d.date.toISOString().slice(0, 10), lang, { day: 'numeric', month: 'long', year: 'numeric' })}</b></div><div><span>{T.news.read}</span><b>{readingTime(a.body ?? '')}</b></div></div>
+      <div class="prose"><Content /></div>
+      {d.news && d.source && (
+        <p class="note" style="margin-top:28px;padding-top:16px;border-top:1px solid var(--linea, #e5e1da);color:var(--grigio)">{T.news.source}: {d.sourceUrl ? <a href={d.sourceUrl} target="_blank" rel="noopener">{d.source}</a> : d.source}</p>
+      )}
+    </article>
+  </div>
+  {others.length > 0 && (
+    <section class="related wrap">
+      <h2>{T.news.related}</h2>
+      <div class="xgrid" style="padding-bottom:0">
+        {others.map((x) => (
+          <a class="xcard" href={url(lang, 'notizie', x.slug)}>
+            <div class="foto"><img class="in" src={x.data.image} alt={x.data.title} loading="lazy" width="640" height="460" /></div>
+            <div class="xbody"><span class="tag">{artCat(x.data.category, lang)}</span><h3>{x.data.title}</h3><p style="margin:0;color:var(--grigio);line-height:1.5">{x.data.summary}</p></div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</Base>

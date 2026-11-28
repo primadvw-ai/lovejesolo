@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { t, url, type Lang, SEO } from '../lib/i18n';
+import { settings } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const P = T.partnerPage;
+---
+<Base lang={lang} title={SEO.partner[lang].t} description={SEO.partner[lang].d} alternates={alternates}>
+  <PageHead eyebrow={P.eyebrow} title={P.title} intro={P.intro} crumbs={[['Lovejesolo', url(lang)], [T.nav.partner, '']]} />
+  <div class="split wrap">
+    <div class="offers">
+      {P.offers.map((o, i) => <div class="offer">{i === 1 && <img src="/img/heart.png" alt="" width="26" height="31" />}<h3>{o.t}</h3><p>{o.d}</p></div>)}
+    </div>
+    <aside class="aside">
+      <h2 style="font-size:26px">{P.formTitle}</h2>
+      <form class="fields" name="partner" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-ajax data-ok={P.sent} data-invalid={T.newsletter.invalid}>
+        <input type="hidden" name="form-name" value="partner" />
+        <input type="hidden" name="lingua" value={lang} />
+        <p hidden><label>Non compilare <input name="bot-field" /></label></p>
+        <label class="field-l" for="p-company">{P.company}<input id="p-company" name="attivita" required autocomplete="organization" /></label>
+        <label class="field-l" for="p-name">{T.xp.name}<input id="p-name" name="nome" required autocomplete="name" /></label>
+        <div class="row">
+          <label class="field-l" for="p-email">{T.xp.email}<input id="p-email" name="email" type="email" required autocomplete="email" /></label>
+          <label class="field-l" for="p-phone">{P.phone}<input id="p-phone" name="telefono" type="tel" autocomplete="tel" /></label>
+        </div>
+        <label class="field-l" for="p-int">{P.interest}<select id="p-int" name="interesse">{P.offers.map((o) => <option>{o.t}</option>)}</select></label>
+        <label class="field-l" for="p-msg">{T.xp.message}<textarea id="p-msg" name="messaggio"></textarea></label>
+        <button class="btn btn-primary" type="submit">{P.send}</button>
+        <small class="note" data-msg></small>
+      </form>
+      <p class="note" style="margin-top:14px">{{ it: 'Oppure scrivici a', de: 'Oder schreiben Sie an', en: 'Or write to' }[lang]} <a href={'mailto:' + settings.contactEmail}>{settings.contactEmail}</a></p>
+    </aside>
+  </div>
+  <section class="radart wrap" id="radart">
+    <div class="radart-in">
+      <div class="radart-head">
+        <span class="radart-logo"><i></i>Radart</span>
+        <p class="eyebrow">{P.radart.eyebrow}</p>
+        <h2>{P.radart.title}</h2>
+        <p class="radart-intro">{P.radart.intro}</p>
+        <div class="radart-cta">
+  <a class="btn btn-primary" href={`mailto:sales@radart.it?subject=${encodeURIComponent('Demo Radart (da Lovejesolo)')}`}>{P.radart.cta}</a>
+          <a class="btn btn-ghost" href="https://radart.it" target="_blank" rel="noopener">radart.it</a>
+        </div>
+        <small>{P.radart.note}</small>
+      </div>
+      <ul class="radart-points">
+        {P.radart.points.map((o) => <li><h3>{o.t}</h3><p>{o.d}</p></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>

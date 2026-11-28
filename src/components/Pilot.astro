@@ -1,0 +1,72 @@
+---
+/**
+ * Scheda completa dimostrativa (pagine /anteprima/...): mostra ai potenziali partner
+ * come diventa una scheda redazionale quando aderiscono. noindex, fuori sitemap.
+ */
+import Base from '../layouts/Base.astro';
+interface Fact { k: string; v: string }
+interface Ev { d: string; t: string; s: string }
+interface Props {
+  section: string; sectionUrl: string; kind: string;
+  title: string; lead: string; images: [string, string][];
+  facts: Fact[]; events: Ev[];
+  bookTitle: string; bookText: string; fields: [string, string][]; bookBtn: string;
+  price: string; listPrice: string; extra: string[];
+}
+const p = Astro.props;
+const alt = { it: Astro.url.pathname, de: Astro.url.pathname, en: Astro.url.pathname };
+const rows: [string, boolean | string, boolean | string][] = [
+  ['Scheda in italiano, tedesco e inglese', true, true],
+  ['Link al sito ufficiale', true, true],
+  ['Galleria fotografica', false, 'Fino a 10 foto'],
+  ['Testi vostri, tradotti dalla redazione', false, true],
+  ['Richieste e prenotazioni dirette, senza commissioni', false, true],
+  ['Eventi e serate nel calendario di Lovejesolo', false, true],
+  ...p.extra.map((e) => [e, false, true] as [string, boolean, boolean]),
+];
+const cell = (v: boolean | string) => (v === true ? '✓' : v === false ? '·' : v);
+---
+<Base lang="it" title={`${p.title} (scheda dimostrativa)`} description={`Esempio di scheda completa nella sezione ${p.section} di Lovejesolo.`} alternates={alt} noindex image={p.images[0][0]}>
+  <div class="pl-banner">Scheda dimostrativa · Così diventa una scheda completa nella sezione {p.section} di Lovejesolo. Nomi, testi e dati sono di esempio.</div>
+  <div class="pl-gal wrap">
+    {p.images.map(([src, a], i) => <figure class={i === 0 ? 'big' : ''}><img src={src} alt={a} loading={i === 0 ? 'eager' : 'lazy'} />{i === 0 && <span class="pl-count">Galleria fino a 10 foto</span>}</figure>)}
+  </div>
+  <div class="detail wrap pl-detail">
+    <article class="detail-main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Lovejesolo</a><span aria-hidden="true">/</span><a href={p.sectionUrl}>{p.section}</a><span aria-hidden="true">/</span><span>{p.kind}</span></nav>
+      <span class="tag">{p.section} · {p.kind}</span>
+      <h1>{p.title}</h1>
+      <p class="lead-text">{p.lead}</p>
+      <div class="facts">{p.facts.map((f) => <div><span>{f.k}</span><b>{f.v}</b></div>)}</div>
+      <div class="prose"><slot /></div>
+      {p.events.length > 0 && (
+        <section class="pl-ev">
+          <h2>In calendario</h2>
+          <ul>{p.events.map((e) => <li><b>{e.d}</b><span>{e.t}</span><small>{e.s}</small></li>)}</ul>
+        </section>
+      )}
+    </article>
+    <aside class="aside">
+      <h2 style="font-size:24px">{p.bookTitle}</h2>
+      <p>{p.bookText}</p>
+      <form class="pl-form" onsubmit="return false">
+        {p.fields.map(([l, ph]) => <label><span>{l}</span><input type="text" placeholder={ph} disabled /></label>)}
+        <button class="btn btn-primary" type="button" disabled>{p.bookBtn}</button>
+      </form>
+      <a class="btn btn-ghost" href="#" onclick="return false">Sito ufficiale</a>
+      <p style="font-size:13px">La richiesta arriva direttamente al partner, senza intermediari e senza commissioni.</p>
+    </aside>
+  </div>
+  <section class="wrap pl-cmp-w"><div class="pl-cmp">
+    <div class="eyebrow">Per i gestori</div>
+    <h2>Scheda redazionale e scheda completa</h2>
+    <p>Oggi ogni attività della sezione {p.section} ha una scheda redazionale gratuita, compilata da noi con le informazioni pubbliche. <a class="lnk" href={p.sectionUrl}>Guarda le schede di oggi →</a></p>
+    <table>
+      <thead><tr><th></th><th>Redazionale<small>Gratuita</small></th><th>Completa<small>{p.price} per i primi 12 mesi</small></th></tr></thead>
+      <tbody>{rows.map(([l, a, b]) => <tr><td>{l}</td><td class={a === true ? 'y' : 'n'}>{cell(a)}</td><td class={b === true ? 'y' : ''}>{cell(b)}</td></tr>)}</tbody>
+    </table>
+    <p class="pl-cond">Condizione di lancio: <strong>{p.price}</strong> invece di {p.listPrice} per i primi 12 mesi, per chi aderisce entro il 31 gennaio 2027. IVA esclusa, senza rinnovo automatico.</p>
+    <p class="pl-cond">Per la massima visibilità c'è anche la formula In Evidenza: posizione in testa alla sezione e nella pagina del paese, bollino "Consigliato da Lovejesolo" e un articolo redazionale dedicato nelle tre lingue.</p>
+    <a class="btn btn-primary" href={`mailto:info@lovejesolo.eu?subject=${encodeURIComponent('Scheda completa ' + p.section)}`}>Attiva la scheda completa</a>
+  </div></section>
+</Base>

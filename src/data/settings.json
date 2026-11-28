@@ -1,0 +1,37 @@
+{
+ "contactEmail": "info@lovejesolo.eu",
+ "company": "UN1QUE S.R.L. · Contrada Santa Chiara 31, 25125 Brescia (BS) · P.IVA e C.F. 04491740983",
+ "partners": [
+  {
+   "name": "8tees",
+   "url": "https://8tees.it",
+   "logo": "/img/sponsor-8tees.png"
+  },
+  {
+   "name": "Social Heroes",
+   "url": "https://socialheroes.it",
+   "logo": "/img/sponsor-socialheroes.png"
+  },
+  {
+   "name": "BrandSpecialist",
+   "url": "https://brandspecialist.it",
+   "logo": "/img/sponsor-brandspecialist.png"
+  },
+  {
+   "name": "Radart",
+   "url": "/diventa-partner/#radart",
+   "logo": "/img/sponsor-radart.png"
+  }
+ ],
+ "social": {
+  "instagram": "https://www.instagram.com/lovegarda.eu/",
+  "facebook": "https://www.facebook.com/profile.php?id=61595083060208",
+  "tiktok": "https://www.tiktok.com/@love_gardaeu",
+  "youtube": ""
+ },
+ "newsletter": {
+  "action": "",
+  "note": "Lasciare vuoto per usare Netlify Forms; altrimenti URL del modulo Brevo/Mailchimp"
+ },
+ "_note": "Modificabile dal pannello /admin. partners: elenco di {name, url, logo}. Se vuoto, la striscia mostra 'Il tuo spazio qui'."
+}

@@ -1,0 +1,51 @@
+---
+/**
+ * Spazio "In evidenza" in collaborazione con GetYourGuide.
+ * Schede statiche con link di affiliazione: nessuno script né cookie di terze parti.
+ */
+import type { Lang } from '../lib/i18n';
+import gyg from '../data/gyg.json';
+interface Props { lang: Lang; place?: string; campaign: string; title?: string }
+const { lang, place, campaign, title } = Astro.props;
+const host = { it: 'https://www.getyourguide.it', de: 'https://www.getyourguide.de', en: 'https://www.getyourguide.com' }[lang];
+const link = (q: string) => `${host}/s/?q=${encodeURIComponent(q)}&partner_id=${gyg.partnerId}&cmp=${encodeURIComponent(campaign)}`;
+const L = (o: Record<Lang, string>) => o[lang];
+const label = L({ it: 'In collaborazione con GetYourGuide', de: 'In Zusammenarbeit mit GetYourGuide', en: 'In partnership with GetYourGuide' });
+const cta = L({ it: 'Scopri e prenota', de: 'Entdecken und buchen', en: 'Discover and book' });
+const items = place
+  ? [{ q: place, img: '', t: { it: `Cose da fare a ${place}`, de: `Erlebnisse in ${place}`, en: `Things to do in ${place}` }, s: { it: 'Tour, visite guidate e attività con prenotazione online', de: 'Touren, Führungen und Aktivitäten online buchen', en: 'Tours, guided visits and activities to book online' } }]
+  : gyg.themes;
+---
+{gyg.partnerId && (
+  <section class="gyg wrap" aria-label={label}>
+    <div class="gyg-head">
+      <div><div class="eyebrow">{L({ it: 'In evidenza', de: 'Empfohlen', en: 'Featured' })}</div>{title && <h2>{title}</h2>}</div>
+      <span class="gyg-label">{label}</span>
+    </div>
+    <div class={`gyg-grid${place ? ' one' : ''}`}>
+      {items.map((x: any) => (
+        <a class="gyg-card" href={link(x.q)} target="_blank" rel="sponsored noopener">
+          {x.img && <img src={x.img} alt="" loading="lazy" width="700" height="466" />}
+          <div class="gyg-body"><h3>{L(x.t)}</h3><p>{L(x.s)}</p><span class="lnk">{cta} →</span></div>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
+<style>
+  .gyg{padding-block:8px 64px;display:flex;flex-direction:column;gap:20px}
+  .gyg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .gyg-head h2{margin:6px 0 0}
+  .gyg-label{font-size:13px;color:var(--grigio);border:1px solid var(--filo);border-radius:999px;padding:6px 12px;background:var(--carta)}
+  .gyg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .gyg-grid.one{grid-template-columns:minmax(0,1fr)}
+  .gyg-card{display:flex;flex-direction:column;background:var(--carta);border:1px solid var(--filo);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .3s,box-shadow .3s}
+  .gyg-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+  .gyg-card img{width:100% !important;height:190px !important;object-fit:cover;display:block}
+  .gyg-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+  .gyg-body h3{margin:0;font-size:19px}
+  .gyg-body p{margin:0;color:var(--grigio);font-size:14px}
+  .gyg-grid.one .gyg-body{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px 24px}
+  @container site (max-width:1100px){.gyg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @container site (max-width:560px){.gyg-grid{grid-template-columns:minmax(0,1fr)}}
+</style>

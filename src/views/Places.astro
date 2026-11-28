@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { t, url, SPONDE, type Lang, SEO } from '../lib/i18n';
+import { getPlaces } from '../lib/data';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const places = await getPlaces(lang);
+---
+<Base lang={lang} title={SEO.localita[lang].t} description={SEO.localita[lang].d} alternates={alternates} current="localita">
+  <PageHead eyebrow={T.places.eyebrow} title={T.places.title} intro={T.places.listIntro} crumbs={[['Lovejesolo', url(lang)], [T.nav.localita, '']]} />
+  <div class="wrap">
+    <div class="xgrid">
+      {places.map((p) => (
+        <a class="xcard" href={url(lang, 'localita', p.slug)}>
+          <div class="foto" style="height:auto"><img class="in" src={p.data.image} alt={p.data.name} loading="lazy" width="640" height="500" style="height:260px" /></div>
+          <div class="xbody"><span class="tag">{SPONDE[p.data.sponda as keyof typeof SPONDE][lang]}</span><h3>{p.data.name}</h3><p style="margin:0;color:var(--grigio)">{p.data.tagline}</p></div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

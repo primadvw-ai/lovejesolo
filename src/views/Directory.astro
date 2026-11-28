@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, type Lang } from '../lib/i18n';
+import { DIR, kindLabel, type DirKey } from '../lib/directory';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; d: DirKey; alternates: Record<Lang, string> }
+const { lang, d, alternates } = Astro.props;
+const T = t(lang);
+const C = DIR[d];
+const name = T.nav[d];
+const blocks = C.blocks.map((b) => ({ ...b, list: C.items.filter(b.match) })).filter((b) => b.list.length);
+const jsonld = [
+  crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name, url: alternates[lang] }]),
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: C.items.map((i, n) => ({ '@type': 'ListItem', position: n + 1, url: `https://lovejesolo.eu${url(lang, d, i.slug)}`, name: i.name })) },
+];
+---
+<Base lang={lang} title={C.seo[lang].t} description={C.seo[lang].d} image={C.image} alternates={alternates} current={d} jsonld={jsonld}>
+  <PageHead eyebrow={C.eyebrow[lang]} title={C.title[lang]} intro={C.intro(C.items.length)[lang]} crumbs={[['Lovejesolo', url(lang)], [name, '']]}>
+    <nav class="bk-chips" aria-label={name}>
+      {blocks.map((b) => <a class="chip" href={`#${b.key}`}>{b.label[lang]} <small>{b.list.length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {blocks.map((b) => (
+      <section class="bk-cat" id={b.key}>
+        <div class="bk-cat-head"><div><div class="eyebrow">{C.eyebrow[lang]}</div><h2>{b.label[lang]}</h2></div></div>
+        <div class="bk-grid">
+          {b.list.map((i) => (
+            <a class="bk-card gf-card" href={url(lang, d, i.slug)}>
+              <div class={`gf-top dr-top k-${i.kind}`}><span class="dr-kind">{kindLabel(d, i.kind, lang)}</span></div>
+              <div class="bk-body">
+                <h3>{i.name}</h3>
+                <p>{i.town}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info gf-claim">
+      <div>
+        <h2>{C.owner[lang]}</h2>
+        <p>{C.claimBody[lang]}</p>
+      </div>
+      <div class="gf-claim-cta">
+        <a class="btn btn-primary" href={`mailto:info@lovejesolo.eu?subject=${encodeURIComponent('Scheda ' + name + ' Lovejesolo')}`}>{({ it: 'Completa la scheda', de: 'Eintrag vervollständigen', en: 'Complete your listing' })[lang]}</a>
+        <a class="lnk" href={url(lang, 'partner')}>{T.nav.partner} →</a>
+      </div>
+    </aside>
+    <p class="verify">{C.verify[lang]}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

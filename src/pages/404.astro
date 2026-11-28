@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { t } from '../lib/i18n';
+const T = t('it');
+---
+<Base lang="it" title={T.common.notFound} alternates={{ it: '/404', de: '/404', en: '/404' }} noindex>
+  <div class="page-head wrap" style="padding-block:120px">
+    <img src="/img/heart.png" alt="" width="60" height="72" />
+    <h1>{T.common.notFound}</h1>
+    <p>{T.common.notFoundText}</p>
+    <p><a class="btn btn-primary" href="/">{T.common.goHome}</a> <a class="btn btn-ghost" href="/de/">Startseite</a> <a class="btn btn-ghost" href="/en/">Home</a></p>
+  </div>
+</Base>

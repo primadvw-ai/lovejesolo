@@ -1,0 +1,24 @@
+---
+/** Scheda esperienza GetYourGuide nello stesso formato delle schede del portale (link di affiliazione). */
+import { t, XP_CATS, type Lang } from '../lib/i18n';
+import gyg from '../data/gyg.json';
+interface Props { lang: Lang; x: any; premium?: boolean; campaign: string }
+const { lang, x, premium = true, campaign } = Astro.props;
+const T = t(lang);
+const host = { it: 'https://www.getyourguide.it', de: 'https://www.getyourguide.de', en: 'https://www.getyourguide.com' }[lang];
+const href = `${host}/s/?q=${encodeURIComponent(x.q)}&partner_id=${gyg.partnerId}&cmp=${encodeURIComponent(campaign)}`;
+const cat = XP_CATS[x.cat as keyof typeof XP_CATS][lang];
+const title = x.t[lang];
+---
+<a class="xcard" href={href} target="_blank" rel="sponsored noopener" data-c={x.cat} data-s={premium ? 'g' : undefined} data-text={`${title} ${x.s[lang]} ${x.place} ${cat}`} draggable="false">
+  <div class="foto">
+    <img class="in" src={x.img} alt={title} loading="lazy" width="640" height="460" />
+    <span class="badge"><img src="/img/heart.png" alt="" width="16" height="19" />{T.xp.recommended}</span>
+  </div>
+  <div class="xbody">
+    <span class="tag">{cat}</span>
+    <h3>{title}</h3>
+    <div class="meta"><span><svg class="ico"><use href="#i-clock" /></svg>{x.dur[lang]}</span><span><svg class="ico"><use href="#i-pin" /></svg>{x.place}</span></div>
+    <div class="xfoot"><span class="partner"><i></i>GetYourGuide</span>{x.priceFrom != null && <span class="price">{T.xp.from} <strong>{x.priceFrom} €</strong></span>}</div>
+  </div>
+</a>

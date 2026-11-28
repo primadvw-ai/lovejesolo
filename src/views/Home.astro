@@ -1,0 +1,193 @@
+---
+import { ORG } from '../lib/seo';
+import Base from '../layouts/Base.astro';
+import XCard from '../components/XCard.astro';
+import GygCard from '../components/GygCard.astro';
+import Stay22 from '../components/Stay22.astro';
+import gyg from '../data/gyg.json';
+import Newsletter from '../components/Newsletter.astro';
+import PartnerBand from '../components/PartnerBand.astro';
+import { t, url, XP_CATS, EV_CATS, artCat, type Lang } from '../lib/i18n';
+import { getExperiences, getArticles, getPlaces, upcomingEvents, feed, meteo, avvisi, mercati, fmtDate, readingTime } from '../lib/data';
+
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const xps = await getExperiences(lang);
+const cats = Object.keys(XP_CATS).filter((c) => xps.some((x) => x.data.category === c));
+const articles = await getArticles(lang);
+const places = (await getPlaces(lang)).filter((p) => p.data.featured).slice(0, 5);
+// Le notizie della redazione vanno in evidenza; senza notizie restano le guide.
+const newsArts = articles.filter((a) => a.data.news);
+const lead = newsArts[0] ?? articles.find((a) => a.data.featured) ?? articles[0];
+const guides = articles.filter((a) => !a.data.news && a.data.featured).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const side = newsArts.length > 1 ? newsArts.slice(1, 5) : articles.filter((a) => a !== lead).slice(0, 3);
+const news = feed.items.slice(0, 4);
+const today = new Date().toISOString().slice(0, 10);
+const evs = upcomingEvents();
+const todayCount = evs.filter((e) => e.start <= today && e.end >= today).length;
+const nextEvents = evs.filter((e) => e.start >= today || e.end === today).filter((e) => e.end <= e.start || (Date.parse(e.end) - Date.parse(e.start)) < 1000 * 60 * 60 * 24 * 10).slice(0, 4);
+const m = (meteo.points as any[])[0];
+const ferries = (avvisi.items as any[]).length;
+const romeNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Rome' }));
+const MN: Record<string, number> = { gen: 1, feb: 2, mar: 3, apr: 4, mag: 5, giu: 6, lug: 7, ago: 8, set: 9, ott: 10, nov: 11, dic: 12 };
+const inSeason = (m: any) => { if (!m.season) return true; const [a, b] = m.season.split('-'); const mo = romeNow.getMonth() + 1; return mo >= MN[a] && mo <= MN[b]; };
+const nthWeek = Math.ceil(romeNow.getDate() / 7);
+const inWeek = (m: any) => !m.weeks || m.weeks === 'alterne' || String(m.weeks).split(',').map(Number).includes(nthWeek);
+const mkToday = (mercati.markets as any[]).filter((m) => m.day === romeNow.getDay() && inSeason(m) && inWeek(m));
+const L = (it: string, de: string, en: string) => (lang === 'it' ? it : lang === 'de' ? de : en);
+
+const SLIDES = [
+  { img: '/img/hero-1.jpg', place: { it: 'Jesolo Lido', de: 'Jesolo Lido', en: 'Jesolo Lido' } },
+  { img: '/img/hero-2.jpg', place: { it: 'La spiaggia', de: 'Der Strand', en: 'The beach' } },
+  { img: '/img/hero-3.jpg', place: { it: 'Il faro di Piave Vecchia', de: 'Der Leuchtturm Piave Vecchia', en: 'The Piave Vecchia lighthouse' } },
+  { img: '/img/hero-4.jpg', place: { it: 'Punta Sabbioni e la laguna', de: 'Punta Sabbioni und die Lagune', en: 'Punta Sabbioni and the lagoon' } },
+];
+const WX = {
+  it: { clear: 'sereno', cloudy: 'nuvoloso', fog: 'nebbia', rain: 'pioggia', snow: 'neve', storm: 'temporale' },
+  de: { clear: 'klar', cloudy: 'bewölkt', fog: 'Nebel', rain: 'Regen', snow: 'Schnee', storm: 'Gewitter' },
+  en: { clear: 'clear', cloudy: 'cloudy', fog: 'fog', rain: 'rain', snow: 'snow', storm: 'storm' },
+}[lang];
+function wxGroup(c?: number) { if (c == null) return 'cloudy'; if (c === 0) return 'clear'; if (c <= 3) return 'cloudy'; if (c <= 48) return 'fog'; if (c <= 67 || (c >= 80 && c <= 82)) return 'rain'; if (c <= 77 || c === 85 || c === 86) return 'snow'; return 'storm'; }
+const updated = meteo.updated ? new Date(meteo.updated).toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' }) : '--:--';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Lovejesolo', url: 'https://lovejesolo.eu' + alternates[lang], inLanguage: lang, description: T.claim, publisher: { '@type': 'Organization', name: 'Lovejesolo' } }, ORG];
+---
+<Base lang={lang} title={`Lovejesolo · ${T.claim}`} alternates={alternates} overHero jsonld={jsonld}>
+  <section class="hero" id="hero" aria-label={T.claim}>
+    <div class="slides" id="slides" aria-hidden="true">
+      {SLIDES.map((s, i) => <div class={`slide${i === 0 ? ' is-active' : ''}`} style={i === 0 ? `background-image:url(${s.img})` : undefined} data-bg={s.img} data-place={s.place[lang]}></div>)}
+    </div>
+    <div class="veil" aria-hidden="true"></div>
+    <div class="hero-in wrap">
+      <div class="eyebrow">{T.hero.eyebrow}</div>
+      <h1><span class="ln"><span>{T.hero.a}</span></span><span class="ln"><span>{T.hero.pre} <span class="rot" id="rot" data-words={JSON.stringify(T.hero.words)}><em class="w">{T.hero.words[0]}</em></span><img class="hheart" src="/img/heart.png" alt="" width="60" height="72" /></span></span></h1>
+      <p>{T.hero.sub}</p>
+      <div class="ctas"><a class="btn btn-primary" href={url(lang, 'esperienze')}>{T.hero.cta1}</a><a class="btn btn-light" href={url(lang, 'eventi')}>{T.hero.cta2}</a></div>
+    </div>
+    <div class="hero-foot wrap">
+      <div class="hcap"><span class="num" id="snum">01 / 0{SLIDES.length}</span><span class="place" id="place">{SLIDES[0].place[lang]}</span></div>
+      <div class="dots" role="group" aria-label={T.hero.images}>
+        {SLIDES.map((_, i) => <button type="button" class={`dot${i === 0 ? ' is-active' : ''}`} aria-label={`${T.hero.images} ${i + 1}`}><i></i></button>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="oggi wrap" id="oggi" data-meteo={m ? `${m.lat},${m.lon}` : '45.6905,13.1356'} data-codes={JSON.stringify(WX)}>
+    <div class="head"><div class="eyebrow">{T.oggi.title}</div><small>{T.oggi.updated} <span id="ora">{updated}</span></small></div>
+    <div class="tiles t6">
+      <div class="tile"><div class="ic"><svg class="ico spin"><use href="#i-sun" /></svg></div><div class="v"><span>{T.oggi.meteo}, {m?.name ?? 'Jesolo'}</span><strong><b id="m-temp">{m?.temp != null ? Math.round(m.temp) : '--'}</b>°C <span id="m-label" style="font-size:inherit;color:inherit">{WX[wxGroup(m?.code) as keyof typeof WX]}</span></strong></div></div>
+      <div class="tile"><div class="ic"><svg class="ico wind"><use href="#i-wind" /></svg></div><div class="v"><span>{T.oggi.wind}</span><strong><span id="m-dir" style="font-size:inherit;color:inherit">{m?.dirName ?? ''}</span> <b id="m-wind">{m?.wind != null ? Math.round(m.wind) : '--'}</b> km/h</strong></div></div>
+      <a class="tile" href="https://www.visitjesolo.it" target="_blank" rel="noopener"><div class="ic"><svg class="ico"><use href="#i-pin" /></svg></div><div class="v"><span>{L('La spiaggia', 'Der Strand', 'The beach')}</span><strong>{L('15 km di sabbia', '15 km Sand', '15 km of sand')}</strong></div></a>
+      <a class="tile" href={url(lang, 'esperienze')}><div class="ic"><svg class="ico"><use href="#i-check" /></svg></div><div class="v"><span>{T.nav.esperienze}</span><strong><b>{xps.length + gyg.themes.length}</b> {L('idee', 'Ideen', 'ideas')}</strong></div></a>
+      <a class="tile" href={url(lang, 'notizie', 'come-arrivare-a-jesolo')}><div class="ic"><svg class="ico"><use href="#i-bus" /></svg></div><div class="v"><span>{L('Come arrivare', 'Anreise', 'Getting there')}</span><strong>{L('Auto, bus e aereo', 'Auto, Bus und Flug', 'Car, bus and plane')}</strong></div></a>
+      <a class="tile" href={url(lang, 'eventi')}><div class="ic"><svg class="ico"><use href="#i-cal" /></svg></div><div class="v"><span>{T.nav.eventi}</span><strong><b data-count={todayCount}>{todayCount}</b> {lang === 'it' ? 'oggi' : lang === 'de' ? 'heute' : 'today'}</strong></div></a>
+    </div>
+  </section>
+
+  <section class="esp" id="esperienze">
+    <div class="shead wrap">
+      <div><div class="eyebrow">{T.xp.eyebrow}</div><h2>{T.xp.title}</h2></div>
+      <div class="arrows"><button class="arrow" type="button" id="prev" aria-label={T.xp.prev}><svg class="ico"><use href="#i-left" /></svg></button><button class="arrow dark" type="button" id="next" aria-label={T.xp.next}><svg class="ico"><use href="#i-right" /></svg></button></div>
+    </div>
+    <div class="wrap"><div class="chips" role="group" aria-label={T.xp.filter} data-filter-group="#track">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">{T.xp.all}</button>
+      {cats.map((c) => <button class="chip" type="button" data-f={c} aria-pressed="false">{XP_CATS[c as keyof typeof XP_CATS][lang]}</button>)}
+    </div></div>
+    <div class="track" id="track">{gyg.themes.map((g: any) => <GygCard lang={lang} x={g} premium={true} campaign="lovejesolo-home" />)}{xps.map((x, i) => <XCard lang={lang} xp={x} eager={i < 3} />)}</div>
+    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}s.concat(q,r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("track"))</script>
+    <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+    <div class="wrap"><a class="more" href={url(lang, 'esperienze')}>{T.xp.allLink}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+  </section>
+
+  <Stay22 lang={lang} place="Jesolo" campaign="lovejesolo-home" zoom={13} lat={45.5066} lng={12.646} img="/img/hero-2.jpg" />
+
+  <section class="wrap rc-band" style="padding-top:96px">
+    <div class="shead"><div><div class="eyebrow">{L('Da non perdere', 'Nicht verpassen', "Don't miss")}</div><h2>{L('Sabbia, mare, Venezia.', 'Sand, Meer, Venedig.', 'Sand, sea, Venice.')}</h2></div><a class="more" href={url(lang, 'esperienze')}>{T.xp.allLink}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+    <div class="bento">
+      <a class="bt foto rv big" href={url(lang, 'notizie', 'presepe-di-sabbia-jesolo-2026')}><img class="in" src="/img/art-presepe.jpg" alt="" loading="lazy" width="1000" height="780" /><div class="cap"><h3>{L('Presepe di sabbia', 'Sandkrippe', 'Sand nativity')}</h3><span>{L("Diciannove sculture fino al 7 febbraio, ingresso libero", "Neunzehn Skulpturen bis 7. Februar, Eintritt frei", "Nineteen sculptures until 7 February, free entry")}</span></div></a>
+      <a class="bt foto rv" href={url(lang, 'esperienze', 'venezia-in-battello-da-punta-sabbioni')}><img class="in" src="/img/xp-venezia.jpg" alt="" loading="lazy" width="1000" height="780" /><div class="cap"><h3>{L('Venezia in battello', 'Mit dem Boot nach Venedig', 'Venice by water bus')}</h3><span>{L("Da Punta Sabbioni a San Marco", "Von Punta Sabbioni nach San Marco", "From Punta Sabbioni to St Mark's")}</span></div></a>
+      <a class="bt foto rv" href={url(lang, 'esperienze', 'laguna-del-mort')}><img class="in" src="/img/xp-mort.jpg" alt="" loading="lazy" width="1000" height="780" /><div class="cap"><h3>Laguna del Mort</h3><span>{L("La spiaggia selvaggia tra Jesolo ed Eraclea", "Der wilde Strand zwischen Jesolo und Eraclea", "The wild beach between Jesolo and Eraclea")}</span></div></a>
+    </div>
+  </section>
+
+  {nextEvents.length > 0 && (
+    <section class="home-ev wrap" style="padding-top:96px">
+      <div class="shead"><div><div class="eyebrow">{T.events.eyebrow}</div><h2>{T.events.title}</h2></div><a class="more" href={url(lang, 'eventi')}>{T.events.all}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+      <div class="evstrip">
+        {nextEvents.map((e) => (
+          <a class="evcard rv" href={e.url} target="_blank" rel="noopener">
+            <span class="when">{fmtDate(e.start, lang, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
+            <span class={`pill ${e.category}`} style="align-self:flex-start">{EV_CATS[e.category as keyof typeof EV_CATS]?.[lang]}</span>
+            <strong>{e.title}</strong>
+            <small><svg class="ico" style="width:15px;height:15px"><use href="#i-pin" /></svg>{e.town}</small>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {guides.length > 0 && (
+    <section class="wrap" id="guide" style="padding-top:96px">
+      <div class="shead"><div><div class="eyebrow">{lang === 'it' ? 'In evidenza' : lang === 'de' ? 'Im Fokus' : 'Featured'}</div><h2>{T.news.guides}</h2></div><a class="more" href={url(lang, 'notizie')}>{T.news.all}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        {guides.map((a) => (
+          <a class="sitem rv" href={url(lang, 'notizie', a.slug)}>
+            <div class="foto"><img class="in" src={a.data.image} alt={a.data.title} loading="lazy" width="300" height="220" /></div>
+            <div><span class="tag">{artCat(a.data.category, lang)}</span><h3>{a.data.title}</h3><span class="date">{`${readingTime(a.body ?? '')} ${T.news.read}`}</span></div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="news wrap" id="notizie">
+    <div class="shead"><div><div class="eyebrow">{T.news.eyebrow}</div><h2>{T.news.title}</h2></div><a class="more" href={url(lang, 'notizie')}>{T.news.all}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+    <div class="ngrid">
+      {lead && (
+        <a class="lead rv" href={url(lang, 'notizie', lead.slug)}>
+          <div class="foto"><img class="in" src={lead.data.image} alt={lead.data.title} loading="lazy" width="1100" height="800" /></div>
+          <span class="tag">{artCat(lead.data.category, lang)}</span>
+          <div><h3>{lead.data.title}</h3></div>
+          <p>{lead.data.summary}</p>
+        </a>
+      )}
+      <div class="side">
+        {side.map((a) => (
+          <a class="sitem rv" href={url(lang, 'notizie', a.slug)}>
+            <div class="foto"><img class="in" src={a.data.image} alt={a.data.title} loading="lazy" width="300" height="220" /></div>
+            <div><span class="tag">{artCat(a.data.category, lang)}</span><h3>{a.data.title}</h3><span class="date">{a.data.news ? fmtDate(a.data.date.toISOString().slice(0, 10), lang, { day: 'numeric', month: 'short' }) + (a.data.source ? ` · ${T.news.source}: ${a.data.source}` : '') : `${readingTime(a.body ?? '')} ${T.news.read}`}</span></div>
+          </a>
+        ))}
+        {news.length > 0 && (
+          <div class="feed rv">
+            <div class="top"><span class="eyebrow">{T.news.others}</span><span class="live"><i></i>{T.news.live}</span></div>
+            <div>
+              {news.map((n) => (
+                <a class="fitem" href={n.url} target="_blank" rel="noopener">
+                  <span><b>{n.title}</b><small>{n.sourceName} · {fmtDate(n.date.slice(0, 10), lang, { day: 'numeric', month: 'short' })}</small></span>
+                  <svg class="ico" style="color:var(--grigio)"><use href="#i-ext" /></svg>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section class="sponde wrap" id="sponde">
+    <div class="shead"><div><div class="eyebrow">{T.places.eyebrow}</div><h2>{T.places.title}</h2></div><a class="more" href={url(lang, 'localita')}>{T.places.all}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
+    <div class="bento">
+      {places.map((p, i) => (
+        <a class={`bt foto rv${i === 0 ? ' big' : ''}`} href={url(lang, 'localita', p.slug)}>
+          <img class="in" src={p.data.image} alt={p.data.name} loading="lazy" width="1000" height="780" />
+          <div class="cap"><h3>{p.data.name}</h3><span>{p.data.tagline}</span><span class="go">{T.places.explore}<svg class="ico" style="width:16px;height:16px"><use href="#i-arrow" /></svg></span></div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <PartnerBand lang={lang} />
+  <Newsletter lang={lang} />
+
+</Base>

@@ -1,0 +1,42 @@
+---
+import { t, url, LANGS, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; alternates: Record<Lang, string>; overHero?: boolean; current?: string }
+const { lang, alternates, overHero = false, current } = Astro.props;
+const T = t(lang);
+const nav = [
+  ['esperienze', url(lang, 'esperienze')],
+  ['eventi', url(lang, 'eventi')],
+  ['mercati', url(lang, 'mercati')],
+  ['notizie', url(lang, 'notizie')],
+  ['localita', url(lang, 'localita')],
+] as const;
+const main = nav;
+const NYE = { it: 'Natale', de: 'Weihnachten', en: 'Christmas' }[lang];
+const nyeUrl = url(lang, 'notizie', 'presepe-di-sabbia-jesolo-2026');
+---
+<div class="topbar wrap">
+  <span class="claim">{T.claim}</span>
+  <nav class="lang" aria-label="Lingua / Sprache / Language">
+    {LANGS.map((l) => <a href={alternates[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} class={l === lang ? 'on' : ''}>{l.toUpperCase()}</a>)}
+  </nav>
+</div>
+<header class="main" data-over-hero={overHero ? 'true' : undefined}>
+  <div class="hbar wrap">
+    <a class="logo" href={url(lang)} aria-label={T.home}>
+      <img class="lg-l" src="/img/logo-light.png" alt="Love Jesolo" width="234" height="58" />
+      {overHero && <img class="lg-d" src="/img/logo-dark.png" alt="" width="234" height="58" />}
+    </a>
+    <nav class="menu" aria-label="Menu">
+      {main.map(([k, href]) => <a href={href} aria-current={current === k ? 'page' : undefined}>{T.nav[k]}</a>)}
+    </nav>
+    <div class="hactions">
+      <a class="btn btn-primary" href={nyeUrl}>{NYE}</a>
+      <button class="iconbtn burger" type="button" aria-label={T.openMenu} data-open={T.openMenu} data-close={T.closeMenu} aria-expanded="false" aria-controls="drawer" id="burger"><span class="lines"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Menu">
+    {nav.map(([k, href]) => <a href={href}>{T.nav[k]}</a>)}
+    <a href={url(lang, 'partner')}>{T.nav.partner}</a>
+    <a class="btn btn-primary" href={nyeUrl}>{NYE}</a>
+  </nav>
+</header>
