@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { routes, CATS, CAT, DIFF, oneWay, routePath, fmtKm } from '../lib/bike';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
+const intro = L({
+  it: `${routes.length} percorsi in piano tra Jesolo e la laguna: il lungomare dal faro a Cortellazzo, l’anello del Piave, la penisola fino a Punta Sabbioni e la strada di Lio Piccolo. Per ognuno trovi distanza, difficoltà, il tracciato e la traccia GPX.`,
+  de: `${routes.length} flache Routen zwischen Jesolo und der Lagune: die Strandpromenade vom Leuchtturm bis Cortellazzo, die Piave-Runde, die Halbinsel bis Punta Sabbioni und die Straße nach Lio Piccolo. Zu jeder Route gibt es Distanz, Schwierigkeit, Verlauf und GPX-Track.`,
+  en: `${routes.length} flat routes between Jesolo and the lagoon: the seafront from the lighthouse to Cortellazzo, the Piave loop, the peninsula to Punta Sabbioni and the road to Lio Piccolo. Each comes with distance, difficulty, route outline and GPX track.`,
+});
+const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
+---
+<Base lang={lang} title={SEO.bike[lang].t} description={SEO.bike[lang].d} image="/img/hero-1.jpg" alternates={alternates} current="bike" jsonld={jsonld}>
+  <PageHead eyebrow={L({ it: 'Percorsi in bici', de: 'Radrouten', en: 'Bike routes' })} title={L({ it: 'Jesolo in bici, tra il mare e la laguna.', de: 'Jesolo mit dem Rad, zwischen Meer und Lagune.', en: 'Jesolo by bike, between the sea and the lagoon.' })} intro={intro} crumbs={[['Lovejesolo', url(lang)], [T.nav.bike, '']]}>
+    <nav class="bk-chips" aria-label={T.nav.bike}>
+      {CATS.map((c) => <a class="chip" href={`#${c}`}>{CAT[c].label[lang]} <small>{routes.filter((r) => r.cat === c).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {CATS.map((c) => (
+      <section class="bk-cat" id={c}>
+        <div class="bk-cat-head">
+          <div>
+            <div class="eyebrow">{CAT[c].label[lang]}</div>
+            <h2>{CAT[c].claim[lang]}</h2>
+            <p>{CAT[c].intro[lang]}</p>
+          </div>
+        </div>
+        <div class="bk-grid">
+          {routes.filter((r) => r.cat === c).map((r) => { const p = routePath(r.poly, 320, 200, 18); return (
+            <a class="bk-card" href={url(lang, 'bike', r.slug)}>
+              <div class="bk-map">
+                <svg viewBox="0 0 320 200" aria-hidden="true"><path d={p.d} />{p.start && <circle cx={p.start[0]} cy={p.start[1]} r="5" />}</svg>
+                <span class="bk-n">{String(r.n).padStart(2, '0')}</span>
+              </div>
+              <div class="bk-body">
+                <span class={`bk-diff d-${r.diff}`}>{DIFF[r.diff][lang]}</span>
+                <h3>{r.name}</h3>
+                <div class="bk-stats"><span>{kmLabel(r)}</span><span>↗ {r.gain} m</span></div>
+                <p>{r.start.split(',')[0]}{r.family ? L({ it: ' · per famiglie', de: ' · für Familien', en: ' · family-friendly' }) : ''}</p>
+              </div>
+            </a>
+          ); })}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info">
+      <div>
+        <h2>{L({ it: 'Pedalare in sicurezza', de: 'Sicher unterwegs', en: 'Ride safely' })}</h2>
+        <ul>
+          <li>{L({ it: 'Casco sempre, e bici controllata prima di partire: freni, luci e gomme.', de: 'Immer Helm tragen und das Rad vor der Fahrt prüfen: Bremsen, Licht und Reifen.', en: 'Always wear a helmet and check your bike before setting off: brakes, lights and tyres.' })}</li>
+          <li>{L({ it: 'Luci accese e catarifrangenti, soprattutto al tramonto e sulle strade di collina.', de: 'Licht an und Reflektoren, vor allem bei Sonnenuntergang und auf den Hügelstraßen.', en: 'Lights on and reflectors, especially at sunset and on hill roads.' })}</li>
+          <li>{L({ it: 'Segnala ogni manovra, mantieni la distanza e niente telefono durante la marcia.', de: 'Jedes Manöver anzeigen, Abstand halten und kein Handy während der Fahrt.', en: 'Signal every move, keep your distance and no phone while riding.' })}</li>
+          <li>{L({ it: 'Porta con te acqua, un kit di riparazione e i documenti.', de: 'Wasser, Flickzeug und Ausweis dabeihaben.', en: 'Carry water, a repair kit and your ID.' })}</li>
+        </ul>
+      </div>
+      <div>
+        <h2>{L({ it: 'Bici, noleggi e battelli', de: 'Rad, Verleih und Boote', en: 'Bikes, rentals and boats' })}</h2>
+        <p>{L({ it: 'A Jesolo e lungo il litorale ci sono molti noleggi di bici ed e-bike. A Punta Sabbioni partono i battelli per Venezia, dove in centro storico la bici non si usa: la si lascia sulla terraferma.', de: 'In Jesolo und an der Küste gibt es viele Rad- und E-Bike-Verleihe. In Punta Sabbioni fahren die Boote nach Venedig ab, wo man in der Altstadt nicht Rad fährt: das Rad bleibt auf dem Festland.', en: 'There are plenty of bike and e-bike rentals in Jesolo and along the coast. Boats to Venice leave from Punta Sabbioni; bikes are not used in Venice’s historic centre, so leave yours on the mainland.' })}</p>
+        <p><a class="lnk" href={url(lang, 'notizie', 'come-arrivare-a-jesolo')}>{L({ it: 'Treni e come arrivare', de: 'Bahn und Anreise', en: 'Trains and getting there' })} →</a><br /><a class="lnk" href={url(lang, 'esperienze')}>{L({ it: 'Cosa fare a Jesolo', de: 'Erlebnisse in Jesolo', en: 'Things to do in Jesolo' })} →</a></p>
+      </div>
+    </aside>
+    <p class="verify">{L({ it: 'Tracciati calcolati su dati © OpenStreetMap contributors (ODbL). ', de: 'Routen berechnet mit Daten © OpenStreetMap contributors (ODbL). ', en: 'Routes calculated from © OpenStreetMap contributors data (ODbL). ' })}{L({ it: 'Le condizioni di strade, ciclabili e sentieri cambiano con meteo e stagioni: prima di partire verifica il percorso e le tue capacità.', de: 'Der Zustand von Straßen, Radwegen und Pfaden ändert sich mit Wetter und Jahreszeit: Route und eigene Fähigkeiten vor dem Start prüfen.', en: 'Road, cycle path and trail conditions change with weather and seasons: check the route and your own ability before setting off.' })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

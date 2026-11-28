@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, url, type Lang } from '../lib/i18n';
+import { routes, CAT, DIFF, NOTES, oneWay, routePath, profilePath, fmtKm, type BikeRoute } from '../lib/bike';
+import { abs, crumbs } from '../lib/seo';
+interface Props { lang: Lang; r: BikeRoute; alternates: Record<Lang, string> }
+const { lang, r, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const cat = CAT[r.cat].label[lang];
+const map = routePath(r.poly, 800, 520, 28);
+const prof = profilePath(r.prof, 800, 150, 8);
+const ow = oneWay(r);
+const kmTxt = `${fmtKm(r.km, lang)} km${ow ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
+const startTown = r.start.split(',')[0];
+const tn = false;
+const title = L({ it: `${r.name}, percorso in bici a Jesolo`, de: `${r.name}, Radroute in Jesolo`, en: `${r.name}, bike route in Jesolo` });
+const summary = L({
+  it: `Percorso in bici da ${startTown}: ${kmTxt}, ${r.gain} m di dislivello, livello ${DIFF[r.diff].it.toLowerCase()}. Traccia GPX, profilo e QR code.`,
+  de: `Radroute ab ${startTown}: ${kmTxt}, ${r.gain} Höhenmeter, Schwierigkeit ${DIFF[r.diff].de.toLowerCase()}. GPX-Track, Höhenprofil und QR-Code.`,
+  en: `Bike route from ${startTown}: ${kmTxt}, ${r.gain} m of climbing, ${DIFF[r.diff].en.toLowerCase()} difficulty. GPX track, profile and QR code.`,
+});
+const kind = r.loop === 'loop' ? L({ it: 'Anello', de: 'Rundtour', en: 'Loop' }) : r.loop === 'ar' ? L({ it: 'Andata e ritorno', de: 'Hin und zurück', en: 'Out and back' }) : L({ it: 'Andata', de: 'Streckentour', en: 'Point to point' });
+const same = routes.filter((x) => x.cat === r.cat && x.slug !== r.slug);
+const apps = [
+  ['Komoot', r.links.komoot],
+  ['Wikiloc', r.links.wikiloc],
+  ['Outdooractive', r.links.outdooractive],
+  ['Ride with GPS', r.links.rwgps],
+].filter(([, h]) => h) as [string, string][];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'TouristTrip', name: title, description: summary, touristType: cat, itinerary: { '@type': 'Place', name: startTown, address: { '@type': 'PostalAddress', addressLocality: startTown, addressCountry: 'IT' } } },
+  crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name: T.nav.bike, url: url(lang, 'bike') }, { name: r.name, url: alternates[lang] }]),
+];
+---
+<Base lang={lang} title={title} description={summary} image="/img/hero-1.jpg" alternates={alternates} current="bike" jsonld={jsonld}>
+  <div class="detail wrap br-detail">
+    <article class="detail-main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovejesolo</a><span aria-hidden="true">/</span><a href={url(lang, 'bike')}>{T.nav.bike}</a><span aria-hidden="true">/</span><a href={`${url(lang, 'bike')}#${r.cat}`}>{cat}</a></nav>
+      <span class="tag">{cat} · {String(r.n).padStart(2, '0')}</span>
+      <h1>{r.name}</h1>
+      <p class="lead-text">{summary}</p>
+      <div class="facts">
+        <div><span>{L({ it: 'Distanza', de: 'Distanz', en: 'Distance' })}</span><b>{kmTxt}</b></div>
+        <div><span>{L({ it: 'Dislivello', de: 'Höhenmeter', en: 'Climbing' })}</span><b>{r.gain} m</b></div>
+        <div><span>{L({ it: 'Difficoltà', de: 'Schwierigkeit', en: 'Difficulty' })}</span><b><i class={`br-dot d-${r.diff}`}></i>{DIFF[r.diff][lang]}</b></div>
+        <div><span>{L({ it: 'Tipo', de: 'Typ', en: 'Type' })}</span><b>{kind}</b></div>
+      </div>
+      {map.d && (
+        <figure class="br-map">
+          <svg viewBox="0 0 800 520" role="img" aria-label={L({ it: `Tracciato del percorso ${r.name}`, de: `Verlauf der Route ${r.name}`, en: `Route outline of ${r.name}` })}>
+            <path class="halo" d={map.d} /><path d={map.d} />
+            {map.start && <><circle cx={map.start[0]} cy={map.start[1]} r="9" /><text x={map.start[0] > 560 ? map.start[0] - 14 : map.start[0] + 14} y={map.start[1] + 5} text-anchor={map.start[0] > 560 ? 'end' : 'start'}>{startTown}</text></>}
+          </svg>
+          {prof.line && (
+            <div class="br-prof">
+              <svg viewBox="0 0 800 150" preserveAspectRatio="none" aria-hidden="true"><path class="a" d={prof.area} /><path class="l" d={prof.line} /></svg>
+              <div class="br-prof-l"><span>{prof.max} m</span><span>{prof.min} m</span></div>
+            </div>
+          )}
+          <figcaption>{L({ it: 'Tracciato e profilo altimetrico, su dati © OpenStreetMap contributors (ODbL). Per la navigazione usa la traccia GPX.', de: 'Verlauf und Höhenprofil, Daten © OpenStreetMap contributors (ODbL). Zur Navigation den GPX-Track nutzen.', en: 'Route outline and elevation profile, data © OpenStreetMap contributors (ODbL). To navigate, use the GPX track.' })}</figcaption>
+        </figure>
+      )}
+      <div class="prose">
+        <h2>{L({ it: 'Il percorso', de: 'Die Route', en: 'The route' })}</h2>
+        {r.desc && <p>{r.desc[lang]}</p>}
+        <p><strong>{L({ it: 'Partenza', de: 'Start', en: 'Start' })}:</strong> {r.start}.</p>
+        <p><strong>{L({ it: 'Si passa per', de: 'Über', en: 'Via' })}:</strong> {r.via}.</p>
+        {r.note && NOTES[r.note] && <p>{NOTES[r.note][lang]}</p>}
+        
+        <p>{L({ it: 'Le condizioni di strade e ciclabili cambiano con meteo e stagioni: prima di partire verifica il tracciato e il tuo livello di allenamento.', de: 'Der Zustand von Straßen und Radwegen ändert sich mit Wetter und Jahreszeit: Strecke und eigene Kondition vor dem Start prüfen.', en: 'Road and cycle path conditions change with weather and seasons: check the route and your own fitness before setting off.' })}</p>
+      </div>
+    </article>
+    <aside class="aside br-aside">
+      <h2 style="font-size:24px">{L({ it: 'Porta il percorso con te', de: 'Route mitnehmen', en: 'Take the route with you' })}</h2>
+      <figure class="br-qr"><img src={`/bike/qr/${r.slug}-${lang}.svg`} alt={L({ it: `QR code del percorso ${r.name}`, de: `QR-Code der Route ${r.name}`, en: `QR code for ${r.name}` })} width="210" height="210" loading="lazy" /></figure>
+      <p>{L({ it: 'Inquadra il QR code con il telefono: il percorso si apre sullo smartphone, con la traccia GPX da importare nella tua app.', de: 'QR-Code mit dem Handy scannen: Die Route öffnet sich auf dem Smartphone, mit dem GPX-Track für deine App.', en: 'Scan the QR code with your phone: the route opens on your smartphone, with the GPX track to import into your app.' })}</p>
+      {r.gpx && <a class="btn btn-primary" href={r.gpx} download>{L({ it: 'Scarica la traccia GPX', de: 'GPX-Track herunterladen', en: 'Download the GPX track' })}</a>}
+      <div class="br-apps">{apps.map(([n, h]) => <a class="btn btn-ghost" href={h} target="_blank" rel="noopener">{n}</a>)}</div>
+    </aside>
+  </div>
+  <section class="wrap br-more">
+    <h2>{L({ it: `Altri percorsi ${cat.toLowerCase()}`, de: `Weitere ${cat}-Routen`, en: `More ${cat.toLowerCase()} routes` })}</h2>
+    <div class="bk-grid">
+      {same.slice(0, 4).map((x) => { const p = routePath(x.poly, 320, 200, 18); return (
+        <a class="bk-card" href={url(lang, 'bike', x.slug)}>
+          <div class="bk-map"><svg viewBox="0 0 320 200" aria-hidden="true"><path d={p.d} />{p.start && <circle cx={p.start[0]} cy={p.start[1]} r="5" />}</svg><span class="bk-n">{String(x.n).padStart(2, '0')}</span></div>
+          <div class="bk-body"><span class={`bk-diff d-${x.diff}`}>{DIFF[x.diff][lang]}</span><h3>{x.name}</h3><div class="bk-stats"><span>{fmtKm(x.km, lang)} km</span><span>↗ {x.gain} m</span></div></div>
+        </a>
+      ); })}
+    </div>
+    <p><a class="lnk" href={url(lang, 'bike')}>{L({ it: `Tutti i ${routes.length} percorsi`, de: `Alle ${routes.length} Routen`, en: `All ${routes.length} routes` })} →</a></p>
+  </section>
+</Base>

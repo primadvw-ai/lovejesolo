@@ -6,7 +6,7 @@ const { lang } = Astro.props;
 const T = t(lang);
 const F = T.footer;
 const cols = [
-  { h: F.colLake, links: [[T.nav.esperienze, url(lang, 'esperienze')], [T.nav.eventi, url(lang, 'eventi')], [T.nav.mercati, url(lang, 'mercati')], [{ it: 'Presepe di sabbia', de: 'Sandkrippe', en: 'Sand nativity' }[lang], url(lang, 'notizie', 'presepe-di-sabbia-jesolo-2026')], [{ it: 'Come arrivare', de: 'Anreise', en: 'Getting there' }[lang], url(lang, 'notizie', 'come-arrivare-a-jesolo')], [T.nav.notizie, url(lang, 'notizie')], [T.nav.localita, url(lang, 'localita')]] },
+  { h: F.colLake, links: [[T.nav.esperienze, url(lang, 'esperienze')], [T.nav.eventi, url(lang, 'eventi')], [T.nav.mercati, url(lang, 'mercati')], [T.nav.bike, url(lang, 'bike')], [{ it: 'Presepe di sabbia', de: 'Sandkrippe', en: 'Sand nativity' }[lang], url(lang, 'notizie', 'presepe-di-sabbia-jesolo-2026')], [{ it: 'Come arrivare', de: 'Anreise', en: 'Getting there' }[lang], url(lang, 'notizie', 'come-arrivare-a-jesolo')], [T.nav.notizie, url(lang, 'notizie')], [T.nav.localita, url(lang, 'localita')]] },
   { h: F.colInfo, links: [[F.about2, url(lang, 'chi')], [T.nav.partner, url(lang, 'partner')], [F.privacy, url(lang, 'privacy')], [{ it: 'Il network: Lovegarda', de: 'Netzwerk: Lovegarda', en: 'Network: Lovegarda' }[lang], 'https://lovegarda.eu']] },
 ];
 const social = [['ig', 'Instagram', settings.social.instagram], ['fb', 'Facebook', settings.social.facebook], ['tt', 'TikTok', settings.social.tiktok], ['yt', 'YouTube', settings.social.youtube]].filter((s) => s[2]);

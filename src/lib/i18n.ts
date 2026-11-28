@@ -412,6 +412,11 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     de: { t: "Jesolo und Umgebung: Sehenswertes", d: "Jesolo Lido, Pineta und Paese, Cavallino-Treporti und Eraclea Mare: Sehenswertes zwischen Piave und Lagune von Venedig, mit aktuellen Veranstaltungen." },
     en: { t: "Jesolo and around: what to see", d: "Jesolo Lido, Pineta and Paese, Cavallino-Treporti and Eraclea Mare: what to see between the Piave and the Venetian lagoon, with upcoming events." },
   },
+  bike: {
+    it: { t: 'Jesolo in bici: percorsi, GPX e QR', d: 'Il lungomare dal Faro a Cortellazzo, l’anello del Piave, Jesolo–Punta Sabbioni e Lio Piccolo: percorsi in piano con tracciato e traccia GPX.' },
+    de: { t: 'Jesolo mit dem Rad: Routen, GPX und QR', d: 'Die Promenade vom Leuchtturm bis Cortellazzo, die Piave-Runde, Jesolo–Punta Sabbioni und Lio Piccolo: flache Routen mit Verlauf und GPX-Track.' },
+    en: { t: 'Jesolo by bike: routes, GPX and QR', d: 'The seafront from the lighthouse to Cortellazzo, the Piave loop, Jesolo–Punta Sabbioni and Lio Piccolo: flat routes with outline and GPX track.' },
+  },
   partner: {
     it: { t: "Diventa partner di Lovejesolo", d: "Hotel, stabilimenti, locali e operatori di Jesolo: una scheda in tre lingue con link diretto alla vostra prenotazione, senza commissioni." },
     de: { t: "Partner von Lovejesolo werden", d: "Hotels, Strandbäder, Lokale und Anbieter in Jesolo: ein Eintrag in drei Sprachen mit direktem Link zu Ihrer Buchung, ohne Provisionen." },
