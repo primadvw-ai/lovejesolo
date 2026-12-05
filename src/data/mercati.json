@@ -1,6 +1,6 @@
 {
- "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: jesolosandnativity.it, visitjesolo.it. Mercati settimanali da aggiungere e verificare con il Comune.",
- "updated": "2026-11-28",
+ "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: jesolosandnativity.it, visitjesolo.it. Mercati settimanali da aggiungere e verificare con il Comune. Mercati settimanali da fonti pubbliche 2026 (guide di Jesolo e Cavallino-Treporti): da verificare con i Comuni.",
+ "updated": "2026-12-05",
  "page": {
   "brand": "Lovejesolo",
   "email": "info@lovejesolo.eu",
@@ -10,9 +10,9 @@
    "en": "Markets in Jesolo."
   },
   "intro": {
-   "it": "I mercatini di Natale di Jesolo e, a breve, i mercati settimanali giorno per giorno.",
-   "de": "Die Weihnachtsmärkte von Jesolo und bald die Wochenmärkte, Tag für Tag.",
-   "en": "Jesolo's Christmas markets and, soon, the weekly markets day by day."
+   "it": "I mercati settimanali di Jesolo e Cavallino-Treporti giorno per giorno, e i mercatini di Natale.",
+   "de": "Die Wochenmärkte von Jesolo und Cavallino-Treporti Tag für Tag und die Weihnachtsmärkte.",
+   "en": "The weekly markets of Jesolo and Cavallino-Treporti day by day, and the Christmas markets."
   },
   "weeklyLater": {
    "it": "Giorni, luoghi e orari dei mercati settimanali di Jesolo e Cavallino-Treporti arrivano qui a breve, verificati con i Comuni.",
@@ -36,5 +36,66 @@
    "url": "https://www.visitjesolo.it/natale-a-jesolo/"
   }
  ],
- "markets": []
+ "markets": [
+  {
+   "day": 5,
+   "town": "Jesolo Paese",
+   "where": "Piazza Kennedy",
+   "sponda": "paese",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 1,
+   "town": "Jesolo Paese",
+   "where": "Piazza Kennedy",
+   "sponda": "paese",
+   "type": "alimentare",
+   "weeks": null,
+   "season": null,
+   "hours": "7.30-12.30"
+  },
+  {
+   "day": 3,
+   "town": "Jesolo Lido",
+   "where": "Via dei Mille, Piazza Nember",
+   "sponda": "lido",
+   "type": "settimanale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "7.30-13.30"
+  },
+  {
+   "day": 2,
+   "town": "Cavallino",
+   "where": "Via Equilia (in estate Via Fausta)",
+   "sponda": "laguna",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7.30-14"
+  },
+  {
+   "day": 3,
+   "town": "Ca' Savio",
+   "where": "Piazza Papa Giovanni Paolo II",
+   "sponda": "laguna",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 4,
+   "town": "Treporti",
+   "where": "Piazza SS. Trinità",
+   "sponda": "laguna",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7.30-14"
+  }
+ ]
 }
