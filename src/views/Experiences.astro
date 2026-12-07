@@ -25,7 +25,7 @@ const cats = Object.keys(XP_CATS).filter((c) => xps.some((x) => x.data.category 
       </div>
     </div>
     <div class="xgrid" id="xgrid">{gyg.themes.map((g: any) => <GygCard lang={lang} x={g} premium={true} campaign="lovejesolo-esperienze" />)}{xps.map((x, i) => <XCard lang={lang} xp={x} eager={i < 3} />)}</div>
-    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}s.concat(q,r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("xgrid"))</script>
+    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}(function(a,b){var o=[],n=Math.max(a.length,b.length);for(var i=0;i<n;i++){if(a[i])o.push(a[i]);if(b[i])o.push(b[i])}return o})(s,q).concat(r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("xgrid"))</script>
     <p class="empty" id="xempty" hidden>{T.xp.noResults}</p>
   </div>
   <Newsletter lang={lang} />

@@ -94,7 +94,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'L
       {cats.map((c) => <button class="chip" type="button" data-f={c} aria-pressed="false">{XP_CATS[c as keyof typeof XP_CATS][lang]}</button>)}
     </div></div>
     <div class="track" id="track">{gyg.themes.map((g: any) => <GygCard lang={lang} x={g} premium={true} campaign="lovejesolo-home" />)}{xps.map((x, i) => <XCard lang={lang} xp={x} eager={i < 3} />)}</div>
-    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}s.concat(q,r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("track"))</script>
+    <script is:inline>(function(g){if(!g)return;var a=[].slice.call(g.children),s=a.filter(function(e){return e.dataset.s==="1"}),q=a.filter(function(e){return e.dataset.s==="g"}),r=a.filter(function(e){return !e.dataset.s});for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=r[i];r[i]=r[j];r[j]=t}(function(a,b){var o=[],n=Math.max(a.length,b.length);for(var i=0;i<n;i++){if(a[i])o.push(a[i]);if(b[i])o.push(b[i])}return o})(s,q).concat(r).forEach(function(e,k){g.appendChild(e);var im=e.querySelector("img.in");if(im&&k<3)im.loading="eager"})})(document.getElementById("track"))</script>
     <div class="progress" aria-hidden="true"><i id="prog"></i></div>
     <div class="wrap"><a class="more" href={url(lang, 'esperienze')}>{T.xp.allLink}<svg class="ico"><use href="#i-arrow" /></svg></a></div>
   </section>
