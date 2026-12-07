@@ -57,7 +57,7 @@ export const WEEKDAYS = {
 export const LOCALE: Record<Lang, string> = { it: 'it-IT', de: 'de-DE', en: 'en-GB' };
 
 const it = {
-  claim: 'Il portale indipendente di Jesolo',
+  claim: 'Il portale del litorale di Jesolo',
   nav: { esperienze: 'Esperienze', notizie: 'Notizie', eventi: 'Eventi', mercati: 'Mercati', localita: 'Località', bike: 'In bici', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Diventa partner' },
   book: "Prenota un'esperienza",
   search: 'Cerca',
@@ -110,7 +110,7 @@ const it = {
     invalid: 'Inserisci un indirizzo email valido, ad esempio nome@esempio.it.',
   },
   footer: {
-    about: 'Il portale indipendente di Jesolo: esperienze, eventi, notizie e luoghi tra il mare e la laguna di Venezia.',
+    about: 'Il portale di Jesolo: esperienze, eventi, notizie e luoghi tra il mare e la laguna di Venezia.',
     colLake: 'Jesolo', colInfo: 'Lovejesolo', about2: 'Chi siamo', advertise: 'Pubblicità', contact: 'Contatti', privacy: 'Privacy e cookie', credits: 'Crediti fotografici',
     sponsored: 'I contenuti sponsorizzati sono sempre segnalati',
   },
@@ -140,7 +140,7 @@ const it = {
   about: {
     title: 'Chi siamo',
     body: [
-      'Lovejesolo è un portale indipendente dedicato a Jesolo Lido, Jesolo Pineta e Jesolo Paese, con Cavallino-Treporti, Eraclea Mare e la laguna di Venezia. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
+      'Lovejesolo è un portale dedicato a Jesolo Lido, Jesolo Pineta e Jesolo Paese, con Cavallino-Treporti, Eraclea Mare e la laguna di Venezia. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
       'Raccogliamo ogni giorno eventi, sagre e mercati dai siti ufficiali dei comuni e degli enti turistici, segnaliamo attività della zona e scriviamo guide pensate per chi Jesolo la vuole vivere davvero.',
       'Non siamo un ente pubblico né un consorzio turistico: i contenuti sponsorizzati sono sempre segnalati come tali.',
     ],
@@ -167,7 +167,7 @@ const it = {
 type Dict = typeof it;
 
 const de: Dict = {
-  claim: 'Das unabhängige Portal für Jesolo',
+  claim: 'Das Portal zur Küste von Jesolo',
   nav: { esperienze: 'Erlebnisse', notizie: 'News', eventi: 'Veranstaltungen', mercati: 'Märkte', localita: 'Orte', bike: 'Mit dem Rad', golf: 'Golf', wedding: 'Wedding', nightlife: 'Nachtleben', partner: 'Partner werden' },
   book: 'Erlebnis buchen',
   search: 'Suchen',
@@ -215,7 +215,7 @@ const de: Dict = {
     invalid: 'Bitte gib eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.',
   },
   footer: {
-    about: 'Das unabhängige Portal für Jesolo: Erlebnisse, Veranstaltungen, News und Orte zwischen Meer und Lagune von Venedig.',
+    about: 'Das Portal für Jesolo: Erlebnisse, Veranstaltungen, News und Orte zwischen Meer und Lagune von Venedig.',
     colLake: 'Jesolo', colInfo: 'Lovejesolo', about2: 'Über uns', advertise: 'Werbung', contact: 'Kontakt', privacy: 'Datenschutz und Cookies', credits: 'Bildnachweise',
     sponsored: 'Gesponserte Inhalte sind immer gekennzeichnet',
   },
@@ -245,7 +245,7 @@ const de: Dict = {
   about: {
     title: 'Über uns',
     body: [
-      'Lovejesolo ist ein unabhängiges Portal über Jesolo Lido, Jesolo Pineta und Jesolo Paese, mit Cavallino-Treporti, Eraclea Mare und der Lagune von Venedig. Es gehört zum Netzwerk von Lovegarda, dem Portal zum Gardasee.',
+      'Lovejesolo ist ein Portal über Jesolo Lido, Jesolo Pineta und Jesolo Paese, mit Cavallino-Treporti, Eraclea Mare und der Lagune von Venedig. Es gehört zum Netzwerk von Lovegarda, dem Portal zum Gardasee.',
       'Wir sammeln täglich Feste, Märkte und Veranstaltungen von den offiziellen Websites der Gemeinden und Tourismusämter, stellen Betriebe der Gegend vor und schreiben Reiseführer für alle, die Jesolo wirklich erleben wollen.',
       'Wir sind weder eine Behörde noch ein Tourismusverband: Gesponserte Inhalte sind immer als solche gekennzeichnet.',
     ],
@@ -270,7 +270,7 @@ const de: Dict = {
 };
 
 const en: Dict = {
-  claim: 'The independent guide to Jesolo',
+  claim: 'The guide to the Jesolo coast',
   nav: { esperienze: 'Experiences', notizie: 'News', eventi: 'Events', mercati: 'Markets', localita: 'Places', bike: 'By bike', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Become a partner' },
   book: 'Book an experience',
   search: 'Search',
@@ -318,7 +318,7 @@ const en: Dict = {
     invalid: 'Enter a valid email address, for example name@example.com.',
   },
   footer: {
-    about: 'The independent guide to Jesolo: experiences, events, news and places between the sea and the Venetian lagoon.',
+    about: 'The guide to Jesolo: experiences, events, news and places between the sea and the Venetian lagoon.',
     colLake: 'Jesolo', colInfo: 'Lovejesolo', about2: 'About', advertise: 'Advertising', contact: 'Contact', privacy: 'Privacy and cookies', credits: 'Photo credits',
     sponsored: 'Sponsored content is always labelled',
   },
@@ -348,7 +348,7 @@ const en: Dict = {
   about: {
     title: 'About',
     body: [
-      'Lovejesolo is an independent guide to Jesolo Lido, Jesolo Pineta and Jesolo Paese, with Cavallino-Treporti, Eraclea Mare and the Venetian lagoon. It is part of the Lovegarda network, the Lake Garda portal.',
+      'Lovejesolo is a guide to Jesolo Lido, Jesolo Pineta and Jesolo Paese, with Cavallino-Treporti, Eraclea Mare and the Venetian lagoon. It is part of the Lovegarda network, the Lake Garda portal.',
       'Every day we collect festivals, markets and events from the official municipal and tourist board websites, feature local businesses and write guides for people who want to truly live Jesolo.',
       'We are neither a public body nor a tourist board: sponsored content is always labelled as such.',
     ],
