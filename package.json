@@ -8,7 +8,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "aggregate": "node scripts/aggregate.mjs",
+    "aggregate": "node scripts/aggregate.mjs && (node scripts/network.mjs || true)",
     "update": "node scripts/aggregate.mjs && astro build"
   },
   "dependencies": {

@@ -15,6 +15,7 @@ import Place from '../views/Place.astro';
 import Partner from '../views/Partner.astro';
 import Simple from '../views/Simple.astro';
 import Credits from '../views/Credits.astro';
+import Network from '../views/Network.astro';
 import Directory from '../views/Directory.astro';
 import DirectoryItem from '../views/DirectoryItem.astro';
 import Bike from '../views/Bike.astro';
@@ -30,7 +31,7 @@ export async function getStaticPaths() {
   const alt = (section?: Section, slug?: string) => Object.fromEntries(LANGS.map((l) => [l, url(l, section, slug)])) as Record<Lang, string>;
   for (const lang of LANGS) {
     paths.push({ params: { path: strip(url(lang)) }, props: { view: 'home', lang, alternates: alt() } });
-    for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'bike', 'partner', 'chi', 'privacy', 'crediti'] as Section[]) {
+    for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'bike', 'partner', 'chi', 'privacy', 'crediti', 'network'] as Section[]) {
       paths.push({ params: { path: strip(url(lang, s)) }, props: { view: s, lang, alternates: alt(s) } });
     }
     for (const r of bike as any[]) paths.push({ params: { path: strip(url(lang, 'bike', r.slug)) }, props: { view: 'bikeroute', lang, entry: r, alternates: alt('bike', r.slug) } });
@@ -60,4 +61,5 @@ const T = t(lang);
 {view === 'privacy' && <Simple lang={lang} alternates={alternates} title={T.privacy.title} body={T.privacy.body} />}
 {(view === 'wedding' || view === 'nightlife') && <Directory lang={lang} d={view} alternates={alternates} />}
 {view === 'diritem' && <DirectoryItem lang={lang} d={d} i={entry} alternates={alternates} />}
+{view === 'network' && <Network lang={lang} alternates={alternates} />}
 {view === 'crediti' && <Credits lang={lang} alternates={alternates} />}

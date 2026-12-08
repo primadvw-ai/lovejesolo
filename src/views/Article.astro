@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import NetworkRead from '../components/NetworkRead.astro';
 import { t, url, artCat, type Lang } from '../lib/i18n';
 import { getArticles, fmtDate, readingTime } from '../lib/data';
 import { render } from 'astro:content';
@@ -39,4 +40,5 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline:
       </div>
     </section>
   )}
+  <NetworkRead lang={lang} />
 </Base>

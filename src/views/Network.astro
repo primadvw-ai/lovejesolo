@@ -1,0 +1,95 @@
+---
+/** Pagina "Il network": tutti i portali Love per tipo, i più vicini e le ultime notizie */
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import NetCard from '../components/NetCard.astro';
+import { url, type Lang } from '../lib/i18n';
+import { PORTALS, others, self, km, tr, L, KINDS, kindLabel, nearest, networkNews, netLabel } from '../lib/network';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const n = PORTALS.length;
+const title = netLabel(lang);
+const intro = L(lang,
+  `${n} portali, una sola idea: raccontare ogni giorno le destinazioni più belle d'Italia, con notizie, eventi, mercati ed esperienze da prenotare. Laghi, mare e montagna: scegli il prossimo viaggio.`,
+  `${n} Portale, eine Idee: jeden Tag die schönsten Reiseziele Italiens erzählen, mit Nachrichten, Veranstaltungen, Märkten und buchbaren Erlebnissen. Seen, Meer und Berge: Wählen Sie Ihre nächste Reise.`,
+  `${n} guides, one idea: telling the story of Italy's finest destinations every day, with news, events, markets and experiences to book. Lakes, sea and mountains: choose your next trip.`,
+  `${n} portails, une seule idée : raconter chaque jour les plus belles destinations d'Italie, avec actualités, événements, marchés et expériences à réserver. Lacs, mer et montagne : choisissez votre prochain voyage.`);
+const near = nearest(4);
+const news = networkNews(lang, 9);
+const desc = L(lang, `The Love Network: ${n} portali sulle destinazioni più belle d'Italia, dai laghi al mare alla montagna.`, `The Love Network: ${n} Portale zu den schönsten Reisezielen Italiens, von den Seen über das Meer bis in die Berge.`, `The Love Network: ${n} guides to Italy's finest destinations, from the lakes to the sea and the mountains.`, `The Love Network : ${n} portails sur les plus belles destinations d'Italie, des lacs à la mer et à la montagne.`);
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'The Love Network', itemListElement: PORTALS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: p.url + '/', name: `${p.brand} · ${tr(p.claim, lang)}` })) };
+---
+<Base lang={lang} title={`${title} · The Love Network`} description={desc} alternates={alternates}>
+  <PageHead eyebrow="The Love Network" title={title} intro={intro} crumbs={[[self.brand, url(lang)], [title, '']]} />
+
+  <section class="netsec wrap">
+    <div class="shead"><div><div class="eyebrow">{L(lang, 'I più vicini', 'Ganz in der Nähe', 'Closest to here', 'Les plus proches')}</div><h2>{L(lang, 'A due passi da qui.', 'Gleich um die Ecke.', 'A short trip from here.', 'À deux pas d\'ici.')}</h2></div></div>
+    <div class="pgrid">
+      {near.map((p) => (
+        <a class="pcard" href={p.url}>
+          <div class="pimg"><img src={p.img} alt={tr(p.area, lang)} loading="lazy" width="720" height="450" /><span class="km">{km(self, p)} km</span></div>
+          <div class="pbody"><span class="pk">{kindLabel(p.kind, lang)}</span><h3>{p.brand}</h3><p>{tr(p.claim, lang)}</p></div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {KINDS.map((k) => {
+    const list = PORTALS.filter((p) => p.kind === k);
+    return (
+      <section class="netsec wrap">
+        <div class="shead"><div><div class="eyebrow">{list.length} {L(lang, 'portali', 'Portale', 'guides', 'portails')}</div><h2>{kindLabel(k, lang)}</h2></div></div>
+        <div class="pgrid">
+          {list.map((p) => (
+            <a class={`pcard${p.slug === self.slug ? ' here' : ''}`} href={p.slug === self.slug ? url(lang) : p.url}>
+              <div class="pimg"><img src={p.img} alt={tr(p.area, lang)} loading="lazy" width="720" height="450" />{p.slug === self.slug ? <span class="km">{L(lang, 'Sei qui', 'Sie sind hier', 'You are here', 'Vous êtes ici')}</span> : <span class="km">{km(self, p)} km</span>}</div>
+              <div class="pbody"><span class="pk">{tr(p.area, lang)}</span><h3>{p.brand}</h3><p>{tr(p.claim, lang)}</p></div>
+            </a>
+          ))}
+        </div>
+      </section>
+    );
+  })}
+
+  {news.length > 0 && (
+    <section class="netsec wrap">
+      <div class="shead"><div><div class="eyebrow">{L(lang, 'Ultime dal network', 'Neues aus dem Netzwerk', 'Latest from the network', 'Dernières du réseau')}</div><h2>{L(lang, 'Cosa succede negli altri portali.', 'Was in den anderen Portalen passiert.', 'What is happening on the other guides.', "Ce qui se passe sur les autres portails.")}</h2></div></div>
+      <div class="ngrid3">{news.map((x) => <NetCard n={x} lang={lang} />)}</div>
+    </section>
+  )}
+
+  <section class="netsec wrap">
+    <div class="b2b">
+      <div><div class="eyebrow" style="color:rgba(255,255,255,.7)">{L(lang, 'Per le aziende', 'Für Unternehmen', 'For brands', 'Pour les entreprises')}</div>
+        <h2>{L(lang, 'Un portale, una regione o tutto il network.', 'Ein Portal, eine Region oder das ganze Netzwerk.', 'One guide, one region or the whole network.', 'Un portail, une région ou tout le réseau.')}</h2>
+        <p>{L(lang, 'Visibilità per hotel, ristoranti e brand sulle destinazioni più amate d\'Italia.', 'Sichtbarkeit für Hotels, Restaurants und Marken in den beliebtesten Reisezielen Italiens.', "Visibility for hotels, restaurants and brands across Italy's best-loved destinations.", "De la visibilité pour hôtels, restaurants et marques sur les destinations les plus aimées d'Italie.")}</p>
+      </div>
+      <div class="b2bcta"><a class="btn" href={url(lang, 'partner')}>{L(lang, 'Diventa partner', 'Partner werden', 'Become a partner', 'Devenir partenaire')}</a><a class="lnk" href="https://thelovenetwork.eu" rel="noopener">thelovenetwork.eu</a></div>
+    </div>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+<style>
+  .netsec{padding-top:72px;display:flex;flex-direction:column;gap:28px}
+  .netsec:last-of-type{padding-bottom:96px}
+  .pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .pcard{display:flex;flex-direction:column;background:var(--carta);border:1px solid var(--filo);border-radius:18px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .pcard:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(43,42,40,.08)}
+  .pcard.here{border-color:var(--lampone)}
+  .pimg{position:relative;aspect-ratio:16/10;background:var(--rosa);overflow:hidden}
+  .pimg img{width:100%;height:100%;object-fit:cover;display:block}
+  .km{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);color:var(--inchiostro);font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px}
+  .pbody{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px}
+  .pk{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--lampone)}
+  .pbody h3{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:-.01em;margin:0}
+  .pbody p{margin:0;color:var(--grigio);font-size:14px;line-height:1.45}
+  .ngrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .b2b{display:flex;justify-content:space-between;align-items:center;gap:32px;background:var(--lampone);color:#fff;border-radius:24px;padding:44px 48px}
+  .b2b h2{color:#fff;margin:10px 0 8px}
+  .b2b p{margin:0;color:rgba(255,255,255,.85);max-width:560px;line-height:1.5}
+  .b2bcta{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex-shrink:0}
+  .b2b .btn{background:#fff;color:var(--lampone);padding:14px 24px;border-radius:999px;font-weight:700}
+  .b2b .lnk{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  @container site (max-width:1100px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ngrid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @container site (max-width:760px){.netsec{padding-top:48px}.pgrid,.ngrid3{grid-template-columns:1fr}.b2b{flex-direction:column;align-items:flex-start;padding:32px 24px}}
+</style>

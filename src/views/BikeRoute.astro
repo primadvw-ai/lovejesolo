@@ -21,7 +21,8 @@ const summary = L({
   en: `Bike route from ${startTown}: ${kmTxt}, ${r.gain} m of climbing, ${DIFF[r.diff].en.toLowerCase()} difficulty. GPX track, profile and QR code.`,
 });
 const kind = r.loop === 'loop' ? L({ it: 'Anello', de: 'Rundtour', en: 'Loop' }) : r.loop === 'ar' ? L({ it: 'Andata e ritorno', de: 'Hin und zurück', en: 'Out and back' }) : L({ it: 'Andata', de: 'Streckentour', en: 'Point to point' });
-const same = routes.filter((x) => x.cat === r.cat && x.slug !== r.slug);
+const sameCat = routes.filter((x) => x.cat === r.cat && x.slug !== r.slug);
+const same = sameCat.length ? sameCat : routes.filter((x) => x.slug !== r.slug);
 const apps = [
   ['Komoot', r.links.komoot],
   ['Wikiloc', r.links.wikiloc],
@@ -80,7 +81,7 @@ const jsonld = [
     </aside>
   </div>
   <section class="wrap br-more">
-    <h2>{L({ it: `Altri percorsi ${cat.toLowerCase()}`, de: `Weitere ${cat}-Routen`, en: `More ${cat.toLowerCase()} routes` })}</h2>
+    {sameCat.length ? <h2>{L({ it: `Altri percorsi ${cat.toLowerCase()}`, de: `Weitere ${cat}-Routen`, en: `More ${cat.toLowerCase()} routes` })}</h2> : <h2>{({ it: 'Altri percorsi', de: 'Weitere Routen', en: 'More routes', fr: 'Autres itinéraires' } as any)[lang]}</h2>}
     <div class="bk-grid">
       {same.slice(0, 4).map((x) => { const p = routePath(x.poly, 320, 200, 18); return (
         <a class="bk-card" href={url(lang, 'bike', x.slug)}>

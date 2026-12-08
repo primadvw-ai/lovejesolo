@@ -1,0 +1,40 @@
+---
+/** Modulo "Dal network" in homepage: ultime notizie degli altri portali e portali vicini */
+import NetCard from './NetCard.astro';
+import { networkNews, nearest, self, km, tr, L, netLabel, PORTALS } from '../lib/network';
+import { url, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const news = networkNews(lang, 4);
+const near = nearest(6);
+---
+<section class="nethome wrap">
+  <div class="shead">
+    <div><div class="eyebrow">The Love Network · {PORTALS.length} {L(lang, 'portali', 'Portale', 'guides', 'portails')}</div><h2>{L(lang, 'Intanto, nel network.', 'Inzwischen im Netzwerk.', 'Meanwhile, across the network.', 'Pendant ce temps, dans le réseau.')}</h2></div>
+    <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails')}<svg class="ico"><use href="#i-arrow" /></svg></a>
+  </div>
+  {news.length > 0 && <div class="netgrid">{news.map((n) => <NetCard n={n} lang={lang} />)}</div>}
+  <div class="netnear">
+    <span class="eyebrow">{L(lang, 'I portali più vicini', 'Die nächsten Portale', 'The closest guides', 'Les portails les plus proches')}</span>
+    <div class="chips">
+      {near.map((p) => (
+        <a class="chip" href={p.url} title={tr(p.claim, lang)}><b>{p.brand}</b><span>{tr(p.area, lang)} · {km(self, p)} km</span></a>
+      ))}
+      <a class="chip all" href={url(lang, 'network' as any)}><b>{netLabel(lang)}</b><span>{L(lang, 'laghi, mare, montagna', 'Seen, Meer, Berge', 'lakes, sea, mountains', 'lacs, mer, montagne')}</span></a>
+    </div>
+  </div>
+</section>
+<style>
+  .nethome{padding-block:96px 56px;display:flex;flex-direction:column;gap:32px}
+  .netgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .netnear{display:flex;flex-direction:column;gap:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{display:flex;flex-direction:column;gap:2px;padding:12px 18px;border:1px solid var(--filo);border-radius:999px;background:var(--carta);transition:border-color .3s,background .3s}
+  .chip b{font-size:15px;color:var(--inchiostro)}
+  .chip span{font-size:12px;color:var(--grigio)}
+  .chip:hover{border-color:var(--lampone);background:var(--rosa)}
+  .chip.all{background:var(--lampone);border-color:var(--lampone)}
+  .chip.all b,.chip.all span{color:#fff}
+  @container site (max-width:1100px){.netgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @container site (max-width:760px){.nethome{padding-top:64px}.netgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;gap:14px;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}.netgrid::-webkit-scrollbar{display:none}.netgrid>:global(*){flex:0 0 78%;scroll-snap-align:start}.chip{padding:10px 14px}}
+</style>

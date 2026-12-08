@@ -7,6 +7,7 @@ import Stay22 from '../components/Stay22.astro';
 import gyg from '../data/gyg.json';
 import Newsletter from '../components/Newsletter.astro';
 import PartnerBand from '../components/PartnerBand.astro';
+import NetworkHome from '../components/NetworkHome.astro';
 import { t, url, XP_CATS, EV_CATS, artCat, type Lang } from '../lib/i18n';
 import { getExperiences, getArticles, getPlaces, upcomingEvents, feed, meteo, avvisi, mercati, fmtDate, readingTime } from '../lib/data';
 
@@ -187,6 +188,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'L
     </div>
   </section>
 
+  <NetworkHome lang={lang} />
   <PartnerBand lang={lang} />
   <Newsletter lang={lang} />
 

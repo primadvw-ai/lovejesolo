@@ -1,0 +1,24 @@
+---
+/** Fascia del footer con tutti i portali del network */
+import { others, tr, KINDS, kindLabel } from '../lib/network';
+import { url, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<div class="netfoot wrap">
+  <a class="nfh" href={url(lang, 'network' as any)}>The Love Network</a>
+  {KINDS.map((k) => {
+    const list = others.filter((p) => p.kind === k);
+    return list.length > 0 && (
+      <div class="nfrow"><span>{kindLabel(k, lang)}</span>{list.map((p) => <a href={p.url} title={tr(p.claim, lang)}>{p.brand}</a>)}</div>
+    );
+  })}
+</div>
+<style>
+  .netfoot{display:flex;flex-direction:column;gap:10px;padding-block:28px;border-top:1px solid var(--notte-filo);font-size:14px}
+  .nfh{font-family:var(--display);font-size:18px;font-weight:600;color:#fff}
+  .nfrow{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+  .nfrow span{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--notte-testo);opacity:.7;min-width:86px}
+  .nfrow a{color:var(--notte-testo)}
+  .nfrow a:hover{color:#fff}
+</style>
