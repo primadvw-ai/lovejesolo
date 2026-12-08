@@ -1,11 +1,13 @@
 ---
 /** Modulo "Dal network" in homepage: ultime notizie degli altri portali e portali vicini */
 import NetCard from './NetCard.astro';
-import { networkNews, nearest, self, km, tr, L, netLabel, PORTALS } from '../lib/network';
+import { rotationPool, nearest, self, km, tr, L, netLabel, PORTALS } from '../lib/network';
 import { url, type Lang } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const news = networkNews(lang, 4);
+const { near: pn, far: pf } = rotationPool(lang);
+// senza JavaScript: 2 vicini + 2 lontani; con JavaScript la scelta ruota a ogni visita
+const pool = [...pn.slice(0, 2).map((n) => ({ n, near: true, hide: false })), ...pf.slice(0, 2).map((n) => ({ n, near: false, hide: false })), ...pn.slice(2).map((n) => ({ n, near: true, hide: true })), ...pf.slice(2).map((n) => ({ n, near: false, hide: true }))];
 const near = nearest(6);
 ---
 <section class="nethome wrap">
@@ -13,7 +15,7 @@ const near = nearest(6);
     <div><div class="eyebrow">The Love Network · {PORTALS.length} {L(lang, 'portali', 'Portale', 'guides', 'portails')}</div><h2>{L(lang, 'Intanto, nel network.', 'Inzwischen im Netzwerk.', 'Meanwhile, across the network.', 'Pendant ce temps, dans le réseau.')}</h2></div>
     <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails')}<svg class="ico"><use href="#i-arrow" /></svg></a>
   </div>
-  {news.length > 0 && <div class="netgrid">{news.map((n) => <NetCard n={n} lang={lang} />)}</div>}
+  {pool.length > 0 && <div class="netgrid" data-rotate="4">{pool.map((x) => <NetCard n={x.n} lang={lang} hide={x.hide} near={x.near} />)}</div>}
   <div class="netnear">
     <span class="eyebrow">{L(lang, 'I portali più vicini', 'Die nächsten Portale', 'The closest guides', 'Les portails les plus proches')}</span>
     <div class="chips">
@@ -24,6 +26,9 @@ const near = nearest(6);
     </div>
   </div>
 </section>
+<script is:inline>
+(function(){document.querySelectorAll('[data-rotate]').forEach(function(g){var k=+g.dataset.rotate||4;var c=[].slice.call(g.children);var sh=function(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a};var nr=sh(c.filter(function(e){return e.dataset.near})),fr=sh(c.filter(function(e){return !e.dataset.near}));var nn=Math.min(Math.ceil(k/2),nr.length);var pick=nr.slice(0,nn).concat(fr.slice(0,k-nn));if(pick.length<k)pick=pick.concat(nr.slice(nn,nn+k-pick.length));c.forEach(function(e){e.hidden=true});sh(pick).forEach(function(e){e.hidden=false;g.appendChild(e)})})})();
+</script>
 <style>
   .nethome{padding-block:96px 56px;display:flex;flex-direction:column;gap:32px}
   .netgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}

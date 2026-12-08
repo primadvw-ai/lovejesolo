@@ -385,16 +385,16 @@
   "lat": 45.93,
   "lon": 7.63,
   "area": {
-   "it": "Cervinia",
-   "de": "Cervinia",
-   "en": "Cervinia",
-   "fr": "Cervinia"
+   "it": "Breuil-Cervinia",
+   "de": "Breuil-Cervinia",
+   "en": "Breuil-Cervinia",
+   "fr": "Breuil-Cervinia"
   },
   "claim": {
-   "it": "Il portale di Cervinia",
-   "de": "Das Portal zu Cervinia",
-   "en": "The guide to Cervinia",
-   "fr": "Le portail de Cervinia"
+   "it": "Il portale di Breuil-Cervinia",
+   "de": "Das Portal zu Breuil-Cervinia",
+   "en": "The guide to Breuil-Cervinia",
+   "fr": "Le portail de Breuil-Cervinia"
   },
   "img": "/img/network/lovecervinia.jpg"
  }

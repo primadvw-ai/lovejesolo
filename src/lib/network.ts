@@ -66,3 +66,13 @@ export function nearNews(lang: string, n = 3): NetNews[] {
 const LOC: Record<string, string> = { it: 'it-IT', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
 export const netDate = (iso: string, lang: string) =>
   iso ? new Date(iso.slice(0, 10) + 'T12:00:00').toLocaleDateString(LOC[lang] ?? 'en-GB', { day: 'numeric', month: 'short' }) : '';
+
+/** Una notizia (la più recente) per ogni altro portale, con i portali vicini in testa: base per la rotazione */
+export function rotationPool(lang: string, nearCount = 6) {
+  const seen = new Set<string>();
+  const one = networkNews(lang, 80).filter((n) => (seen.has(n.p) ? false : (seen.add(n.p), true)));
+  const nearSet = new Set(nearest(nearCount).map((p) => p.slug));
+  const near = one.filter((n) => nearSet.has(n.p));
+  const far = one.filter((n) => !nearSet.has(n.p));
+  return { near, far };
+}

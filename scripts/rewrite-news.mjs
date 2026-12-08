@@ -111,7 +111,8 @@ async function choose(cands, n) {
     400,
     CHOICE_SCHEMA,
   );
-  return (out.scelte || []).filter((i) => Number.isInteger(i) && cands[i]).slice(0, n);
+  log(`scelte: ${JSON.stringify(out.scelte ?? out)}`);
+  return [...new Set((out.scelte || []).map((i) => Number(i)))].filter((i) => Number.isInteger(i) && cands[i]).slice(0, n);
 }
 
 async function write(item, text) {
