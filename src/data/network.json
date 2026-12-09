@@ -231,6 +231,27 @@
   "img": "/img/network/loveamalfi.jpg"
  },
  {
+  "slug": "lovecapri",
+  "brand": "Lovecapri",
+  "url": "https://lovecapri.eu",
+  "kind": "mare",
+  "lat": 40.55,
+  "lon": 14.23,
+  "area": {
+   "it": "Isola di Capri",
+   "de": "Insel Capri",
+   "en": "Isle of Capri",
+   "fr": "Île de Capri"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Capri",
+   "de": "Das Portal zur Insel Capri",
+   "en": "The guide to the island of Capri",
+   "fr": "Le portail de l'île de Capri"
+  },
+  "img": "/img/network/lovecapri.jpg"
+ },
+ {
   "slug": "lovesalento",
   "brand": "Lovesalento",
   "url": "https://lovesalento.eu",
