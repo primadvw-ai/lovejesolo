@@ -12,8 +12,8 @@ const list = base.map((n, i) => ({ n, hide: i >= 3 }));
 {list.length > 0 && (
   <section class="netread wrap">
     <div class="shead">
-      <div><div class="eyebrow">The Love Network</div><h2>{L(lang, 'Nei dintorni, sul network.', 'Ganz in der Nähe, im Netzwerk.', 'Nearby, across the network.', 'Tout près, dans le réseau.')}</h2></div>
-      <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails')}<svg class="ico"><use href="#i-arrow" /></svg></a>
+      <div><div class="eyebrow">The Love Network</div><h2>{L(lang, 'Nei dintorni, sul network.', 'Ganz in der Nähe, im Netzwerk.', 'Nearby, across the network.', 'Tout près, dans le réseau.', 'Cerca de aquí, en la red.', 'Εδώ κοντά, στο δίκτυο.')}</h2></div>
+      <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails', 'Todos los portales', 'Όλοι οι οδηγοί')}<svg class="ico"><use href="#i-arrow" /></svg></a>
     </div>
     <div class="netgrid" data-rotate-read="3">{list.map((x) => <NetCard n={x.n} lang={lang} hide={x.hide} />)}</div>
   </section>

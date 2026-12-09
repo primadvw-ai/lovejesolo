@@ -12,17 +12,17 @@ const near = nearest(6);
 ---
 <section class="nethome wrap">
   <div class="shead">
-    <div><div class="eyebrow">The Love Network · {PORTALS.length} {L(lang, 'portali', 'Portale', 'guides', 'portails')}</div><h2>{L(lang, 'Intanto, nel network.', 'Inzwischen im Netzwerk.', 'Meanwhile, across the network.', 'Pendant ce temps, dans le réseau.')}</h2></div>
-    <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails')}<svg class="ico"><use href="#i-arrow" /></svg></a>
+    <div><div class="eyebrow">The Love Network · {PORTALS.length} {L(lang, 'portali', 'Portale', 'guides', 'portails', 'portales', 'οδηγοί')}</div><h2>{L(lang, 'Intanto, nel network.', 'Inzwischen im Netzwerk.', 'Meanwhile, across the network.', 'Pendant ce temps, dans le réseau.', 'Mientras tanto, en la red.', 'Στο μεταξύ, στο δίκτυο.')}</h2></div>
+    <a class="more" href={url(lang, 'network' as any)}>{L(lang, 'Tutti i portali', 'Alle Portale', 'All the guides', 'Tous les portails', 'Todos los portales', 'Όλοι οι οδηγοί')}<svg class="ico"><use href="#i-arrow" /></svg></a>
   </div>
   {pool.length > 0 && <div class="netgrid" data-rotate="4">{pool.map((x) => <NetCard n={x.n} lang={lang} hide={x.hide} near={x.near} />)}</div>}
   <div class="netnear">
-    <span class="eyebrow">{L(lang, 'I portali più vicini', 'Die nächsten Portale', 'The closest guides', 'Les portails les plus proches')}</span>
+    <span class="eyebrow">{L(lang, 'I portali più vicini', 'Die nächsten Portale', 'The closest guides', 'Les portails les plus proches', 'Los portales más cercanos', 'Οι πιο κοντινοί οδηγοί')}</span>
     <div class="chips">
       {near.map((p) => (
         <a class="chip" href={p.url} title={tr(p.claim, lang)}><b>{p.brand}</b><span>{tr(p.area, lang)} · {km(self, p)} km</span></a>
       ))}
-      <a class="chip all" href={url(lang, 'network' as any)}><b>{netLabel(lang)}</b><span>{L(lang, 'laghi, mare, montagna', 'Seen, Meer, Berge', 'lakes, sea, mountains', 'lacs, mer, montagne')}</span></a>
+      <a class="chip all" href={url(lang, 'network' as any)}><b>{netLabel(lang)}</b><span>{L(lang, 'laghi, mare, montagna', 'Seen, Meer, Berge', 'lakes, sea, mountains', 'lacs, mer, montagne', 'lagos, mar, montaña', 'λίμνες, θάλασσα, βουνό')}</span></a>
     </div>
   </div>
 </section>

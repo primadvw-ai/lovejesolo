@@ -418,5 +418,105 @@
    "fr": "Le portail de Breuil-Cervinia"
   },
   "img": "/img/network/lovecervinia.jpg"
+ },
+ {
+  "slug": "lovetenerife",
+  "brand": "Lovetenerife",
+  "url": "https://lovetenerife.eu",
+  "kind": "mare",
+  "lat": 28.29,
+  "lon": -16.63,
+  "area": {
+   "it": "Tenerife",
+   "de": "Teneriffa",
+   "en": "Tenerife",
+   "fr": "Tenerife",
+   "es": "Tenerife",
+   "el": "Τενερίφη"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Tenerife",
+   "de": "Das Portal zur Insel Teneriffa",
+   "en": "The guide to the island of Tenerife",
+   "fr": "Le portail de l'île de Tenerife",
+   "es": "El portal de la isla de Tenerife",
+   "el": "Ο οδηγός για το νησί της Τενερίφης"
+  },
+  "img": "/img/network/lovetenerife.jpg"
+ },
+ {
+  "slug": "loveformentera",
+  "brand": "Loveformentera",
+  "url": "https://loveformentera.eu",
+  "kind": "mare",
+  "lat": 38.7,
+  "lon": 1.45,
+  "area": {
+   "it": "Formentera",
+   "de": "Formentera",
+   "en": "Formentera",
+   "fr": "Formentera",
+   "es": "Formentera",
+   "el": "Φορμεντέρα"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Formentera",
+   "de": "Das Portal zur Insel Formentera",
+   "en": "The guide to the island of Formentera",
+   "fr": "Le portail de l'île de Formentera",
+   "es": "El portal de la isla de Formentera",
+   "el": "Ο οδηγός για το νησί της Φορμεντέρα"
+  },
+  "img": "/img/network/loveformentera.jpg"
+ },
+ {
+  "slug": "lovemykonos",
+  "brand": "Lovemykonos",
+  "url": "https://lovemykonos.eu",
+  "kind": "mare",
+  "lat": 37.45,
+  "lon": 25.35,
+  "area": {
+   "it": "Mykonos",
+   "de": "Mykonos",
+   "en": "Mykonos",
+   "fr": "Mykonos",
+   "es": "Mykonos",
+   "el": "Μύκονος"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Mykonos",
+   "de": "Das Portal zur Insel Mykonos",
+   "en": "The guide to the island of Mykonos",
+   "fr": "Le portail de l'île de Mykonos",
+   "es": "El portal de la isla de Mykonos",
+   "el": "Ο οδηγός για το νησί της Μυκόνου"
+  },
+  "img": "/img/network/lovemykonos.jpg"
+ },
+ {
+  "slug": "lovesantorini",
+  "brand": "Lovesantorini",
+  "url": "https://lovesantorini.eu",
+  "kind": "mare",
+  "lat": 36.4,
+  "lon": 25.43,
+  "area": {
+   "it": "Santorini",
+   "de": "Santorin",
+   "en": "Santorini",
+   "fr": "Santorin",
+   "es": "Santorini",
+   "el": "Σαντορίνη"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Santorini",
+   "de": "Das Portal zur Insel Santorin",
+   "en": "The guide to the island of Santorini",
+   "fr": "Le portail de l'île de Santorin",
+   "es": "El portal de la isla de Santorini",
+   "el": "Ο οδηγός για το νησί της Σαντορίνης"
+  },
+  "img": "/img/network/lovesantorini.jpg"
  }
 ]

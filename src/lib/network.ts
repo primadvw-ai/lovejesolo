@@ -23,7 +23,7 @@ export const bySlug = (s: string) => PORTALS.find((p) => p.slug === s);
 
 /** Testo nella lingua richiesta, con inglese e italiano come riserva */
 export const tr = (o: Record<string, string> | undefined, lang: string) => (o ? o[lang] ?? o.en ?? o.it : '');
-export const L = (lang: string, it: string, de: string, en: string, fr: string) => ({ it, de, en, fr } as Record<string, string>)[lang] ?? en;
+export const L = (lang: string, it: string, de: string, en: string, fr: string, es?: string, el?: string) => ({ it, de, en, fr, es, el } as Record<string, string | undefined>)[lang] ?? en;
 
 /** Distanza in linea d'aria, in km */
 export function km(a: { lat: number; lon: number }, b: { lat: number; lon: number }) {
@@ -37,9 +37,9 @@ export function nearest(n = 4) {
 
 export const KINDS = ['lago', 'mare', 'montagna'] as const;
 export const kindLabel = (k: string, lang: string) =>
-  k === 'lago' ? L(lang, 'Laghi', 'Seen', 'Lakes', 'Lacs') : k === 'mare' ? L(lang, 'Mare', 'Meer', 'Sea', 'Mer') : L(lang, 'Montagna', 'Berge', 'Mountains', 'Montagne');
+  k === 'lago' ? L(lang, 'Laghi', 'Seen', 'Lakes', 'Lacs', 'Lagos', 'Λίμνες') : k === 'mare' ? L(lang, 'Mare', 'Meer', 'Sea', 'Mer', 'Mar', 'Θάλασσα') : L(lang, 'Montagna', 'Berge', 'Mountains', 'Montagne', 'Montaña', 'Βουνό');
 
-export const netLabel = (lang: string) => L(lang, 'Il network', 'Das Netzwerk', 'The network', 'Le réseau');
+export const netLabel = (lang: string) => L(lang, 'Il network', 'Das Netzwerk', 'The network', 'Le réseau', 'La red', 'Το δίκτυο');
 
 /** Notizie più recenti degli altri portali, alternando i portali */
 export function networkNews(lang: string, limit = 12): NetNews[] {
