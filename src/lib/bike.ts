@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'mare' | 'laguna';
+export type BikeCat = 'mare' | 'laguna' | 'venezia';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,12 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['mare', 'laguna'];
+export const CATS: BikeCat[] = ['mare', 'laguna', 'venezia'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
   mare: { label: { it: 'Mare e Piave', de: 'Meer und Piave', en: 'Sea and Piave' }, claim: { it: 'Il litorale in piano, da un capo all’altro', de: 'Die Küste ganz flach, von einem Ende zum anderen', en: 'The coast on the flat, end to end' }, intro: { it: 'Il lungomare di Jesolo e le strade di campagna verso il Piave: percorsi pianeggianti, adatti a famiglie e bambini.', de: 'Die Strandpromenade von Jesolo und die Landstraßen zur Piave: flache Strecken für Familien und Kinder.', en: 'The Jesolo seafront and the country roads towards the Piave: flat routes for families and children.' }, map: '' },
   laguna: { label: { it: 'Laguna', de: 'Lagune', en: 'Lagoon' }, claim: { it: 'Barene, orti e borghi d’acqua', de: 'Salzwiesen, Gemüsegärten und Wasserdörfer', en: 'Salt marshes, market gardens and water villages' }, intro: { it: 'La penisola di Cavallino-Treporti e la laguna nord di Venezia, fino a Punta Sabbioni e Lio Piccolo.', de: 'Die Halbinsel Cavallino-Treporti und die nördliche Lagune von Venedig, bis Punta Sabbioni und Lio Piccolo.', en: 'The Cavallino-Treporti peninsula and Venice’s northern lagoon, to Punta Sabbioni and Lio Piccolo.' }, map: '' },
+  venezia: { label: {"it": "Venezia", "de": "Venedig", "en": "Venice"}, claim: {"it": "Il Lido, l’isola dove a Venezia si pedala", "de": "Der Lido, wo man in Venedig Rad fährt", "en": "The Lido, where Venice goes by bike"}, intro: {"it": "Da Punta Sabbioni il vaporetto porta al Lido con la bici: l’unica parte di Venezia dove pedalare, tra ville liberty, spiagge e murazzi.", "de": "Von Punta Sabbioni bringt das Vaporetto mit dem Rad zum Lido: der einzige Teil Venedigs zum Radfahren, zwischen Jugendstilvillen, Stränden und Murazzi.", "en": "From Punta Sabbioni the vaporetto takes you and your bike to the Lido: the only part of Venice to ride, among Art Nouveau villas, beaches and sea walls."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -30,6 +31,9 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   piave: { it: 'Anello su strade secondarie aperte al traffico, praticamente senza dislivello.', de: 'Runde auf Nebenstraßen mit Verkehr, praktisch ohne Höhenmeter.', en: 'A loop on back roads open to traffic, with practically no climbing.' },
   sabbioni: { it: 'Sola andata: si torna sulla stessa strada. D’estate le strade della penisola sono trafficate, meglio partire presto.', de: 'Einfache Strecke: zurück auf demselben Weg. Im Sommer sind die Straßen der Halbinsel stark befahren, besser früh starten.', en: 'One way: ride back the same way. In summer the peninsula’s roads are busy, so set off early.' },
   lio: { it: 'Strada stretta a fondo cieco, poco trafficata. D’estate porta acqua e un repellente per le zanzare.', de: 'Schmale Sackgasse mit wenig Verkehr. Im Sommer Wasser und Mückenschutz mitnehmen.', en: 'A narrow dead-end road with little traffic. In summer bring water and insect repellent.' },
+  eraclea: {"it": "Tutto in piano, adatto a tutti. Sola andata.", "de": "Ganz flach, für alle. Einfache Strecke.", "en": "Entirely flat, for everyone. One way."},
+  lidove: {"it": "Tutto in piano, adatto a tutti. Da Punta Sabbioni il vaporetto porta al Lido anche la bici. Sola andata.", "de": "Ganz flach, für alle. Ab Punta Sabbioni nimmt das Vaporetto auch das Rad mit. Einfache Strecke.", "en": "Entirely flat, for everyone. From Punta Sabbioni the vaporetto also takes bikes. One way."},
+  sile: {"it": "Tutto in piano, in parte sull’argine. Sola andata.", "de": "Ganz flach, teils auf dem Damm. Einfache Strecke.", "en": "Entirely flat, partly on the embankment. One way."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));

@@ -11,9 +11,9 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Lovejesolo', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi in piano tra Jesolo e la laguna: il lungomare dal faro a Cortellazzo, l’anello del Piave, la penisola fino a Punta Sabbioni e la strada di Lio Piccolo. Per ognuno trovi distanza, difficoltà, il tracciato e la traccia GPX.`,
-  de: `${routes.length} flache Routen zwischen Jesolo und der Lagune: die Strandpromenade vom Leuchtturm bis Cortellazzo, die Piave-Runde, die Halbinsel bis Punta Sabbioni und die Straße nach Lio Piccolo. Zu jeder Route gibt es Distanz, Schwierigkeit, Verlauf und GPX-Track.`,
-  en: `${routes.length} flat routes between Jesolo and the lagoon: the seafront from the lighthouse to Cortellazzo, the Piave loop, the peninsula to Punta Sabbioni and the road to Lio Piccolo. Each comes with distance, difficulty, route outline and GPX track.`,
+  it: `${routes.length} percorsi in piano tra Jesolo, la laguna e Venezia: il lungomare fino a Cortellazzo ed Eraclea Mare, l’anello del Piave, Punta Sabbioni, Lio Piccolo, il Sile fino a Portegrandi e il Lido di Venezia. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  de: `${routes.length} flache Routen zwischen Jesolo, der Lagune und Venedig: die Promenade bis Cortellazzo und Eraclea Mare, die Piave-Runde, Punta Sabbioni, Lio Piccolo, der Sile bis Portegrandi und der Lido von Venedig. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} flat routes between Jesolo, the lagoon and Venice: the seafront to Cortellazzo and Eraclea Mare, the Piave loop, Punta Sabbioni, Lio Piccolo, the Sile to Portegrandi and the Venice Lido. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
 ---
