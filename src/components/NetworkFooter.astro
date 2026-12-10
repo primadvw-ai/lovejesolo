@@ -4,6 +4,15 @@ import { others, tr, KINDS, kindLabel } from '../lib/network';
 import { url, type Lang } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const TLN: Record<string, [string, string, string]> = {
+  it: ['Un progetto The Love Network.', 'Pubblicità e partnership su', '/'],
+  en: ['A The Love Network project.', 'Advertising and partnerships on', '/en/'],
+  de: ['Ein Projekt von The Love Network.', 'Werbung und Partnerschaften auf', '/de/'],
+  fr: ['Un projet The Love Network.', 'Publicité et partenariats sur', '/fr/'],
+  es: ['Un proyecto de The Love Network.', 'Publicidad y alianzas en', '/en/'],
+  el: ['Ένα έργο του The Love Network.', 'Διαφήμιση και συνεργασίες στο', '/en/'],
+};
+const t = TLN[lang as string] ?? TLN.en;
 ---
 <div class="netfoot wrap">
   <a class="nfh" href={url(lang, 'network' as any)}>The Love Network</a>
@@ -13,6 +22,7 @@ const { lang } = Astro.props;
       <div class="nfrow"><span>{kindLabel(k, lang)}</span>{list.map((p) => <a href={p.url} title={tr(p.claim, lang)}>{p.brand}</a>)}</div>
     );
   })}
+  <p class="nftln">{t[0]} {t[1]} <a href={`https://thelovenetwork.eu${t[2]}`}>thelovenetwork.eu</a></p>
 </div>
 <style>
   .netfoot{display:flex;flex-direction:column;gap:10px;padding-block:28px;border-top:1px solid var(--notte-filo);font-size:14px}
@@ -21,4 +31,6 @@ const { lang } = Astro.props;
   .nfrow span{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--notte-testo);opacity:.7;min-width:86px}
   .nfrow a{color:var(--notte-testo)}
   .nfrow a:hover{color:#fff}
+  .nftln{margin-top:6px;color:var(--notte-testo);font-size:13px}
+  .nftln a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 </style>
