@@ -12,7 +12,7 @@ const { Content } = await render(a);
 const others = (await getArticles(lang)).filter((x) => x.slug !== a.slug).slice(0, 3);
 const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, image: 'https://lovejesolo.eu' + d.image, datePublished: d.date.toISOString(), author: { '@type': 'Organization', name: d.author }, publisher: { '@type': 'Organization', name: 'Lovejesolo', logo: { '@type': 'ImageObject', url: 'https://lovejesolo.eu/img/logo-light.png' } }, inLanguage: lang, ...(d.news && d.sourceUrl ? { isBasedOn: d.sourceUrl } : {}), mainEntityOfPage: 'https://lovejesolo.eu' + alternates[lang] };
 ---
-<Base lang={lang} title={d.title} description={d.summary} image={d.image} alternates={alternates} current="notizie" jsonld={jsonld}>
+<Base lang={lang} title={d.seoTitle ?? d.title} description={d.seoDesc ?? d.summary} image={d.image} alternates={alternates} current="notizie" jsonld={jsonld}>
   <div class="dhero"><img src={d.image} alt={d.title} width="1280" height="720" fetchpriority="high" /></div>
   <div class="wrap" style="padding-block:48px 72px">
     <article class="detail-main" style="max-width:820px;margin:0 auto">

@@ -388,9 +388,9 @@ export const artCat = (c: string, lang: Lang) => ART_CATS[c]?.[lang] ?? c.replac
 /** Titoli e descrizioni pensati per i motori di ricerca (pagine elenco e località) */
 export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
   mercati: {
-    it: { t: "Natale a Jesolo 2026: Christmas Village e presepe di sabbia", d: "Jesolo Christmas Village dal 27 novembre 2026 al 6 gennaio 2027 tra Piazza Mazzini e Piazza Aurora, con il presepe di sabbia in Piazza Brescia fino al 7 febbraio 2027." },
-    de: { t: "Weihnachten in Jesolo 2026: Christmas Village und Sandkrippe", d: "Jesolo Christmas Village vom 27. November 2026 bis 6. Januar 2027 zwischen Piazza Mazzini und Piazza Aurora, dazu die Sandkrippe auf der Piazza Brescia bis 7. Februar 2027." },
-    en: { t: "Christmas in Jesolo 2026: Christmas Village and sand nativity", d: "Jesolo Christmas Village, 27 November 2026 to 6 January 2027, between Piazza Mazzini and Piazza Aurora, plus the sand nativity in Piazza Brescia until 7 February 2027." },
+    it: { t: "Mercatini di Natale a Jesolo 2026: orari e presepe di sabbia", d: "Jesolo Christmas Village fino al 6 gennaio 2027 tra Piazza Mazzini e Piazza Aurora, nei weekend 10-20, e presepe di sabbia in Piazza Brescia fino al 7 febbraio, ingresso libero." },
+    de: { t: "Weihnachtsmarkt Jesolo 2026: Öffnungszeiten und Sandkrippe", d: "Jesolo Christmas Village bis 6. Januar 2027 zwischen Piazza Mazzini und Piazza Aurora, am Wochenende 10-20 Uhr, und Sandkrippe auf der Piazza Brescia bis 7. Februar, Eintritt frei." },
+    en: { t: "Jesolo Christmas market 2026: opening hours and sand nativity", d: "Jesolo Christmas Village until 6 January 2027 between Piazza Mazzini and Piazza Aurora, weekends 10am-8pm, plus the sand nativity on Piazza Brescia until 7 February, free entry." },
   },
   esperienze: {
     it: { t: "Cosa fare a Jesolo", d: "Caribe Bay, Tropicarium Park, Venezia in battello da Punta Sabbioni, golf e la laguna del Mort: le cose da fare a Jesolo, con orari e biglietti sui siti ufficiali." },

@@ -1,6 +1,8 @@
 ---
 title: "Jesolo Sand Nativity 2026: diciannove sculture di sabbia fino al 7 febbraio"
 summary: "La ventiquattresima edizione del presepe di sabbia è dedicata alle donne e a Maria. Ingresso libero in Piazza Brescia."
+seoTitle: "Presepe di sabbia Jesolo 2026: orari, date e ingresso libero"
+seoDesc: "Jesolo Sand Nativity in Piazza Brescia dal 28 novembre 2026 al 7 febbraio 2027: lunedì-venerdì 9.30-12.30 e 14.30-19.30, sabato e festivi 9.30-19.30. Ingresso libero."
 date: "2026-11-28"
 category: "eventi"
 sponda: "lido"

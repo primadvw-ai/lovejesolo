@@ -1,6 +1,8 @@
 ---
 title: "Jesolo Sand Nativity 2026: neunzehn Sandskulpturen bis 7. Februar"
 summary: "Die 24. Ausgabe der Sandkrippe ist den Frauen und Maria gewidmet. Eintritt frei auf der Piazza Brescia."
+seoTitle: "Sandkrippe Jesolo 2026: Öffnungszeiten, Termine, freier Eintritt"
+seoDesc: "Jesolo Sand Nativity auf der Piazza Brescia vom 28. November 2026 bis 7. Februar 2027: Mo-Fr 9.30-12.30 und 14.30-19.30 Uhr, Sa und Feiertage 9.30-19.30 Uhr. Eintritt frei."
 date: "2026-11-28"
 category: "eventi"
 sponda: "lido"

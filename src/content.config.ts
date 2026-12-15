@@ -9,6 +9,9 @@ const esperienze = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    /** Titolo e descrizione per Google, se diversi da titolo e sommario */
+    seoTitle: z.string().optional(),
+    seoDesc: z.string().optional(),
     category: z.enum(['spiagge', 'barca', 'famiglie', 'cultura', 'sport', 'gusto', 'benessere', 'romantiche', 'soggiorni']),
     place: z.string(),
     sponda,
@@ -40,6 +43,9 @@ const articoli = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    /** Titolo e descrizione per Google, se diversi da titolo e sommario */
+    seoTitle: z.string().optional(),
+    seoDesc: z.string().optional(),
     date: z.coerce.date(),
     category: z.string(),
     sponda: sponda.optional(),

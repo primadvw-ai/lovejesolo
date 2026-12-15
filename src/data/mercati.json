@@ -33,7 +33,12 @@
     "de": "Über siebzig Holzhütten, überwiegend mit Kunsthandwerk, entlang der Via Silvio Trentin zwischen Piazza Mazzini und Piazza Aurora. Ganz in der Nähe die Sandkrippe auf der Piazza Brescia (bis 7. Februar, Eintritt frei) und vom 5. Dezember bis 10. Januar die Eiskrippe in der Altstadt.",
     "en": "More than seventy wooden huts, most of them selling crafts, along Via Silvio Trentin between Piazza Mazzini and Piazza Aurora. Close by are the sand nativity in Piazza Brescia (until 7 February, free entry) and, from 5 December to 10 January, the ice nativity in the old town."
    },
-   "url": "https://www.visitjesolo.it/natale-a-jesolo/"
+   "url": "https://www.visitjesolo.it/natale-a-jesolo/",
+   "hours": {
+    "it": "Weekend e dal 24 dicembre al 6 gennaio 10-20; giorni feriali fino al 23 dicembre 14-20; 25 dicembre e 1° gennaio 15-20.",
+    "de": "Wochenende und vom 24. Dezember bis 6. Januar 10-20 Uhr; werktags bis 23. Dezember 14-20 Uhr; 25. Dezember und 1. Januar 15-20 Uhr.",
+    "en": "Weekends and 24 December to 6 January 10am-8pm; weekdays until 23 December 2pm-8pm; 25 December and 1 January 3pm-8pm."
+   }
   }
  ],
  "markets": [
