@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-14T06:26:37.779Z",
+ "updated": "2026-12-15T05:03:27.117Z",
  "points": [
   {
    "id": "jesolo",
    "name": "Jesolo",
    "lat": 45.5066,
    "lon": 12.646,
-   "temp": 0.9,
+   "temp": 2.8,
    "code": 2,
-   "wind": 7.8,
-   "gust": 14.4,
-   "dir": 338,
+   "wind": 9.5,
+   "gust": 16.9,
+   "dir": 351,
    "dirName": "N",
-   "time": "2026-12-14T07:15"
+   "time": "2026-12-15T06:00"
   },
   {
    "id": "cavallino",
    "name": "Cavallino-Treporti",
    "lat": 45.4573,
    "lon": 12.5373,
-   "temp": 3.1,
+   "temp": 4.5,
    "code": 2,
-   "wind": 7.9,
-   "gust": 15.1,
-   "dir": 330,
-   "dirName": "NO",
-   "time": "2026-12-14T07:15"
+   "wind": 11.2,
+   "gust": 18,
+   "dir": 354,
+   "dirName": "N",
+   "time": "2026-12-15T06:00"
   }
  ]
 }
