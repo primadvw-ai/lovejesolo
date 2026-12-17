@@ -146,6 +146,14 @@ function evCategory(text) {
   if (/concert|musica|teatro|mostra|cinema|festival|rassegna|presentazion|museo|arte|danza|coro|spettacol|presepe|natale|capodanno/.test(s)) return 'cultura';
   return 'altro';
 }
+async function askTool(system, user, maxTokens, schema) {
+  const body = { model: await pickModel(), max_tokens: maxTokens, system: system + '\nRispondi esclusivamente chiamando lo strumento "rispondi", anche quando il risultato è una lista vuota.', messages: [{ role: 'user', content: user }], tools: [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }], tool_choice: { type: 'auto' } };
+  const j = await api('messages', body);
+  const tool = (j.content || []).find((c) => c.type === 'tool_use');
+  if (tool) return tool.input;
+  const m = (j.content || []).map((c) => c.text || '').join('').match(/\{[\s\S]*\}/);
+  try { return m ? JSON.parse(m[0]) : {}; } catch { return {}; }
+}
 async function extractEvents() {
   const feed = await readJson(new URL('feed.json', DATA), { items: [] });
   const doneFile = new URL('notizie-riscritte.json', DATA);
@@ -158,13 +166,13 @@ async function extractEvents() {
   const cands = feed.items.filter((it) => !seen.has(it.url) && new Date(it.date) >= cutoff).slice(0, 40);
   if (cands.length) {
     const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 300)}`).join('\n');
-    const pick = await ask(`${EDITOR} Indica le notizie che annunciano un evento pubblico futuro nella zona del portale, a cui un visitatore può partecipare: concerti, feste, mercatini, mostre, spettacoli, presepi, manifestazioni, gare aperte al pubblico. Escludi eventi già passati, riunioni istituzionali, corsi, eventi fuori zona.`, `Oggi è ${today}. Scegli al massimo 6 notizie.\n\n${list}`, 400, EV_PICK);
+    const pick = await askTool(`${EDITOR} Indica le notizie che annunciano un evento pubblico futuro nella zona del portale, a cui un visitatore può partecipare: concerti, feste, mercatini, mostre, spettacoli, presepi, manifestazioni, gare aperte al pubblico. Escludi eventi già passati, riunioni istituzionali, corsi, eventi fuori zona.`, `Oggi è ${today}. Scegli al massimo 6 notizie.\n\n${list}`, 400, EV_PICK);
     const idx = [...new Set((pick.indici || []).map(Number))].filter((i) => cands[i]).slice(0, 6);
     for (const i of idx) {
       const it = cands[i];
       const text = (await sourceText(it.url)) || `${it.title}\n${it.excerpt || ''}`;
       try {
-        const out = await ask(`${EDITOR} Estrai gli eventi pubblici descritti nel testo. Usa solo date, orari e luoghi scritti nel testo: non inventare nulla. Se l'anno non è indicato, è il prossimo in cui cade la data a partire da oggi. Titolo breve in italiano, senza trattini lunghi. In place indica il luogo ed eventualmente l'orario. Se non ci sono eventi futuri con una data certa, restituisci una lista vuota.`, `Oggi è ${today}.\nFonte: ${it.sourceName}\nTitolo: ${it.title}\n\n${text.slice(0, 5000)}`, 1500, EV_LIST);
+        const out = await askTool(`${EDITOR} Estrai gli eventi pubblici descritti nel testo. Usa solo date, orari e luoghi scritti nel testo: non inventare nulla. Se l'anno non è indicato, è il prossimo in cui cade la data a partire da oggi. Titolo breve in italiano, senza trattini lunghi. In place indica il luogo ed eventualmente l'orario. Se non ci sono eventi futuri con una data certa, restituisci una lista vuota.`, `Oggi è ${today}.\nFonte: ${it.sourceName}\nTitolo: ${it.title}\n\n${text.slice(0, 5000)}`, 1500, EV_LIST);
         for (const e of out.eventi || []) {
           const ok = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
           if (!e.title || !ok(e.start)) continue;
