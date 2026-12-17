@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:47:52.748Z",
+  "updated": "2026-12-17T15:04:15.628Z",
   "items": [
     {
       "title": "Jesolo, ko con onore. Volini: \"Contro il Villorba una delle migliori prestazioni della stagione\"",
@@ -573,7 +573,7 @@
     }
   ],
   "network": {
-    "updated": "2026-12-17T11:47:58.373Z",
+    "updated": "2026-12-17T15:04:22.971Z",
     "live": 23,
     "items": {
       "it": [
@@ -610,6 +610,14 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "Il Pontremoli travolge il Salavetitia Seravezza, Papi firma tre gol",
+          "s": "Netto successo del Pontremoli sul Salavetitia Seravezza: finisce con quattro reti, tre delle quali portano la firma di Papi.",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/notizie/il-pontremoli-travolge-il-salavetitia-seravezza-papi-firma-tre-gol/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Festival 2027, di cosa parlano le canzoni dei Big in gara",
           "s": "Da Annalisa a Loredana Bertè, si comincia a leggere tra le righe dei brani dei Big del prossimo Festival di Sanremo.",
@@ -632,6 +640,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/notizie/taormina-si-prepara-all-inverno-della-moda-con-taomoda/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Il tavolo sardo di Grazia Deledda arriva ad Arzachena",
+          "s": "Ad Arzachena la cucina incontra la letteratura: un percorso tra storia e tradizioni sulle orme di Grazia Deledda.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/notizie/il-tavolo-sardo-di-grazia-deledda-arriva-ad-arzachena/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -682,14 +698,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Seconda categoria, Pontremoli e Seravezza in campo: debutta Papi",
-          "s": "Nel campionato di Seconda categoria il Pontremoli si misura con il Seravezza. Nella giornata c'è anche l'esordio di Papi.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/notizie/seconda-categoria-pontremoli-e-seravezza-in-campo-debutta-papi/",
-          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Rapallo festeggia i 160 anni della Croce Rossa",
           "s": "Una festa a Rapallo celebra i 160 anni di attività della Croce Rossa al fianco delle comunità del territorio.",
@@ -728,14 +736,6 @@
           "d": "2026-12-16",
           "u": "https://lovesalento.eu/notizie/un-libro-sulle-chiese-del-salento-a-palazzo-scarciglia/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Arzachena verso quota 1,4 milioni di presenze nel 2026",
-          "s": "La stima per il 2026 indica che il comune di Arzachena si avvicina a 1,4 milioni di presenze turistiche.",
-          "d": "2026-12-16",
-          "u": "https://lovesmeralda.eu/notizie/arzachena-verso-quota-1-4-milioni-di-presenze-nel-2026/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -794,6 +794,14 @@
           "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "A Pietrasanta una nuova mostra tra le sale di Sant'Agostino",
+          "s": "Dal 19 dicembre il Complesso di Sant'Agostino ospita a Pietrasanta la mostra \"Lux mea in arte\".",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/notizie/a-pietrasanta-una-nuova-mostra-tra-le-sale-di-sant-agostino/",
+          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Festival di Sanremo 2027, al via le registrazioni per chi vuole i biglietti",
           "s": "Sono aperte le registrazioni per ottenere i biglietti del Festival di Sanremo 2027. Ecco cosa sapere prima di muoversi.",
@@ -816,6 +824,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/notizie/gabbani-si-sente-male-a-letojanni-concerto-interrotto/",
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Porto Cervo si accende per le feste: cinque giorni di appuntamenti natalizi",
+          "s": "Il Natale a Porto Cervo entra nella fase più intensa con un calendario di cinque giorni di eventi.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/notizie/porto-cervo-si-accende-per-le-feste-cinque-giorni-di-appuntamenti-nata/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
           "p": "lovecervinia",
@@ -850,14 +866,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Pietrasanta in programma: tra bancarelle, musica e libri",
-          "s": "Il Comune di Pietrasanta annuncia un insieme di appuntamenti che unisce mercatini, concerti e attività nella biblioteca cittadina.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/notizie/pietrasanta-in-programma-tra-bancarelle-musica-e-libri/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Santa Margherita Ligure, sabato la Messa Rorate si celebra solo con la luce delle candele",
           "s": "Sabato mattina a Santa Margherita Ligure è in programma una Messa Rorate, funzione d'Avvento a lume di candela.",
@@ -888,14 +896,6 @@
           "d": "2026-12-16",
           "u": "https://lovecapri.eu/notizie/anacapri-giovedi-sera-si-balla-festa-per-gli-over-60-al-parco-giochi-p/",
           "i": "https://lovecapri.eu/img/loc-anacapri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "Gischt dal vivo al Museo Castromediano: a Lecce l'ultimo appuntamento di atFest26 OFF",
-          "s": "Una performance dal vivo di Gischt al Museo Castromediano di Lecce chiude l'anno della rassegna atFest26 OFF.",
-          "d": "2026-12-16",
-          "u": "https://lovesalento.eu/notizie/gischt-dal-vivo-al-museo-castromediano-a-lecce-l-ultimo-appuntamento-d/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         }
       ],
       "de": [
@@ -932,6 +932,14 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "Pontremoli überrollt Salavetitia Seravezza: Papi trifft dreimal",
+          "s": "Klarer Sieg für Pontremoli gegen Salavetitia Seravezza: Vier Tore fallen, drei davon gehen auf das Konto von Papi.",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/de/news/il-pontremoli-travolge-il-salavetitia-seravezza-papi-firma-tre-gol/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Sanremo 2027: what the songs by the Big artists are about",
           "s": "From Annalisa to Loredana Bertè, attention turns to the lyrics of the Big category songs at the next Sanremo Festival.",
@@ -954,6 +962,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/de/news/taormina-si-prepara-all-inverno-della-moda-con-taomoda/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Grazia Deleddas Sardinien am Tisch: Arzachena verbindet Kulinarik und Literatur",
+          "s": "In Arzachena treffen Küche und Literatur aufeinander: eine Spurensuche zu Geschichte und Traditionen rund um Grazia Deledda.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/de/news/il-tavolo-sardo-di-grazia-deledda-arriva-ad-arzachena/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1004,14 +1020,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Zweite Liga der Amateure: Pontremoli trifft auf Seravezza, Papi feiert Debüt",
-          "s": "In der Seconda Categoria misst sich Pontremoli mit Seravezza. Im Spiel gibt es auch das Debüt von Papi.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/de/news/seconda-categoria-pontremoli-e-seravezza-in-campo-debutta-papi/",
-          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Rapallo feiert 160 Jahre Rotes Kreuz",
           "s": "Ein Fest in Rapallo würdigt 160 Jahre Einsatz des Roten Kreuzes für die Gemeinschaften der Region.",
@@ -1050,14 +1058,6 @@
           "d": "2026-12-16",
           "u": "https://lovesalento.eu/en/news/un-libro-sulle-chiese-del-salento-a-palazzo-scarciglia/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Arzachena steuert 2026 auf 1,4 Millionen Übernachtungen zu",
-          "s": "Laut einer Schätzung für 2026 nähert sich die Gemeinde Arzachena der Marke von 1,4 Millionen touristischen Übernachtungen.",
-          "d": "2026-12-16",
-          "u": "https://lovesmeralda.eu/de/news/arzachena-verso-quota-1-4-milioni-di-presenze-nel-2026/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -1116,6 +1116,14 @@
           "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "Neue Ausstellung in den Räumen von Sant'Agostino in Pietrasanta",
+          "s": "Ab dem 19. Dezember zeigt der Komplex Sant'Agostino in Pietrasanta die Ausstellung \"Lux mea in arte\".",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/de/news/a-pietrasanta-una-nuova-mostra-tra-le-sale-di-sant-agostino/",
+          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Sanremo Festival 2027: registrations for tickets are now open",
           "s": "Registrations to get tickets for the 2027 Sanremo Festival have opened. Here is what to know before you plan your trip.",
@@ -1138,6 +1146,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/de/news/gabbani-si-sente-male-a-letojanni-concerto-interrotto/",
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Porto Cervo im Weihnachtsfieber: fünf Tage voller Veranstaltungen",
+          "s": "In Porto Cervo erreicht die Weihnachtszeit mit einem Programm über fünf Tage ihren Höhepunkt.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/de/news/porto-cervo-si-accende-per-le-feste-cinque-giorni-di-appuntamenti-nata/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
           "p": "lovecervinia",
@@ -1172,14 +1188,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Pietrasanta: Märkte, Konzerte und Angebote in der Bibliothek",
-          "s": "Die Gemeinde Pietrasanta kündigt mehrere Veranstaltungen an: Märkte, Konzerte und Aktivitäten in der Stadtbibliothek.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/de/news/pietrasanta-in-programma-tra-bancarelle-musica-e-libri/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Santa Margherita Ligure: Samstag Rorate-Messe nur im Kerzenschein",
           "s": "Am Samstagmorgen findet in Santa Margherita Ligure eine Rorate-Messe statt, ein Adventsgottesdienst bei Kerzenlicht.",
@@ -1210,14 +1218,6 @@
           "d": "2026-12-16",
           "u": "https://lovecapri.eu/de/news/anacapri-giovedi-sera-si-balla-festa-per-gli-over-60-al-parco-giochi-p/",
           "i": "https://lovecapri.eu/img/loc-anacapri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "Gischt live at the Museo Castromediano: atFest26 OFF ends the year in Lecce",
-          "s": "A live performance by Gischt at the Museo Castromediano in Lecce closes the year for the atFest26 OFF programme.",
-          "d": "2026-12-16",
-          "u": "https://lovesalento.eu/en/news/gischt-dal-vivo-al-museo-castromediano-a-lecce-l-ultimo-appuntamento-d/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         }
       ],
       "en": [
@@ -1254,6 +1254,14 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "Pontremoli beat Salavetitia Seravezza as Papi scores a hat-trick",
+          "s": "Pontremoli won convincingly against Salavetitia Seravezza, scoring four goals, three of them from Papi.",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/en/news/il-pontremoli-travolge-il-salavetitia-seravezza-papi-firma-tre-gol/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Sanremo 2027: what the songs by the Big artists are about",
           "s": "From Annalisa to Loredana Bertè, attention turns to the lyrics of the Big category songs at the next Sanremo Festival.",
@@ -1276,6 +1284,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/en/news/taormina-si-prepara-all-inverno-della-moda-con-taomoda/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Grazia Deledda's Sardinian table comes to Arzachena",
+          "s": "In Arzachena, food meets literature in a journey through history and tradition inspired by Grazia Deledda.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/en/news/il-tavolo-sardo-di-grazia-deledda-arriva-ad-arzachena/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1326,14 +1342,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Seconda Categoria: Pontremoli face Seravezza as Papi makes his debut",
-          "s": "In the Seconda Categoria, Pontremoli take on Seravezza. The match also features the debut of Papi.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/en/news/seconda-categoria-pontremoli-e-seravezza-in-campo-debutta-papi/",
-          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Rapallo Celebrates 160 Years of the Red Cross",
           "s": "A celebration in Rapallo marks 160 years of the Red Cross serving the communities of the area.",
@@ -1372,14 +1380,6 @@
           "d": "2026-12-16",
           "u": "https://lovesalento.eu/en/news/un-libro-sulle-chiese-del-salento-a-palazzo-scarciglia/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Arzachena heads toward 1.4 million tourist stays in 2026",
-          "s": "A 2026 estimate suggests the municipality of Arzachena is closing in on 1.4 million tourist overnight stays.",
-          "d": "2026-12-16",
-          "u": "https://lovesmeralda.eu/en/news/arzachena-verso-quota-1-4-milioni-di-presenze-nel-2026/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -1438,6 +1438,14 @@
           "i": "https://lovemaggiore.eu/img/loc-verbania.jpg"
         },
         {
+          "p": "loveforte",
+          "t": "A new exhibition opens at Sant'Agostino in Pietrasanta",
+          "s": "From 19 December, the Sant'Agostino complex in Pietrasanta hosts the exhibition \"Lux mea in arte\".",
+          "d": "2026-12-17",
+          "u": "https://loveforte.eu/en/news/a-pietrasanta-una-nuova-mostra-tra-le-sale-di-sant-agostino/",
+          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+        },
+        {
           "p": "lovesanremo",
           "t": "Sanremo Festival 2027: registrations for tickets are now open",
           "s": "Registrations to get tickets for the 2027 Sanremo Festival have opened. Here is what to know before you plan your trip.",
@@ -1460,6 +1468,14 @@
           "d": "2026-12-17",
           "u": "https://lovetaormina.eu/en/news/gabbani-si-sente-male-a-letojanni-concerto-interrotto/",
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Porto Cervo gets into the festive spirit with five days of Christmas events",
+          "s": "Christmas in Porto Cervo reaches its busiest stretch with a programme running over five days.",
+          "d": "2026-12-17",
+          "u": "https://lovesmeralda.eu/en/news/porto-cervo-si-accende-per-le-feste-cinque-giorni-di-appuntamenti-nata/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
           "p": "lovecervinia",
@@ -1494,14 +1510,6 @@
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         },
         {
-          "p": "loveforte",
-          "t": "Pietrasanta Plans Markets, Concerts and Library Activities",
-          "s": "The municipality of Pietrasanta has announced a mix of events: markets, concerts and activities at the town library.",
-          "d": "2026-12-16",
-          "u": "https://loveforte.eu/en/news/pietrasanta-in-programma-tra-bancarelle-musica-e-libri/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
-        },
-        {
           "p": "loveportofino",
           "t": "Santa Margherita Ligure to hold a candlelit Rorate Mass on Saturday",
           "s": "A Rorate Mass, an Advent service lit only by candles, is planned for Saturday morning in Santa Margherita Ligure.",
@@ -1532,14 +1540,6 @@
           "d": "2026-12-16",
           "u": "https://lovecapri.eu/en/news/anacapri-giovedi-sera-si-balla-festa-per-gli-over-60-al-parco-giochi-p/",
           "i": "https://lovecapri.eu/img/loc-anacapri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "Gischt live at the Museo Castromediano: atFest26 OFF ends the year in Lecce",
-          "s": "A live performance by Gischt at the Museo Castromediano in Lecce closes the year for the atFest26 OFF programme.",
-          "d": "2026-12-16",
-          "u": "https://lovesalento.eu/en/news/gischt-dal-vivo-al-museo-castromediano-a-lecce-l-ultimo-appuntamento-d/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         }
       ]
     }
