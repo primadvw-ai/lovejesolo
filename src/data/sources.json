@@ -12,6 +12,134 @@
  ],
  "events": [
   {
+   "id": "redazione",
+   "name": "Redazione",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Jesolo Sand Nativity, presepe di sabbia",
+     "start": "2026-12-17",
+     "end": "2027-02-07",
+     "town": "Jesolo",
+     "place": "Jesolo Lido, ingresso libero",
+     "sponda": "lido",
+     "url": "https://www.voloscontato.it/sagre-ed-eventi/natale-2026-a-jesolo-mercatini-e-sculture-di-sabbia-invadono-la-citta.php",
+     "sourceName": "Voloscontato",
+     "category": "cultura"
+    },
+    {
+     "title": "Mercatini di Natale",
+     "start": "2026-12-17",
+     "end": "2027-02-07",
+     "town": "Jesolo",
+     "place": "Piazza Mazzini e centro",
+     "sponda": "lido",
+     "url": "https://www.voloscontato.it/sagre-ed-eventi/natale-2026-a-jesolo-mercatini-e-sculture-di-sabbia-invadono-la-citta.php",
+     "sourceName": "Voloscontato",
+     "category": "mercato"
+    },
+    {
+     "title": "Concerto di Natale: I Musicisti di Parma",
+     "start": "2026-12-26",
+     "end": "2026-12-26",
+     "town": "Jesolo",
+     "place": "",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Aurora Wind Band: Batticuore",
+     "start": "2026-12-28",
+     "end": "2026-12-28",
+     "town": "Jesolo",
+     "place": "Teatro Vivaldi",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Jesolo Spirituals: Joyful Gospel Singers",
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "town": "Jesolo",
+     "place": "Teatro Vivaldi",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Capodanno 2027 a Jesolo con Radio Piterpan e Radio Bella",
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "town": "Jesolo",
+     "place": "",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Tuffo di Capodanno",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "town": "Jesolo",
+     "place": "Spiaggia davanti all'Hotel Nettuno, XXIII accesso al mare",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "sport"
+    },
+    {
+     "title": "Jesolo Spirituals: Joy Singers",
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "town": "Jesolo",
+     "place": "Chiesa di San Giovanni Battista",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Camminata della Befana",
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "town": "Jesolo",
+     "place": "Piazza Aurora",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "sport"
+    },
+    {
+     "title": "Tedua in concerto",
+     "start": "2027-01-21",
+     "end": "2027-01-21",
+     "town": "Jesolo",
+     "place": "",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    },
+    {
+     "title": "Sfera Ebbasta in concerto",
+     "start": "2027-01-27",
+     "end": "2027-01-27",
+     "town": "Jesolo",
+     "place": "",
+     "sponda": "lido",
+     "url": "https://jesolo.it/eventi/",
+     "sourceName": "Jesolo.it",
+     "category": "cultura"
+    }
+   ]
+  },
+  {
    "id": "eventiesagre-ve",
    "name": "Eventi e Sagre",
    "type": "jsonld",

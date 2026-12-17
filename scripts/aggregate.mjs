@@ -368,7 +368,7 @@ async function main() {
   const report = [];
 
   // Eventi
-  const runners = { opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
+  const runners = { manual: async (src) => (src.items || []).map((e) => ({ ...e, source: src.id, sourceName: e.sourceName || src.name })), opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
   let events = [];
   for (const src of sources.events) {
     try {
