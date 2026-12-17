@@ -129,14 +129,79 @@ Regole:
 - Non citare la fonte nel testo: viene aggiunta in automatico.
 Restituisci titolo, sommario e testo per italiano (it), tedesco (de) e inglese (en), la categoria e la località principale.`,
     `Fonte: ${item.sourceName}\nTitolo originale: ${item.title}\nData: ${item.date}\nLocalità rilevata: ${item.town || 'non indicata'}\n\nTesto della fonte:\n${text}`,
-    4000,
+    8000,
     ARTICLE_SCHEMA,
   );
+}
+
+/* ---------- Eventi ricavati dalle notizie (fonti locali senza calendario leggibile) ---------- */
+const EV_PICK = { type: 'object', properties: { indici: { type: 'array', items: { type: 'integer' } } }, required: ['indici'] };
+const EV_LIST = { type: 'object', properties: { eventi: { type: 'array', items: { type: 'object', properties: { title: { type: 'string' }, start: { type: 'string', description: 'AAAA-MM-GG' }, end: { type: 'string', description: 'AAAA-MM-GG' }, town: { type: 'string' }, place: { type: 'string' } }, required: ['title', 'start', 'end', 'town'] } } }, required: ['eventi'] };
+function evCategory(text) {
+  const s = text.toLowerCase();
+  if (/mercat|fiera|antiquariato|hobbist|bancarell/.test(s)) return 'mercato';
+  if (/sagra|degust|vino|vini|gastronom|enogastr|street food|food|cena|pranzo/.test(s)) return 'sagra';
+  if (/bambin|ragazz|famigl|laboratori|babbo natale/.test(s)) return 'famiglie';
+  if (/corsa|gara|regata|maraton|trail|torneo|sport|vela|ciclis|sci\b|slalom|coppa/.test(s)) return 'sport';
+  if (/concert|musica|teatro|mostra|cinema|festival|rassegna|presentazion|museo|arte|danza|coro|spettacol|presepe|natale|capodanno/.test(s)) return 'cultura';
+  return 'altro';
+}
+async function extractEvents() {
+  const feed = await readJson(new URL('feed.json', DATA), { items: [] });
+  const doneFile = new URL('notizie-riscritte.json', DATA);
+  const done = await readJson(doneFile, { items: [] });
+  const today = romeDate();
+  const limit = romeDate(new Date(Date.now() + 1000 * 60 * 60 * 24 * 180));
+  done.events = (done.events || []).filter((e) => e.end >= today);
+  const seen = new Set(done.evSeen || []);
+  const cutoff = Date.now() - 1000 * 60 * 60 * 24 * 10;
+  const cands = feed.items.filter((it) => !seen.has(it.url) && new Date(it.date) >= cutoff).slice(0, 40);
+  if (cands.length) {
+    const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 300)}`).join('\n');
+    const pick = await ask(`${EDITOR} Indica le notizie che annunciano un evento pubblico futuro nella zona del portale, a cui un visitatore può partecipare: concerti, feste, mercatini, mostre, spettacoli, presepi, manifestazioni, gare aperte al pubblico. Escludi eventi già passati, riunioni istituzionali, corsi, eventi fuori zona.`, `Oggi è ${today}. Scegli al massimo 6 notizie.\n\n${list}`, 400, EV_PICK);
+    const idx = [...new Set((pick.indici || []).map(Number))].filter((i) => cands[i]).slice(0, 6);
+    for (const i of idx) {
+      const it = cands[i];
+      const text = (await sourceText(it.url)) || `${it.title}\n${it.excerpt || ''}`;
+      try {
+        const out = await ask(`${EDITOR} Estrai gli eventi pubblici descritti nel testo. Usa solo date, orari e luoghi scritti nel testo: non inventare nulla. Se l'anno non è indicato, è il prossimo in cui cade la data a partire da oggi. Titolo breve in italiano, senza trattini lunghi. In place indica il luogo ed eventualmente l'orario. Se non ci sono eventi futuri con una data certa, restituisci una lista vuota.`, `Oggi è ${today}.\nFonte: ${it.sourceName}\nTitolo: ${it.title}\n\n${text.slice(0, 5000)}`, 1500, EV_LIST);
+        for (const e of out.eventi || []) {
+          const ok = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
+          if (!e.title || !ok(e.start)) continue;
+          const end = ok(e.end) && e.end >= e.start ? e.end : e.start;
+          if (end < today || e.start > limit) continue;
+          const title = noDash(e.title).slice(0, 140);
+          if (done.events.some((x) => similar(x.title, title) >= 0.7 && x.start === e.start)) continue;
+          done.events.push({ title, start: e.start < today ? today : e.start, end, town: noDash(e.town || it.town || ''), place: noDash(e.place || ''), sponda: it.sponda ?? null, url: it.url, source: 'notizie', sourceName: it.sourceName });
+        }
+      } catch (err) { log(`eventi, errore su "${it.title}": ${err.message}`); }
+    }
+    done.evSeen = [...(done.evSeen || []), ...cands.map((c) => c.url)].slice(-800);
+    await writeFile(doneFile, JSON.stringify(done, null, 1) + '\n');
+    log(`eventi dalle notizie: ${done.events.length} in archivio`);
+  }
+  // Unione con il calendario del sito
+  const evFile = new URL('eventi.json', DATA);
+  const ev = await readJson(evFile, { events: [] });
+  const key = (e) => slug(e.title).slice(0, 40) + '|' + e.start;
+  const have = new Set(ev.events.map(key));
+  let added = 0;
+  for (const e of done.events) {
+    if (have.has(key(e)) || ev.events.some((x) => x.start === e.start && similar(x.title, e.title) >= 0.6)) continue;
+    ev.events.push({ id: slug(e.title) + '-' + e.start, category: evCategory(e.title + ' ' + e.place), ...e });
+    added++;
+  }
+  if (added) {
+    ev.events.sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+    await writeFile(evFile, JSON.stringify(ev, null, 1) + '\n');
+  }
+  log(`eventi dalle notizie aggiunti al calendario: ${added}`);
 }
 
 /* ---------- Esecuzione ---------- */
 async function main() {
   if (!KEY) { log('ANTHROPIC_API_KEY assente: nessuna notizia riscritta.'); return; }
+  try { await extractEvents(); } catch (e) { log('eventi: ' + e.message); }
   const feed = await readJson(new URL('feed.json', DATA), { items: [] });
   const doneFile = new URL('notizie-riscritte.json', DATA);
   const done = await readJson(doneFile, { items: [] });
