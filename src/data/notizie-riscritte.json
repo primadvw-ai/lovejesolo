@@ -815,6 +815,18 @@
    "title": "Jesolo, torna il progetto del treno per le spiagge: «Una ferrovia per risolvere il traffico sul litorale",
    "day": "2026-12-19",
    "slug": "un-treno-per-le-spiagge-a-jesolo-rinasce-l-idea-della-ferrovia-sul-lit"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3dHa2pEUm1qbE1GcDg0dVQ1bXlDX2o4RElSeUt4N216VTRsNjhjejRIdGhxUG1ZVGIzNms2M1Nwbno4YnNHc05aa0xic1VXUklyVGo0MW4xX3BXTWhUWk1vdEZ4WFlBYS1wSEpvdURQRmc3aFBrVDRmUFoyX281QWx5aEFCYWNIOTIxbW5iclM0V1V2SmVxYlJrTVdoalUtdV93MlF4SQ?oc=5",
+   "title": "Via del Mare, Confindustria: «E’ necessaria, irresponsabile rinunciare alla superstrada per Jesolo",
+   "day": "2026-12-20",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHduME9UU1RkcUVVWmF0ck9najdmME5pa2hhcjRIemVyYVFaWkVLOU5nSXBYR3Z3eURjMGZlOW54aTU1TzNieURUQzlwZmNfZzhFbF9fWkxWREdUZHpIaUZlM2lPLUV1QWtST2xwcHdKTkZTcXIwR2pVR3BDelZnZ3JuTXVicWNHTVZuM0M4bHZZV3VZRHlDZkJzRkpvNzRmaXF4MHVyMURJcl9jdC1UVGwyMmZwUTJ3NzNRTmlRcWI1SUVER1VnRWpJNUxYMk9hSW9MTE1qUdIB3AFBVV95cUxNRjkzcE5tSlRDaHNrQ2QwbGU3dkpJb3k1RWNTMkQwWnM0X3o1dGlfNDl1alRwUkRsSjdJbWgtbWd2andIdGxiQzhqYWhrTE5ueDJhcm9qUGw0UXUwenZSOFcyZFUydVpEbS00X0J4WGFCNTNWMmZnZEhuQXRtVE5ReHUwU3VweWhFYk5uTzZxd21OOHBQT19jQWVlRkRzckJwNnJMVDdVdUJSaFI2Vm0yZklTbHVOczhORmFrUm5BTUR6MGhrRG9VM1pZbnA4REV2aE5QblBBSFhReEd3?oc=5",
+   "title": "Natale a Jesolo con il \"Polar Village\": presepe gigante e attività per bambini",
+   "day": "2026-12-20",
+   "slug": "polar-village-il-natale-di-jesolo-tra-presepe-gigante-e-giochi-per-i-p"
   }
  ],
  "events": [
@@ -828,17 +840,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmlxaTNIbzRib21OMzFhcW12RXlWTV9reFgwRFg4b2hKZ1hqa3ZHbFkxeG0zbThIRjhiVjd5N2ZkbEczR0ZlZkF1Q2JwMXZJYkc0RHMzVFIxaVdqRDhobnFJT1IybFQwOEhkVjJfekx6RFdRa3c2R1ZKdnBDMjJiakdn?oc=5",
    "source": "notizie",
    "sourceName": "Padova24Ore"
-  },
-  {
-   "title": "Polar Village, inaugurazione del Natale a Jesolo",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Jesolo",
-   "place": "Piazza Marconi e piazza Drago",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT2Zxa2ZaT2dFLWFjdTUzSHIyUENYMV9Kb0ktUURzMlNZUnh1TTlRWWNlQ1ZaYktIbkg0VmlFTGR4UVF0VmYxbVNWM0xyTTNFSll5dHpkaXo0dVFPaVV3RXQyUDIxZlZKQUdjUk4zbHdqNl9VMWY0VFdTWk5EaGhvRG9jVU9NVjBMMlBHQTNxTjh3UmJuZFNRcGozMWVzUXVOZHN0M1EzdkxUSVlrbHMzelJRZmhveXpBZHBDR1RsVGVfVWFUdE5XcVpDY0pjZXVWUXlnNG9JSkpzU2d1cU84bHJRWmQ0dDNvRlE?oc=5",
-   "source": "notizie",
-   "sourceName": "La Piazza Web"
   }
  ],
  "evSeen": [
@@ -915,6 +916,9 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2xCeUJ5OW1mVG9UUjhSeEtmajRPN3A0YW1PTll3RDVJZjV5bExUblVhVnBiZExrUmpHY290cTZvczNUT1VLcXZjRUxpX0MxbHRBamV3VEcxLXZCVUdLb3NCckotSi1YZ0JBNm1WNGdIZ1c1dWhCclVwX2FzM0lMNmxOZm53aE1NZElYYUJsdmh5a2NrWnhKRDBKMm9tMlZMMkVzWTVMVXQ0RFk50gGnAUFVX3lxTE11NDhUUTk4N1JFUnNHR1ZaaG42ZkpycXFrZXBMaEFvVDhiR3gtMDBjU3IzYUxqekdybzFmem11TDBud19JVzFaUjZseEhWeGxDX2duQzdZQWNGX1dTd21oZktOblBOZmdkUjJTTkxrRWphV2tPQWF1T25Yd056WS1hSi1aZU9SdTE5cVlpalpoeTRoRXRPREhmRVJaWVlkcHEzeGQtSFdZ?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEVVcThiNWUya1JqaVYzTElPb1lQN0J3SHNKZmJXX2lVU2xRenNFLTBrd3VldlVxUkZ2TDBld3pmTk5IZUlVQXFFUU0xdGdMaS10UXFkcl9GNFdOQUtQZzY0N2kyUVRKLXh1cURvN3puVmpBT2ZnM1ZjcWlGY003RDF3SlFab2pVdjdiWTlzck9zcVU?oc=5",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNai02RklVMHEybE43U18wX0p4cHhpcy1zRGtGejhlOC1iT0RmOHlsS0IwX0o1QlpQZFU3YmhxbzQyTXh6YUtzZy16YmE3SEUzZnRBYTlEd3BvYWh3TFBXRlZHX1JSWUtEMmZGM015VFBKZW9EbDJabDNxSk9QbUhVWUdpTXU5bHJQbGItdWJQN3F5azF0SldQNjd4UURfU01sczQ0TzV0SU9Sd1VBUHlMdHNQZDIycVNKaG4xREJoVGpZWjNsR2c?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVndUNWhWajFsdDZidFZyWkt0LW4yaGJoY1RyVmYyRFYwUUx5UEx4S1hwdEhMazdhM1psUGdhMXZtemFNQVFibW5IQktEYlNxeEJxcnhWSFI2ZnJaOFBpQ21NMXdTTWJBNGlNVG5JdHhaREUyc01LTk9iMF9OZzFWanRSdlpVSUphWVZjVk5aSTJ1YUJ5bmlEb3dHdlFoZk9IRVE?oc=5"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVndUNWhWajFsdDZidFZyWkt0LW4yaGJoY1RyVmYyRFYwUUx5UEx4S1hwdEhMazdhM1psUGdhMXZtemFNQVFibW5IQktEYlNxeEJxcnhWSFI2ZnJaOFBpQ21NMXdTTWJBNGlNVG5JdHhaREUyc01LTk9iMF9OZzFWanRSdlpVSUphWVZjVk5aSTJ1YUJ5bmlEb3dHdlFoZk9IRVE?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3dHa2pEUm1qbE1GcDg0dVQ1bXlDX2o4RElSeUt4N216VTRsNjhjejRIdGhxUG1ZVGIzNms2M1Nwbno4YnNHc05aa0xic1VXUklyVGo0MW4xX3BXTWhUWk1vdEZ4WFlBYS1wSEpvdURQRmc3aFBrVDRmUFoyX281QWx5aEFCYWNIOTIxbW5iclM0V1V2SmVxYlJrTVdoalUtdV93MlF4SQ?oc=5",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxONEZjb3hZMzFCM2NNclVhLW1mNHRzdXg2cXl6cGs3Yms0TnlsRVdDRnY5LTR6eERQOC1SYTd6YW0zZEVJYUpiX3dCenNhUDlBLTl2bXhxMUhxeHpHQUM1NzYybm1XaWkwckhJczVJOTBfendTQnlZUXd5ZXBFZjVHako3MFhJOWh3TExTM2xWaldmZWtQcmpzZmVWYU1yaTFjYlRjNlpKWGxhenZsS0hrLXFobmd6TDNsYXluc3o5MzF3UjVXVXNVSC1ZZGRqSUk?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHduME9UU1RkcUVVWmF0ck9najdmME5pa2hhcjRIemVyYVFaWkVLOU5nSXBYR3Z3eURjMGZlOW54aTU1TzNieURUQzlwZmNfZzhFbF9fWkxWREdUZHpIaUZlM2lPLUV1QWtST2xwcHdKTkZTcXIwR2pVR3BDelZnZ3JuTXVicWNHTVZuM0M4bHZZV3VZRHlDZkJzRkpvNzRmaXF4MHVyMURJcl9jdC1UVGwyMmZwUTJ3NzNRTmlRcWI1SUVER1VnRWpJNUxYMk9hSW9MTE1qUdIB3AFBVV95cUxNRjkzcE5tSlRDaHNrQ2QwbGU3dkpJb3k1RWNTMkQwWnM0X3o1dGlfNDl1alRwUkRsSjdJbWgtbWd2andIdGxiQzhqYWhrTE5ueDJhcm9qUGw0UXUwenZSOFcyZFUydVpEbS00X0J4WGFCNTNWMmZnZEhuQXRtVE5ReHUwU3VweWhFYk5uTzZxd21OOHBQT19jQWVlRkRzckJwNnJMVDdVdUJSaFI2Vm0yZklTbHVOczhORmFrUm5BTUR6MGhrRG9VM1pZbnA4REV2aE5QblBBSFhReEd3?oc=5"
  ]
 }
