@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:57:10.770Z",
+  "updated": "2026-12-20T14:31:41.072Z",
   "items": [
     {
       "title": "Jesolo, torna il progetto del treno per le spiagge: «Una ferrovia per risolvere il traffico sul litorale",
@@ -493,25 +493,89 @@
     }
   ],
   "network": {
-    "updated": "2026-12-20T04:57:17.554Z",
+    "updated": "2026-12-20T14:31:49.539Z",
     "live": 23,
     "items": {
       "it": [
         {
-          "p": "lovesalento",
-          "t": "Lecce, cambio in panchina: Liverani subentra a Di Francesco",
-          "s": "Il Lecce cambia allenatore: Fabio Liverani prende il posto di Eusebio Di Francesco. L'intesa vale fino a giugno, con possibilità di rinnovo.",
+          "p": "lovesanremo",
+          "t": "A Sanremo arriva la banda natalizia che suona in cammino",
+          "s": "Uno spettacolo musicale itinerante a tema natalizio, firmato Turin Christmas Street Band, è in programma a Sanremo durante il periodo delle feste.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/notizie/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "u": "https://lovesanremo.eu/notizie/a-sanremo-arriva-la-banda-natalizia-che-suona-in-cammino/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Stash in Costiera per l'8 marzo: pausa golosa da Pansa",
+          "s": "Per la Festa della donna Stash sceglie la Costiera Amalfitana e fa tappa alla Pasticceria Pansa di Amalfi per una pausa dolce.",
+          "d": "2026-12-20",
+          "u": "https://loveamalfi.eu/notizie/stash-in-costiera-per-l-8-marzo-pausa-golosa-da-pansa/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce cerca la nuova guida tecnica: Liverani in vantaggio",
+          "s": "Il Lecce valuta diversi nomi per la panchina. Liverani è in testa, seguono Ballardini e Sottil. Cannavaro resta un'ipotesi.",
+          "d": "2026-12-20",
+          "u": "https://lovesalento.eu/notizie/lecce-cerca-la-nuova-guida-tecnica-liverani-in-vantaggio/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovetaormina",
-          "t": "Trappitello, gli imprenditori regalano il Natale ai ragazzi del Sacro Cuore",
-          "s": "L'Associazione Imprenditori di Trappitello dedica panettoni, una festa e un concerto ai ragazzi del Centro Sacro Cuore di Gesù.",
+          "t": "Taormina, il sindacato Uil difende il Ccpm: no alla chiusura",
+          "s": "La Uil di Messina chiede di bloccare il progetto che porterebbe alla chiusura del Ccpm di Taormina, definito il secondo del Sud Italia.",
           "d": "2026-12-20",
-          "u": "https://lovetaormina.eu/notizie/trappitello-gli-imprenditori-regalano-il-natale-ai-ragazzi-del-sacro-c/",
+          "u": "https://lovetaormina.eu/notizie/taormina-il-sindacato-uil-difende-il-ccpm-no-alla-chiusura/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Una pop orchestra a Porto Cervo: arriva lo spettacolo Modern Music Story",
+          "s": "La Gerardo Di Lella Pop Orchestra porta a Porto Cervo Modern Music Story, uno spettacolo dedicato alla musica moderna.",
+          "d": "2026-12-20",
+          "u": "https://lovesmeralda.eu/notizie/una-pop-orchestra-a-porto-cervo-arriva-lo-spettacolo-modern-music-stor/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Italia protagonista sulla pista olimpica di Cortina",
+          "s": "Sulla Pista Olimpica Eugenio Monti di Cortina d'Ampezzo si è vista una grande Italia, secondo le prime notizie diffuse.",
+          "d": "2026-12-20",
+          "u": "https://lovecortina.eu/notizie/italia-protagonista-sulla-pista-olimpica-di-cortina/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Livigno, via alle iscrizioni per la Granfondo Alé",
+          "s": "Aperte le iscrizioni alla Granfondo Livigno Alé, la prova di montagna che fa parte del circuito Prestigio per gli appassionati di ciclismo su strada.",
+          "d": "2026-12-20",
+          "u": "https://lovelivigno.eu/notizie/livigno-via-alle-iscrizioni-per-la-granfondo-ale/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "L0rna annulla lo spettacolo e prepara un concerto gratuito a Tenerife",
+          "s": "L'artista L0rna ha cancellato un suo show e annuncia un concerto gratuito sull'isola, spiegando di essere stanca di non essere pagata.",
+          "d": "2026-12-20",
+          "u": "https://lovetenerife.eu/it/notizie/l0rna-annulla-lo-spettacolo-e-prepara-un-concerto-gratuito-a-tenerife/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Maltempo a Formentera e Ibiza: la perturbazione Diane e le domande sulla sua durata",
+          "s": "La borrasca Diane porta tempo instabile alle Pitiusas. Resta da capire quanto durerà, e conviene seguire gli aggiornamenti ufficiali.",
+          "d": "2026-12-20",
+          "u": "https://loveformentera.eu/it/notizie/maltempo-a-formentera-e-ibiza-la-perturbazione-diane-e-le-domande-sull/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Basket ad Ano Mera: il Mykonos supera il Karditsa 85-75",
+          "s": "Allo spogliatoio di casa, ad Ano Mera, la squadra dell'isola ha vinto 85-75 contro il Karditsa, decidendo la partita nel finale.",
+          "d": "2026-12-20",
+          "u": "https://lovemykonos.eu/it/notizie/basket-ad-ano-mera-il-mykonos-supera-il-karditsa-85-75/",
+          "i": "https://lovemykonos.eu/img/loc-anomera.jpg"
         },
         {
           "p": "lovegarda",
@@ -554,14 +618,6 @@
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesanremo",
-          "t": "Un libro per Massimo Bartoletti: Bordighera lo presenta al Museo Bicknell",
-          "s": "Al Museo Bicknell di Bordighera arriva la presentazione di un volume dedicato a Massimo Bartoletti.",
-          "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/notizie/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
-        },
-        {
           "p": "lovericcione",
           "t": "Capodanno a Riccione: tre giorni di musica gratuita tra arena, mare e Palazzo dei Congressi",
           "s": "Dal 30 dicembre al 1 gennaio Riccione festeggia con concerti gratuiti, fuochi sul mare, il tuffo in Adriatico e il debutto di Onda Libera.",
@@ -578,36 +634,12 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
-          "p": "loveamalfi",
-          "t": "Prima sconfitta stagionale per l'Amalfi Coast Sambuco, il Pro Cecchina vince di misura",
-          "s": "Stop di misura al Palacesaroni: l'Amalfi Coast Sambuco perde per la prima volta in stagione contro il Pro Cecchina.",
-          "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/notizie/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
-        },
-        {
           "p": "lovecapri",
           "t": "Vento forte e mare grosso: Capri resta senza collegamenti via mare",
           "s": "Il maltempo isola l'isola: per vento e mareggiate sono sospesi i collegamenti marittimi con la terraferma.",
           "d": "2026-12-19",
           "u": "https://lovecapri.eu/notizie/vento-forte-e-mare-grosso-capri-resta-senza-collegamenti-via-mare/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "La Maddalena, in arrivo 900 boe per un investimento da 6,3 milioni",
-          "s": "Rosanna Giudice annuncia 6,3 milioni di euro per posizionare circa 900 boe nelle acque dell'arcipelago di La Maddalena.",
-          "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/notizie/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Cadore, dieci premi a chi ha dato lustro alla valle",
-          "s": "La Magnifica Comunità di Cadore ha consegnato dieci riconoscimenti a persone che con impegno e lavoro hanno valorizzato il territorio.",
-          "d": "2026-12-19",
-          "u": "https://lovecortina.eu/notizie/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -626,30 +658,6 @@
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Vincere il Gordo a Tenerife: che casa si compra con 328.000 euro netti?",
-          "s": "Un'analisi per comuni mette a confronto il premio netto della lotteria di Natale con il mercato immobiliare dell'isola.",
-          "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/it/notizie/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Maltempo sulle Pitiusas: raffiche fino a 100 km/h e mare grosso",
-          "s": "Una forte perturbazione colpisce Ibiza e Formentera, con vento che arriva a 100 km/h e onde alte fino a tre metri.",
-          "d": "2026-12-19",
-          "u": "https://loveformentera.eu/it/notizie/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Basket, la squadra di Mykonos supera Karditsa 85-75 al termine di una gara tesa",
-          "s": "Mykonos vince 85-75 contro Karditsa in una partita di basket decisa solo nel finale, grazie a un attacco con tanti protagonisti.",
-          "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/it/notizie/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
-          "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Dalla neve di Creta si scorge Santorini: le immagini dalla vetta dello Psiloritis",
           "s": "Dalla cima dello Psiloritis, a 2.456 metri, Creta appare coperta di bianco e all'orizzonte si vede Santorini. Le foto stanno attirando l'attenzione.",
@@ -666,14 +674,6 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Livigno entra nel clima delle feste tra neve e piste aperte",
-          "s": "A Livigno si scia e ci si diverte sulla neve, mentre l'attenzione si sposta già sulle vacanze di Natale e Capodanno.",
-          "d": "2026-12-18",
-          "u": "https://lovelivigno.eu/notizie/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
           "p": "lovecervinia",
           "t": "Cervinia e Valtournenche: arriva la neve, poi il grande freddo",
           "s": "Previsioni per Breuil-Cervinia e Valtournenche: prima nevicate, poi un calo deciso delle temperature, fino a -14°C.",
@@ -683,11 +683,19 @@
         },
         {
           "p": "lovesalento",
-          "t": "Pedalare sul mare del Salento: l'itinerario Ladriatica da Lecce a Leuca",
-          "s": "Un percorso in bicicletta collega Lecce a Santa Maria di Leuca seguendo la costa adriatica del Salento: un modo lento per scoprire il territorio.",
+          "t": "Lecce, cambio in panchina: Liverani subentra a Di Francesco",
+          "s": "Il Lecce cambia allenatore: Fabio Liverani prende il posto di Eusebio Di Francesco. L'intesa vale fino a giugno, con possibilità di rinnovo.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/notizie/pedalare-sul-mare-del-salento-l-itinerario-ladriatica-da-lecce-a-leuca/",
-          "i": "https://lovesalento.eu/img/loc-leuca.jpg"
+          "u": "https://lovesalento.eu/notizie/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Giardini Naxos ospita la quinta convention di FarmàPlus",
+          "s": "Una rete di 480 farmacie si riunisce a Giardini Naxos per la quinta edizione della convention FarmàPlus.",
+          "d": "2026-12-20",
+          "u": "https://lovetaormina.eu/notizie/giardini-naxos-ospita-la-quinta-convention-di-farmaplus/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovegarda",
@@ -723,11 +731,11 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Ventimiglia, due storici hotel passano a un gruppo francese",
-          "s": "Gli alberghi Calypso e Posta di Ventimiglia entrano nel portafoglio del gruppo francese Demours.",
+          "t": "Un libro per Massimo Bartoletti: Bordighera lo presenta al Museo Bicknell",
+          "s": "Al Museo Bicknell di Bordighera arriva la presentazione di un volume dedicato a Massimo Bartoletti.",
           "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/notizie/ventimiglia-due-storici-hotel-passano-a-un-gruppo-francese/",
-          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+          "u": "https://lovesanremo.eu/notizie/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
+          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
         },
         {
           "p": "lovericcione",
@@ -739,11 +747,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Memorial Ezio Falcone, l'istituto alberghiero di Maiori conquista il podio",
-          "s": "L'istituto alberghiero Marini-Gioia-Comite sale sul podio del Memorial Ezio Falcone: un risultato che fa onore alla scuola e a Maiori.",
+          "t": "Prima sconfitta stagionale per l'Amalfi Coast Sambuco, il Pro Cecchina vince di misura",
+          "s": "Stop di misura al Palacesaroni: l'Amalfi Coast Sambuco perde per la prima volta in stagione contro il Pro Cecchina.",
           "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/notizie/memorial-ezio-falcone-l-istituto-alberghiero-di-maiori-conquista-il-po/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+          "u": "https://loveamalfi.eu/notizie/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
         },
         {
           "p": "lovecapri",
@@ -754,28 +762,20 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovetaormina",
-          "t": "La moda d'inverno sceglie Taormina: torna Taomoda",
-          "s": "Taomoda 2026 cambia stagione e si presenta in versione invernale, con grandi nomi attesi in città.",
-          "d": "2026-12-19",
-          "u": "https://lovetaormina.eu/notizie/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
           "p": "lovesmeralda",
-          "t": "A Natalisola due iniziative per un Natale solidale a La Maddalena",
-          "s": "Nel programma natalizio di Natalisola a La Maddalena spiccano la Fabbrica degli Elfi e il Regalo Sospeso, due proposte nel segno della condivisione.",
+          "t": "La Maddalena, in arrivo 900 boe per un investimento da 6,3 milioni",
+          "s": "Rosanna Giudice annuncia 6,3 milioni di euro per posizionare circa 900 boe nelle acque dell'arcipelago di La Maddalena.",
           "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/notizie/a-natalisola-due-iniziative-per-un-natale-solidale-a-la-maddalena/",
+          "u": "https://lovesmeralda.eu/notizie/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
           "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
-          "t": "Prime vittorie per Beierl e Zaho nella tappa di Coppa del Mondo a Cortina",
-          "s": "Si apre con i successi di Beierl e Zaho il weekend di Coppa del Mondo a Cortina d'Ampezzo.",
+          "t": "Cadore, dieci premi a chi ha dato lustro alla valle",
+          "s": "La Magnifica Comunità di Cadore ha consegnato dieci riconoscimenti a persone che con impegno e lavoro hanno valorizzato il territorio.",
           "d": "2026-12-19",
-          "u": "https://lovecortina.eu/notizie/prime-vittorie-per-beierl-e-zaho-nella-tappa-di-coppa-del-mondo-a-cort/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+          "u": "https://lovecortina.eu/notizie/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -795,45 +795,109 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Tenerife e gli anni del franchismo: un'isola cambiata più di altre",
-          "s": "Una ricostruzione storica indica Tenerife tra i territori che si sono trasformati di più durante la dittatura franchista.",
+          "t": "Vincere il Gordo a Tenerife: che casa si compra con 328.000 euro netti?",
+          "s": "Un'analisi per comuni mette a confronto il premio netto della lotteria di Natale con il mercato immobiliare dell'isola.",
           "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/it/notizie/tenerife-e-gli-anni-del-franchismo-un-isola-cambiata-piu-di-altre/",
-          "i": "https://lovetenerife.eu/img/hero-4.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Torna in libreria la storia delle Pitiusas: quarta edizione per un libro molto venduto",
-          "s": "Esce la quarta edizione di «Historia de Ibiza y Formentera», un volume che ha avuto un buon successo di vendite.",
+          "t": "Maltempo sulle Pitiusas: raffiche fino a 100 km/h e mare grosso",
+          "s": "Una forte perturbazione colpisce Ibiza e Formentera, con vento che arriva a 100 km/h e onde alte fino a tre metri.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/it/notizie/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/it/notizie/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
+          "i": "https://loveformentera.eu/img/hero-4.jpg"
         },
         {
           "p": "lovemykonos",
-          "t": "Mykonos contro Karditsa: la partita del 19 dicembre si vede in diretta online",
-          "s": "Il match tra Mykonos e Karditsa in programma il 19 dicembre sarà trasmesso in live streaming. Ecco cosa si sa finora.",
+          "t": "Basket, la squadra di Mykonos supera Karditsa 85-75 al termine di una gara tesa",
+          "s": "Mykonos vince 85-75 contro Karditsa in una partita di basket decisa solo nel finale, grazie a un attacco con tanti protagonisti.",
           "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/it/notizie/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
+          "u": "https://lovemykonos.eu/it/notizie/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         }
       ],
       "de": [
         {
-          "p": "lovesalento",
-          "t": "Lecce change coach: Liverani takes over from Di Francesco",
-          "s": "Lecce have a new manager: Fabio Liverani replaces Eusebio Di Francesco. The deal runs until June, with the option of a renewal.",
+          "p": "lovesanremo",
+          "t": "A Christmas street band strolls through Sanremo playing festive tunes",
+          "s": "The Turin Christmas Street Band brings a travelling, Christmas themed musical show to Sanremo during the festive season.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/en/news/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "u": "https://lovesanremo.eu/en/news/a-sanremo-arriva-la-banda-natalizia-che-suona-in-cammino/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Stash an der Amalfiküste: Süße Pause bei Pansa zum 8. März",
+          "s": "Zum Weltfrauentag besucht Stash die Amalfiküste und macht in der Pasticceria Pansa in Amalfi eine süße Pause.",
+          "d": "2026-12-20",
+          "u": "https://loveamalfi.eu/de/news/stash-in-costiera-per-l-8-marzo-pausa-golosa-da-pansa/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce search for a new coach: Liverani ahead of the pack",
+          "s": "Lecce are weighing several names for the bench. Liverani leads, followed by Ballardini and Sottil. Cannavaro remains a possibility.",
+          "d": "2026-12-20",
+          "u": "https://lovesalento.eu/en/news/lecce-cerca-la-nuova-guida-tecnica-liverani-in-vantaggio/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovetaormina",
-          "t": "Trappitello: Unternehmer schenken den Jugendlichen des Sacro Cuore ein Weihnachtsfest",
-          "s": "Der Unternehmerverband von Trappitello widmet Panettone, ein Fest und ein Konzert den Jugendlichen des Zentrums Sacro Cuore di Gesù.",
+          "t": "Taormina: Gewerkschaft Uil kämpft gegen die Schließung des Ccpm",
+          "s": "Die Gewerkschaft Uil Messina fordert, den Plan zur Schließung des Ccpm in Taormina zu stoppen. Es sei das zweitwichtigste seiner Art in Süditalien.",
           "d": "2026-12-20",
-          "u": "https://lovetaormina.eu/de/news/trappitello-gli-imprenditori-regalano-il-natale-ai-ragazzi-del-sacro-c/",
+          "u": "https://lovetaormina.eu/de/news/taormina-il-sindacato-uil-difende-il-ccpm-no-alla-chiusura/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Pop-Orchester in Porto Cervo: Modern Music Story kommt an die Costa Smeralda",
+          "s": "Das Gerardo Di Lella Pop Orchestra bringt die Show Modern Music Story nach Porto Cervo.",
+          "d": "2026-12-20",
+          "u": "https://lovesmeralda.eu/de/news/una-pop-orchestra-a-porto-cervo-arriva-lo-spettacolo-modern-music-stor/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Italien glänzt auf der Olympiabahn von Cortina",
+          "s": "Auf der Pista Olimpica Eugenio Monti in Cortina d'Ampezzo hat Italien laut ersten Meldungen groß aufgespielt.",
+          "d": "2026-12-20",
+          "u": "https://lovecortina.eu/de/news/italia-protagonista-sulla-pista-olimpica-di-cortina/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Livigno: Anmeldung zur Granfondo Alé ist eröffnet",
+          "s": "Die Anmeldung zur Granfondo Livigno Alé läuft. Das Rennen gilt als das alpine Highlight der Serie Prestigio für Rennradfans.",
+          "d": "2026-12-20",
+          "u": "https://lovelivigno.eu/de/news/livigno-via-alle-iscrizioni-per-la-granfondo-ale/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "L0rna sagt Show ab und plant Gratiskonzert auf Teneriffa",
+          "s": "Die Künstlerin L0rna hat eine Show abgesagt und kündigt ein kostenloses Konzert auf der Insel an. Sie sei es leid, nicht bezahlt zu werden.",
+          "d": "2026-12-20",
+          "u": "https://lovetenerife.eu/de/news/l0rna-annulla-lo-spettacolo-e-prepara-un-concerto-gratuito-a-tenerife/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Unwetter auf Formentera und Ibiza: Wie lange bleibt Tief Diane?",
+          "s": "Tief Diane bringt unbeständiges Wetter auf die Pityusen. Wie lange es anhält, ist offen. Offizielle Meldungen im Blick behalten.",
+          "d": "2026-12-20",
+          "u": "https://loveformentera.eu/de/news/maltempo-a-formentera-e-ibiza-la-perturbazione-diane-e-le-domande-sull/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Basketball in Ano Mera: Mykonos schlägt Karditsa mit 85:75",
+          "s": "Die Inselmannschaft gewann in Ano Mera 85:75 gegen Karditsa und entschied die Partie erst in der Schlussphase.",
+          "d": "2026-12-20",
+          "u": "https://lovemykonos.eu/de/news/basket-ad-ano-mera-il-mykonos-supera-il-karditsa-85-75/",
+          "i": "https://lovemykonos.eu/img/loc-anomera.jpg"
         },
         {
           "p": "lovegarda",
@@ -876,14 +940,6 @@
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesanremo",
-          "t": "Bordighera's Bicknell Museum to present a book honouring Massimo Bartoletti",
-          "s": "The Bicknell Museum in Bordighera hosts the presentation of a volume dedicated to Massimo Bartoletti.",
-          "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/en/news/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
-        },
-        {
           "p": "lovericcione",
           "t": "Silvester in Riccione: drei Tage Gratismusik zwischen Arena, Meer und Kongresspalast",
           "s": "Vom 30. Dezember bis 1. Januar feiert Riccione mit kostenlosen Konzerten, Feuerwerk über dem Meer, Neujahrsbad und der Premiere von Onda Libera.",
@@ -900,36 +956,12 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
-          "p": "loveamalfi",
-          "t": "Erste Saisonniederlage für Amalfi Coast Sambuco: Pro Cecchina siegt knapp",
-          "s": "Knappe Niederlage im Palacesaroni: Amalfi Coast Sambuco verliert erstmals in dieser Saison, gegen Pro Cecchina.",
-          "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/de/news/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
-        },
-        {
           "p": "lovecapri",
           "t": "Starker Wind und hoher Seegang: Capri vom Seeverkehr abgeschnitten",
           "s": "Das schlechte Wetter isoliert die Insel: Wegen Wind und Sturmwellen sind die Schiffsverbindungen zum Festland eingestellt.",
           "d": "2026-12-19",
           "u": "https://lovecapri.eu/de/news/vento-forte-e-mare-grosso-capri-resta-senza-collegamenti-via-mare/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "La Maddalena: Rund 900 Bojen für 6,3 Millionen Euro geplant",
-          "s": "Rosanna Giudice nennt 6,3 Millionen Euro für die Platzierung von rund 900 Bojen im Archipel von La Maddalena.",
-          "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/de/news/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Cadore ehrt zehn Persönlichkeiten, die das Tal geprägt haben",
-          "s": "Die Magnifica Comunità di Cadore hat zehn Auszeichnungen an Menschen vergeben, die sich mit Arbeit und Einsatz um die Region verdient gemacht haben.",
-          "d": "2026-12-19",
-          "u": "https://lovecortina.eu/de/news/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -948,30 +980,6 @@
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Gordo gewonnen? Was 328.000 Euro netto auf Teneriffa wert sind",
-          "s": "Ein Vergleich nach Gemeinden stellt den Nettogewinn der Weihnachtslotterie dem Immobilienmarkt der Insel gegenüber.",
-          "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/de/news/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Unwetter auf den Pitiusen: Böen bis 100 km/h und raue See",
-          "s": "Ein kräftiger Sturm trifft Ibiza und Formentera. Der Wind erreicht bis zu 100 km/h, die Wellen werden bis zu drei Meter hoch.",
-          "d": "2026-12-19",
-          "u": "https://loveformentera.eu/de/news/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Basketball: Mykonos schlägt Karditsa nach spannendem Spiel mit 85:75",
-          "s": "Mykonos gewinnt 85:75 gegen Karditsa. Das Basketballspiel wurde erst in der Schlussphase entschieden, dank einer Offensive mit vielen Schützen.",
-          "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/de/news/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
-          "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Das verschneite Kreta und Santorin am Horizont: Aussicht vom Gipfel des Psiloritis",
           "s": "Vom Gipfel des Psiloritis auf 2.456 Metern liegt Kreta in Weiß, und in der Ferne ist Santorin zu erkennen. Die Fotos finden viel Beachtung.",
@@ -988,14 +996,6 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Livigno stimmt sich auf die Festtage ein: Schnee und offene Pisten",
-          "s": "In Livigno wird Ski gefahren und der Schnee genossen. Gleichzeitig richtet sich der Blick schon auf Weihnachten und Silvester.",
-          "d": "2026-12-18",
-          "u": "https://lovelivigno.eu/de/news/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
           "p": "lovecervinia",
           "t": "Cervinia und Valtournenche: erst Schnee, dann strenger Frost",
           "s": "Die Vorhersage für Breuil-Cervinia und das Valtournenche: zuerst Schneefall, danach ein deutlicher Temperatursturz bis auf -14 °C.",
@@ -1005,11 +1005,19 @@
         },
         {
           "p": "lovesalento",
-          "t": "Cycling the Salento seaside: the Ladriatica route from Lecce to Leuca",
-          "s": "A cycling route links Lecce to Santa Maria di Leuca along Salento's Adriatic coast, offering a slow way to get to know the area.",
+          "t": "Lecce change coach: Liverani takes over from Di Francesco",
+          "s": "Lecce have a new manager: Fabio Liverani replaces Eusebio Di Francesco. The deal runs until June, with the option of a renewal.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/en/news/pedalare-sul-mare-del-salento-l-itinerario-ladriatica-da-lecce-a-leuca/",
-          "i": "https://lovesalento.eu/img/loc-leuca.jpg"
+          "u": "https://lovesalento.eu/en/news/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Giardini Naxos ist Gastgeber der fünften FarmàPlus-Convention",
+          "s": "Ein Netzwerk von 480 Apotheken trifft sich in Giardini Naxos zur fünften Ausgabe der FarmàPlus-Convention.",
+          "d": "2026-12-20",
+          "u": "https://lovetaormina.eu/de/news/giardini-naxos-ospita-la-quinta-convention-di-farmaplus/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovegarda",
@@ -1045,11 +1053,11 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Ventimiglia: two long-standing hotels pass to a French group",
-          "s": "The Calypso and Posta hotels in Ventimiglia are now part of the French group Demours.",
+          "t": "Bordighera's Bicknell Museum to present a book honouring Massimo Bartoletti",
+          "s": "The Bicknell Museum in Bordighera hosts the presentation of a volume dedicated to Massimo Bartoletti.",
           "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/en/news/ventimiglia-due-storici-hotel-passano-a-un-gruppo-francese/",
-          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+          "u": "https://lovesanremo.eu/en/news/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
+          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
         },
         {
           "p": "lovericcione",
@@ -1061,11 +1069,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Memorial Ezio Falcone: Hotelfachschule aus Maiori auf dem Podium",
-          "s": "Die Hotelfachschule Marini-Gioia-Comite in Maiori erreicht beim Memorial Ezio Falcone einen Podiumsplatz.",
+          "t": "Erste Saisonniederlage für Amalfi Coast Sambuco: Pro Cecchina siegt knapp",
+          "s": "Knappe Niederlage im Palacesaroni: Amalfi Coast Sambuco verliert erstmals in dieser Saison, gegen Pro Cecchina.",
           "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/de/news/memorial-ezio-falcone-l-istituto-alberghiero-di-maiori-conquista-il-po/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+          "u": "https://loveamalfi.eu/de/news/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
         },
         {
           "p": "lovecapri",
@@ -1076,28 +1084,20 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovetaormina",
-          "t": "Mode im Winter: Taomoda kommt nach Taormina",
-          "s": "Taomoda 2026 findet in einer Winterausgabe statt, und große Namen werden in der Stadt erwartet.",
-          "d": "2026-12-19",
-          "u": "https://lovetaormina.eu/de/news/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
           "p": "lovesmeralda",
-          "t": "Natalisola auf La Maddalena: Weihnachten im Zeichen des Teilens",
-          "s": "Im Weihnachtsprogramm Natalisola auf La Maddalena stehen die Elfenfabrik und das Regalo Sospeso im Mittelpunkt, zwei Angebote rund ums Teilen.",
+          "t": "La Maddalena: Rund 900 Bojen für 6,3 Millionen Euro geplant",
+          "s": "Rosanna Giudice nennt 6,3 Millionen Euro für die Platzierung von rund 900 Bojen im Archipel von La Maddalena.",
           "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/de/news/a-natalisola-due-iniziative-per-un-natale-solidale-a-la-maddalena/",
+          "u": "https://lovesmeralda.eu/de/news/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
           "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
-          "t": "Erste Siege für Beierl und Zaho beim Weltcup in Cortina",
-          "s": "Der Weltcup in Cortina d'Ampezzo beginnt mit den Erfolgen von Beierl und Zaho.",
+          "t": "Cadore ehrt zehn Persönlichkeiten, die das Tal geprägt haben",
+          "s": "Die Magnifica Comunità di Cadore hat zehn Auszeichnungen an Menschen vergeben, die sich mit Arbeit und Einsatz um die Region verdient gemacht haben.",
           "d": "2026-12-19",
-          "u": "https://lovecortina.eu/de/news/prime-vittorie-per-beierl-e-zaho-nella-tappa-di-coppa-del-mondo-a-cort/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+          "u": "https://lovecortina.eu/de/news/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1117,45 +1117,109 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Teneriffa und die Franco-Zeit: Eine Insel, die sich stärker wandelte als andere",
-          "s": "Ein historischer Rückblick nennt Teneriffa als einen der Orte, die sich unter der Franco-Diktatur am stärksten veränderten.",
+          "t": "Gordo gewonnen? Was 328.000 Euro netto auf Teneriffa wert sind",
+          "s": "Ein Vergleich nach Gemeinden stellt den Nettogewinn der Weihnachtslotterie dem Immobilienmarkt der Insel gegenüber.",
           "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/de/news/tenerife-e-gli-anni-del-franchismo-un-isola-cambiata-piu-di-altre/",
-          "i": "https://lovetenerife.eu/img/hero-4.jpg"
+          "u": "https://lovetenerife.eu/de/news/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Die Geschichte der Pitiusen erscheint in vierter Auflage",
-          "s": "Von «Historia de Ibiza y Formentera» ist die vierte Auflage erschienen, ein Titel mit guten Verkaufszahlen.",
+          "t": "Unwetter auf den Pitiusen: Böen bis 100 km/h und raue See",
+          "s": "Ein kräftiger Sturm trifft Ibiza und Formentera. Der Wind erreicht bis zu 100 km/h, die Wellen werden bis zu drei Meter hoch.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/de/news/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/de/news/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
+          "i": "https://loveformentera.eu/img/hero-4.jpg"
         },
         {
           "p": "lovemykonos",
-          "t": "Mykonos gegen Karditsa: Das Spiel am 19. Dezember gibt es live im Stream",
-          "s": "Die Partie zwischen Mykonos und Karditsa am 19. Dezember wird per Livestream übertragen. Das ist bisher bekannt.",
+          "t": "Basketball: Mykonos schlägt Karditsa nach spannendem Spiel mit 85:75",
+          "s": "Mykonos gewinnt 85:75 gegen Karditsa. Das Basketballspiel wurde erst in der Schlussphase entschieden, dank einer Offensive mit vielen Schützen.",
           "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/de/news/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
+          "u": "https://lovemykonos.eu/de/news/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         }
       ],
       "en": [
         {
-          "p": "lovesalento",
-          "t": "Lecce change coach: Liverani takes over from Di Francesco",
-          "s": "Lecce have a new manager: Fabio Liverani replaces Eusebio Di Francesco. The deal runs until June, with the option of a renewal.",
+          "p": "lovesanremo",
+          "t": "A Christmas street band strolls through Sanremo playing festive tunes",
+          "s": "The Turin Christmas Street Band brings a travelling, Christmas themed musical show to Sanremo during the festive season.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/en/news/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "u": "https://lovesanremo.eu/en/news/a-sanremo-arriva-la-banda-natalizia-che-suona-in-cammino/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Stash on the Amalfi Coast for March 8: a sweet stop at Pansa",
+          "s": "For Women's Day, Stash chose the Amalfi Coast and stopped at Pasticceria Pansa in Amalfi for a sweet break.",
+          "d": "2026-12-20",
+          "u": "https://loveamalfi.eu/en/news/stash-in-costiera-per-l-8-marzo-pausa-golosa-da-pansa/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce search for a new coach: Liverani ahead of the pack",
+          "s": "Lecce are weighing several names for the bench. Liverani leads, followed by Ballardini and Sottil. Cannavaro remains a possibility.",
+          "d": "2026-12-20",
+          "u": "https://lovesalento.eu/en/news/lecce-cerca-la-nuova-guida-tecnica-liverani-in-vantaggio/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovetaormina",
-          "t": "Trappitello entrepreneurs bring Christmas to the young people of Sacro Cuore",
-          "s": "The Trappitello business association dedicates panettone, a party and a concert to the young people of the Sacro Cuore di Gesù centre.",
+          "t": "Taormina: Uil union urges a halt to plans to close the Ccpm",
+          "s": "The Uil union in Messina wants the plan to close Taormina's Ccpm stopped, saying it is the second of its kind in southern Italy.",
           "d": "2026-12-20",
-          "u": "https://lovetaormina.eu/en/news/trappitello-gli-imprenditori-regalano-il-natale-ai-ragazzi-del-sacro-c/",
+          "u": "https://lovetaormina.eu/en/news/taormina-il-sindacato-uil-difende-il-ccpm-no-alla-chiusura/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "A pop orchestra in Porto Cervo: Modern Music Story comes to the Costa Smeralda",
+          "s": "The Gerardo Di Lella Pop Orchestra brings its show Modern Music Story to Porto Cervo.",
+          "d": "2026-12-20",
+          "u": "https://lovesmeralda.eu/en/news/una-pop-orchestra-a-porto-cervo-arriva-lo-spettacolo-modern-music-stor/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Italy shines on Cortina's Olympic track",
+          "s": "Early reports say Italy put in a great showing on the Eugenio Monti Olympic Track in Cortina d'Ampezzo.",
+          "d": "2026-12-20",
+          "u": "https://lovecortina.eu/en/news/italia-protagonista-sulla-pista-olimpica-di-cortina/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Livigno Opens Entries for the Granfondo Alé",
+          "s": "Registration is now open for the Granfondo Livigno Alé, the alpine event in the Prestigio series for road cycling fans.",
+          "d": "2026-12-20",
+          "u": "https://lovelivigno.eu/en/news/livigno-via-alle-iscrizioni-per-la-granfondo-ale/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "L0rna cancels her show and plans a free concert in Tenerife",
+          "s": "The artist L0rna has called off one of her shows and says she will play a free concert on the island, explaining she is tired of not getting paid.",
+          "d": "2026-12-20",
+          "u": "https://lovetenerife.eu/news/l0rna-annulla-lo-spettacolo-e-prepara-un-concerto-gratuito-a-tenerife/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Stormy Weather on Formentera and Ibiza: How Long Will Storm Diane Last?",
+          "s": "Storm Diane is bringing unsettled weather to the Pitiusas islands. How long it will last is still the big question, so follow official updates.",
+          "d": "2026-12-20",
+          "u": "https://loveformentera.eu/news/maltempo-a-formentera-e-ibiza-la-perturbazione-diane-e-le-domande-sull/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Basketball in Ano Mera: Mykonos Beat Karditsa 85-75",
+          "s": "The island side won 85-75 at home in Ano Mera against Karditsa, deciding the game in the closing stretch.",
+          "d": "2026-12-20",
+          "u": "https://lovemykonos.eu/news/basket-ad-ano-mera-il-mykonos-supera-il-karditsa-85-75/",
+          "i": "https://lovemykonos.eu/img/loc-anomera.jpg"
         },
         {
           "p": "lovegarda",
@@ -1198,14 +1262,6 @@
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesanremo",
-          "t": "Bordighera's Bicknell Museum to present a book honouring Massimo Bartoletti",
-          "s": "The Bicknell Museum in Bordighera hosts the presentation of a volume dedicated to Massimo Bartoletti.",
-          "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/en/news/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
-        },
-        {
           "p": "lovericcione",
           "t": "New Year in Riccione: three days of free music by the sea and at the Palazzo dei Congressi",
           "s": "From 30 December to 1 January Riccione celebrates with free concerts, fireworks over the sea, the New Year's dip and the debut of Onda Libera.",
@@ -1222,36 +1278,12 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
-          "p": "loveamalfi",
-          "t": "Amalfi Coast Sambuco suffer first defeat of the season as Pro Cecchina win narrowly",
-          "s": "A narrow loss at the Palacesaroni: Amalfi Coast Sambuco lose for the first time this season, against Pro Cecchina.",
-          "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/en/news/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
-        },
-        {
           "p": "lovecapri",
           "t": "Strong Wind and Rough Seas Cut Capri Off From the Mainland",
           "s": "Bad weather has isolated the island: sea links to the mainland are suspended because of wind and storm surges.",
           "d": "2026-12-19",
           "u": "https://lovecapri.eu/en/news/vento-forte-e-mare-grosso-capri-resta-senza-collegamenti-via-mare/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "La Maddalena Plans About 900 Buoys With a 6.3 Million Euro Budget",
-          "s": "Rosanna Giudice has announced 6.3 million euros to position around 900 buoys in the La Maddalena archipelago.",
-          "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/en/news/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Cadore honors ten people who brought pride to the valley",
-          "s": "The Magnifica Comunità di Cadore has presented ten awards to people whose work and commitment have enhanced the area.",
-          "d": "2026-12-19",
-          "u": "https://lovecortina.eu/en/news/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1270,30 +1302,6 @@
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Won the Gordo? What 328,000 euros net could buy you in Tenerife",
-          "s": "A municipality by municipality look compares the net Christmas lottery prize with the island's housing market.",
-          "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/news/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Storm on the Pitiusas: gusts up to 100 km/h and heavy seas",
-          "s": "A strong storm is hitting Ibiza and Formentera, with wind reaching 100 km/h and waves up to three metres high.",
-          "d": "2026-12-19",
-          "u": "https://loveformentera.eu/news/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Basketball: Mykonos beat Karditsa 85-75 after a tense game",
-          "s": "Mykonos won 85-75 against Karditsa in a basketball game that was only settled late, thanks to an attack with many contributors.",
-          "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/news/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
-          "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Snowy Crete, with Santorini on the horizon: views from the top of Psiloritis",
           "s": "From the summit of Psiloritis, at 2,456 metres, Crete lies under a blanket of white, and Santorini can be seen far away. The photos are drawing attention.",
@@ -1310,14 +1318,6 @@
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Livigno gets into the holiday spirit with snow and open slopes",
-          "s": "Skiing and snow fun are in full swing in Livigno, while attention is already turning to Christmas and New Year.",
-          "d": "2026-12-18",
-          "u": "https://lovelivigno.eu/en/news/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
           "p": "lovecervinia",
           "t": "Cervinia and Valtournenche: snow first, then a hard freeze",
           "s": "The forecast for Breuil-Cervinia and the Valtournenche: snowfall first, then a sharp drop in temperatures down to -14°C.",
@@ -1327,11 +1327,19 @@
         },
         {
           "p": "lovesalento",
-          "t": "Cycling the Salento seaside: the Ladriatica route from Lecce to Leuca",
-          "s": "A cycling route links Lecce to Santa Maria di Leuca along Salento's Adriatic coast, offering a slow way to get to know the area.",
+          "t": "Lecce change coach: Liverani takes over from Di Francesco",
+          "s": "Lecce have a new manager: Fabio Liverani replaces Eusebio Di Francesco. The deal runs until June, with the option of a renewal.",
           "d": "2026-12-20",
-          "u": "https://lovesalento.eu/en/news/pedalare-sul-mare-del-salento-l-itinerario-ladriatica-da-lecce-a-leuca/",
-          "i": "https://lovesalento.eu/img/loc-leuca.jpg"
+          "u": "https://lovesalento.eu/en/news/lecce-cambio-in-panchina-liverani-subentra-a-di-francesco/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Giardini Naxos to Host the Fifth FarmàPlus Convention",
+          "s": "A network of 480 pharmacies is gathering in Giardini Naxos for the fifth edition of the FarmàPlus convention.",
+          "d": "2026-12-20",
+          "u": "https://lovetaormina.eu/en/news/giardini-naxos-ospita-la-quinta-convention-di-farmaplus/",
+          "i": "https://lovetaormina.eu/img/hero-4.jpg"
         },
         {
           "p": "lovegarda",
@@ -1367,11 +1375,11 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Ventimiglia: two long-standing hotels pass to a French group",
-          "s": "The Calypso and Posta hotels in Ventimiglia are now part of the French group Demours.",
+          "t": "Bordighera's Bicknell Museum to present a book honouring Massimo Bartoletti",
+          "s": "The Bicknell Museum in Bordighera hosts the presentation of a volume dedicated to Massimo Bartoletti.",
           "d": "2026-12-19",
-          "u": "https://lovesanremo.eu/en/news/ventimiglia-due-storici-hotel-passano-a-un-gruppo-francese/",
-          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+          "u": "https://lovesanremo.eu/en/news/un-libro-per-massimo-bartoletti-bordighera-lo-presenta-al-museo-bickne/",
+          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
         },
         {
           "p": "lovericcione",
@@ -1383,11 +1391,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Maiori hotel school takes a podium place at the Memorial Ezio Falcone",
-          "s": "The Marini-Gioia-Comite hotel school in Maiori has finished on the podium at the Memorial Ezio Falcone.",
+          "t": "Amalfi Coast Sambuco suffer first defeat of the season as Pro Cecchina win narrowly",
+          "s": "A narrow loss at the Palacesaroni: Amalfi Coast Sambuco lose for the first time this season, against Pro Cecchina.",
           "d": "2026-12-19",
-          "u": "https://loveamalfi.eu/en/news/memorial-ezio-falcone-l-istituto-alberghiero-di-maiori-conquista-il-po/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+          "u": "https://loveamalfi.eu/en/news/prima-sconfitta-stagionale-per-l-amalfi-coast-sambuco-il-pro-cecchina/",
+          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
         },
         {
           "p": "lovecapri",
@@ -1398,28 +1406,20 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovetaormina",
-          "t": "Fashion in winter: Taomoda comes to Taormina",
-          "s": "Taomoda 2026 is going wintry, with big names expected in town.",
-          "d": "2026-12-19",
-          "u": "https://lovetaormina.eu/en/news/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
           "p": "lovesmeralda",
-          "t": "Natalisola on La Maddalena: a Christmas built on sharing",
-          "s": "The Natalisola Christmas programme on La Maddalena features the Elves' Factory and the Suspended Gift, two initiatives centred on sharing.",
+          "t": "La Maddalena Plans About 900 Buoys With a 6.3 Million Euro Budget",
+          "s": "Rosanna Giudice has announced 6.3 million euros to position around 900 buoys in the La Maddalena archipelago.",
           "d": "2026-12-19",
-          "u": "https://lovesmeralda.eu/en/news/a-natalisola-due-iniziative-per-un-natale-solidale-a-la-maddalena/",
+          "u": "https://lovesmeralda.eu/en/news/la-maddalena-in-arrivo-900-boe-per-un-investimento-da-6-3-milioni/",
           "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
-          "t": "First wins for Beierl and Zaho at the World Cup in Cortina",
-          "s": "The World Cup stop in Cortina d'Ampezzo opens with victories for Beierl and Zaho.",
+          "t": "Cadore honors ten people who brought pride to the valley",
+          "s": "The Magnifica Comunità di Cadore has presented ten awards to people whose work and commitment have enhanced the area.",
           "d": "2026-12-19",
-          "u": "https://lovecortina.eu/en/news/prime-vittorie-per-beierl-e-zaho-nella-tappa-di-coppa-del-mondo-a-cort/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+          "u": "https://lovecortina.eu/en/news/cadore-dieci-premi-a-chi-ha-dato-lustro-alla-valle/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1439,26 +1439,26 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Tenerife and the Franco years: an island changed more than most",
-          "s": "A historical look points to Tenerife as one of the places that changed most during the Franco dictatorship.",
+          "t": "Won the Gordo? What 328,000 euros net could buy you in Tenerife",
+          "s": "A municipality by municipality look compares the net Christmas lottery prize with the island's housing market.",
           "d": "2026-12-19",
-          "u": "https://lovetenerife.eu/news/tenerife-e-gli-anni-del-franchismo-un-isola-cambiata-piu-di-altre/",
-          "i": "https://lovetenerife.eu/img/hero-4.jpg"
+          "u": "https://lovetenerife.eu/news/vincere-il-gordo-a-tenerife-che-casa-si-compra-con-328-000-euro-netti/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "The history of the Pitiusas returns to bookshops with a fourth edition",
-          "s": "A fourth edition of «Historia de Ibiza y Formentera» has been published, a title that has sold well.",
+          "t": "Storm on the Pitiusas: gusts up to 100 km/h and heavy seas",
+          "s": "A strong storm is hitting Ibiza and Formentera, with wind reaching 100 km/h and waves up to three metres high.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/news/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/news/maltempo-sulle-pitiusas-raffiche-fino-a-100-km-h-e-mare-grosso/",
+          "i": "https://loveformentera.eu/img/hero-4.jpg"
         },
         {
           "p": "lovemykonos",
-          "t": "Mykonos vs Karditsa: Saturday's match on 19 December will be streamed live",
-          "s": "The match between Mykonos and Karditsa on 19 December will be available through a live stream. Here is what we know so far.",
+          "t": "Basketball: Mykonos beat Karditsa 85-75 after a tense game",
+          "s": "Mykonos won 85-75 against Karditsa in a basketball game that was only settled late, thanks to an attack with many contributors.",
           "d": "2026-12-19",
-          "u": "https://lovemykonos.eu/news/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
+          "u": "https://lovemykonos.eu/news/basket-la-squadra-di-mykonos-supera-karditsa-85-75-al-termine-di-una-g/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
         }
       ]
