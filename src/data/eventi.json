@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:42:28.186Z",
+ "updated": "2026-12-22T15:51:59.439Z",
  "events": [
   {
    "id": "jesolo-sand-nativity-presepe-di-sabbia-2026-12-17",
@@ -104,6 +104,19 @@
    "url": "https://jesolo.it/eventi/",
    "sourceName": "Jesolo.it",
    "source": "redazione"
+  },
+  {
+   "id": "capodanno-2027-a-jesolo-musica-fuochi-d-artificio-e-droni-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno 2027 a Jesolo: musica, fuochi d'artificio e droni",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Jesolo",
+   "place": "Jesolo",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHYzSmktUzBQall2ekZsMXpsSHlDdHJGNUdMQTg4VUtGbzNfNklLWWJULW1vUmxTdG1UYVhCNjFHMEhLN3ROODNNV2FRSXdjclRUVGZ2S0o3UEhTSmN3UFJLVW5TeUJCUFNCdXhWZ3VtZmFCOFBjR0JZeVdxcEFyS2hTbjQ0X25sRlpWRjZPVTZYMEZzS1BRQVhrR3BUX2tyQ3RTNnhIUnktaDBQbDViaTluRE1rMmxEWWRJcEduU1FjRFg5SThvMHFhSTkxLV93WnBMY3RHeEVqN0lC?oc=5",
+   "source": "notizie",
+   "sourceName": "portale notizie"
   },
   {
    "id": "capodanno-in-piazza-con-musica-fuochi-e-800-droni-2027-01-01",
