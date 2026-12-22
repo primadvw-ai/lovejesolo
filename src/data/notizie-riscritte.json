@@ -887,6 +887,18 @@
    "title": "Maltempo in Veneto: forte mareggiata a Jesolo",
    "day": "2026-12-21",
    "slug": "onde-forti-sul-litorale-il-maltempo-veneto-arriva-a-jesolo"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjh0QnJpejJwSjg5Vk1BTlJqOV9IZG5JSFgxM3pGLWFmOGRERWVqQTllXzJnbm9KZFA1ekVGS0MxQXc4SGJwUUpsVTFoR212ZmM5M1BGaHZ3Y25BRnlEQmREd3NFMGFFV3A3QzNINzh2SHNqeFlOSC0wY0lXZ0VqRGpFeHJULUpVcy1r?oc=5",
+   "title": "Jesolo, A Capodanno torna il tuffo in mare per solidarietà",
+   "day": "2026-12-22",
+   "slug": "jesolo-saluta-il-nuovo-anno-in-acqua-con-il-bagno-solidale"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFMzlBYzB2bGxycngyandvaV9pR1RKcHRNY3M0QmZjSHFUT0MtS3VDTUJQZEFZWk5HdHIxY0F3RW84UTNTWXR4a2lyR1pzNlE2TkxuelhGandIY3d4bU1Nay1IazRvcEhEMjhyY3lKc2VKMnRpYV9vWUtZWEc?oc=5",
+   "title": "Jesolo, Nuova vita per lo storico negozio Lamps",
+   "day": "2026-12-22",
+   "skipped": true
   }
  ],
  "events": [
@@ -922,6 +934,17 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkJJZnhoLW43UW9LTlM4Yldyc0ttSzhfTV95UVBhcFJXcmVlQjNFMXVmVk13bGd3SkV1RURnTUZQd0pCTkVGQmVYcUhvMzFCNjVZTm1URFhKbm04ZHRkbHhaMFBCVE54alRjdkU5VXpfdnRyRXhFYk1sXy1BTzBHN2lVbw?oc=5",
    "source": "notizie",
    "sourceName": "VeneziaToday"
+  },
+  {
+   "title": "Tuffo di Capodanno in mare per solidarietà",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Jesolo",
+   "place": "",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjh0QnJpejJwSjg5Vk1BTlJqOV9IZG5JSFgxM3pGLWFmOGRERWVqQTllXzJnbm9KZFA1ekVGS0MxQXc4SGJwUUpsVTFoR212ZmM5M1BGaHZ3Y25BRnlEQmREd3NFMGFFV3A3QzNINzh2SHNqeFlOSC0wY0lXZ0VqRGpFeHJULUpVcy1r?oc=5",
+   "source": "notizie",
+   "sourceName": "Veneto Orientale Informazione"
   }
  ],
  "evSeen": [
@@ -1014,6 +1037,9 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkJJZnhoLW43UW9LTlM4Yldyc0ttSzhfTV95UVBhcFJXcmVlQjNFMXVmVk13bGd3SkV1RURnTUZQd0pCTkVGQmVYcUhvMzFCNjVZTm1URFhKbm04ZHRkbHhaMFBCVE54alRjdkU5VXpfdnRyRXhFYk1sXy1BTzBHN2lVbw?oc=5",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkFpdGVaRFZnbkFhNFRsOXIwYmd6Yl8wdThkTEhic2xtRFZTQVEyNTBwZmZvSzNFUEpHTHU3aXNLbWhnaWE3d1lsTC1IN2x1VFhGcEhteFEzdGZfMy1yZ3FWR09mU2VBV3o5WDVEMDlzM1hqeUFJdGNGelVaU1g1NjlBTWI2dEh5SnZydjhIaHplMWFiRnRMMU1KWUo2TWVVS1FLUXVFcmw3WUxtTnFqNjhSN3FSQkF3UmIwME0wSGRGc1RCc0ZYZXdJYWozdw?oc=5",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTEpiZzlvYlZpWXEzbWZXdGhKb1BHbHdwa0pMS3NsWU9KV2ZqQndDRndYVmZ6SUhoaDlUOWdzblU3eUpwTkFfQlNCM2FLWWV0V1d1Y3kxak93Mnh4aW5NUVhtN0x2cDJ6dUt3eGN3LWRzazRoSEljM3daYkdsVVBxOVBxbjJSamdYSEJaWkctRkhWZ2NMM0JGejhhOFptUjRYeFRoZEQyNA?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWlXQ00wZU9TZDlwQTJxQXlISFU0UDY4S0JOOTNheXpsUXZmalRXLWJtWlV5eGpoYTdxaFl5X1VkUUZaZUlTOXdWUWZxRnZMRVRtUjlfNEpqejFzY1I0RFVfdDl6LUZ2bFRiSGE0dXN2MFZDYUE0Uzg2QWpVQ0stR2M3a1diWG5ZMmhPNF9iTQ?oc=5"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWlXQ00wZU9TZDlwQTJxQXlISFU0UDY4S0JOOTNheXpsUXZmalRXLWJtWlV5eGpoYTdxaFl5X1VkUUZaZUlTOXdWUWZxRnZMRVRtUjlfNEpqejFzY1I0RFVfdDl6LUZ2bFRiSGE0dXN2MFZDYUE0Uzg2QWpVQ0stR2M3a1diWG5ZMmhPNF9iTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEw3VXNqdzJHRk5GUXZKUXY3RmpnbDJmWjVkejhIUVJET0dXU1NJSXlxMUxlZDk0LS1XX0lYMVZxN21ITnVPR3JCZElxVEM0WGwwRDktdVVZR0tFNTZ2TFIxNmNzRnFhb0FVWjJVYTRpZnVvMlVxVnNGMmZkOGJLdzZGbzcwZlFxTWNIbi11TlY3a0ZCSjluUVZ2S1I2bEZvUE9lM3Bn?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjh0QnJpejJwSjg5Vk1BTlJqOV9IZG5JSFgxM3pGLWFmOGRERWVqQTllXzJnbm9KZFA1ekVGS0MxQXc4SGJwUUpsVTFoR212ZmM5M1BGaHZ3Y25BRnlEQmREd3NFMGFFV3A3QzNINzh2SHNqeFlOSC0wY0lXZ0VqRGpFeHJULUpVcy1r?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFMzlBYzB2bGxycngyandvaV9pR1RKcHRNY3M0QmZjSHFUT0MtS3VDTUJQZEFZWk5HdHIxY0F3RW84UTNTWXR4a2lyR1pzNlE2TkxuelhGandIY3d4bU1Nay1IazRvcEhEMjhyY3lKc2VKMnRpYV9vWUtZWEc?oc=5"
  ]
 }
