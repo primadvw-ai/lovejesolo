@@ -977,6 +977,24 @@
    "title": "Jesolo, ufficiale il cambio di guida tecnica: Alemao al posto di Criscuolo, Viele il vice, Boem dg",
    "day": "2026-12-24",
    "slug": "futsal-a-jesolo-alemao-e-il-nuovo-allenatore"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2xEVGk5RmhBTmhHOE42U0xldkpfYXo4Uk5VV1R6aVFpaVFPUEFxRkxaLWJkWlEzSEpJSDhaTGxtR1A1VkRUZXF6aFZGUkl2Nzl5Q3otX1o5RDFhRDVrblozcHNMUkRHaDk0ZjdVYm1EMThRQy1jSEF3d3VMNlhwZ0E5dVAtUUtDNzJscWVxbWlYUDlFVFZkZTg1eUpURlJuSkE?oc=5",
+   "title": "Aperyshow sbarca al Mugello per la MotoGP: dal Padovano a Treviso e Jesolo, la crescita del festival",
+   "day": "2026-12-25",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVg0MjdmakRKZHE4Vm1BVU1OWFBxMWZRSmZmaUVIV1NvSVNLdFdCSncyTE9jc0xrVmJ5ZVNMMjRheUEwNWc2cUlrNjd4WDFFc1JBVFBtX25WdnR1THNwVklueEJTdGg4ekxwZlU0d3NqX3Nzc002cFpGLThuZ0I4dU9jZDBEVnlVd19SV2NVLURIYjY2QVh5NXRYZi1jT3pjQXNXanpjWEJ6NFNjSG1EUDJ1X1p4SEN0OTIyYy1nNWR3SHBkSlV3a1NjVGg3WFAwU3FDVU1RUEFKSWE0SVltYWdYZnZjeGJaMEE?oc=5",
+   "title": "Jesolo, il karate mondiale fa il pieno: oltre 10mila presenze e manifestazione confermata fino al 2028",
+   "day": "2026-12-25",
+   "slug": "karate-mondiale-a-jesolo-successo-di-presenze-e-futuro-fino-al-2028"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXppbjVDRzNSQXR6VnpzckxEUnRLdjdpdXF5R0FyZlNwdzNhN0tpcUlLbGIxbDE0RXFabkdicHdGNndIMzI4a2FvYkR1QUtIQVBBOXZrZDlqZGpCQS1CaHVxVmRLUmVhTnJPQjF5MER6dFdIa1h6NGRMcGN1ZFMxNFBiekQ4N1Z3RDR1SDVjQ0UtYnltQmdUUmVZa2pQWE1NT2ZMWnRHQUc1T05IeGxjajZKUUdJQmdxVUc0djlEYlJfd1dMdFhWTG1R?oc=5",
+   "title": "Jesolo, al Teatro Vivaldi torna l'Aurora Wind Band: il 28 dicembre appuntamento con «Batticuore",
+   "day": "2026-12-25",
+   "slug": "batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j"
   }
  ],
  "events": [
@@ -1045,6 +1063,17 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbWR1ZEZlNDJ4encyMEc1X1B5UVhfRk5BbHIxUjk2bUFoYVVXZU55UmVOaW1mT2IzTHpSajdFOXdROXdqdDdGbm9nUXBuZzh5SkZZeUdwQjRINHJkakxTOWNYZFBHN2x4ZmVkSHVISUlfbGFfTFE?oc=5",
    "source": "notizie",
    "sourceName": "VeneziaToday"
+  },
+  {
+   "title": "Aurora Wind Band: concerto «Batticuore»",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Jesolo",
+   "place": "Teatro Vivaldi",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXppbjVDRzNSQXR6VnpzckxEUnRLdjdpdXF5R0FyZlNwdzNhN0tpcUlLbGIxbDE0RXFabkdicHdGNndIMzI4a2FvYkR1QUtIQVBBOXZrZDlqZGpCQS1CaHVxVmRLUmVhTnJPQjF5MER6dFdIa1h6NGRMcGN1ZFMxNFBiekQ4N1Z3RDR1SDVjQ0UtYnltQmdUUmVZa2pQWE1NT2ZMWnRHQUc1T05IeGxjajZKUUdJQmdxVUc0djlEYlJfd1dMdFhWTG1R?oc=5",
+   "source": "notizie",
+   "sourceName": "portale notizie"
   }
  ],
  "evSeen": [
@@ -1159,6 +1188,9 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVJvbU1mVF85WE50Q04zZW92N2hsWGhjMmc0LS14Z0c5aU9pUklyUFhtUHRzZEtJXzREVFA2aVB2X3N4bnB1V3VyZWpCRDdpM0RYY2xOOTVkcmpzSlUxUFhWQ1hWeWRaQjlYamhNSk1fTDNhRnVPRTgya2lzekViMzd0TG1IdUVxWnVUcUxJLTBpQ19GT1N6N1RxblllanJyQ3lZVjBwWGxFZFAtUkluVW8wNExtWjV3ZUlycEx4SFNSRVhBaUdz?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWtxOFp1bTdxSmhMczE5V19DdDBPaUtzMTFiN2NIQUpxVUFWUDFodHhjcERiYXpHYXhLRmhlcE1ROE5oanZ6NmpUY092bkVmaGhYYjMxbld4YnY3aWNjZGhDdWRMS0hXekhPVFdzV2VvZVJlT1lNMEJTaWpvM2Y1aGVvdUh1SU9hVV9UemJnMzluR0doa0tYakV1bnRfeTVJZlRxdVFyVldUYkZFLUdORWtLVQ?oc=5",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBTenE0VldGUGxGQjQ3dldQRkZMVnMydUFvSHFrdXFTdGVJZW5iTkVnVUlvOTNmV0xYbnlzci1sVzZta0g1Zno5d1FVbThuYXFfdWdCWHRvdUI4bG9OSFQxaFBySzV1VmZLd3h6TlpHaWhsVE5nVWN3VWdNV2lSWFd0NVVsOWsyUWtCbkRoazVENEJYcDR6TzYxQ3YydTcxVjA5M1dlWGJsVUFjWDRBZUNsWjJvb2k0TVZtc0N4bUM?oc=5",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM08xTVFBa29XR2VHQmliU3cxOGN0bGNtaDI2Q1pkT01VeDBvLXdETzBFY1l3UlZ4M0tiUm5ySDR4VXp6NDVoR3VFWlNwdnlnRHZvbWFBRkdyMUcxNVdVS1BfNURic0ZOWUcxQk96RjFVZGZwNTFKcGc0aW9oaVJKc0VsSFlNcVZncWZVRHRHOW10ZDdxLXJ4M0ZjS0pXVU12eHQxOTlNVVZUQW91RFRUc1N2V0pUYkZnSDV6VDlJay15S28?oc=5"
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM08xTVFBa29XR2VHQmliU3cxOGN0bGNtaDI2Q1pkT01VeDBvLXdETzBFY1l3UlZ4M0tiUm5ySDR4VXp6NDVoR3VFWlNwdnlnRHZvbWFBRkdyMUcxNVdVS1BfNURic0ZOWUcxQk96RjFVZGZwNTFKcGc0aW9oaVJKc0VsSFlNcVZncWZVRHRHOW10ZDdxLXJ4M0ZjS0pXVU12eHQxOTlNVVZUQW91RFRUc1N2V0pUYkZnSDV6VDlJay15S28?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2xEVGk5RmhBTmhHOE42U0xldkpfYXo4Uk5VV1R6aVFpaVFPUEFxRkxaLWJkWlEzSEpJSDhaTGxtR1A1VkRUZXF6aFZGUkl2Nzl5Q3otX1o5RDFhRDVrblozcHNMUkRHaDk0ZjdVYm1EMThRQy1jSEF3d3VMNlhwZ0E5dVAtUUtDNzJscWVxbWlYUDlFVFZkZTg1eUpURlJuSkE?oc=5",
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVg0MjdmakRKZHE4Vm1BVU1OWFBxMWZRSmZmaUVIV1NvSVNLdFdCSncyTE9jc0xrVmJ5ZVNMMjRheUEwNWc2cUlrNjd4WDFFc1JBVFBtX25WdnR1THNwVklueEJTdGg4ekxwZlU0d3NqX3Nzc002cFpGLThuZ0I4dU9jZDBEVnlVd19SV2NVLURIYjY2QVh5NXRYZi1jT3pjQXNXanpjWEJ6NFNjSG1EUDJ1X1p4SEN0OTIyYy1nNWR3SHBkSlV3a1NjVGg3WFAwU3FDVU1RUEFKSWE0SVltYWdYZnZjeGJaMEE?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXppbjVDRzNSQXR6VnpzckxEUnRLdjdpdXF5R0FyZlNwdzNhN0tpcUlLbGIxbDE0RXFabkdicHdGNndIMzI4a2FvYkR1QUtIQVBBOXZrZDlqZGpCQS1CaHVxVmRLUmVhTnJPQjF5MER6dFdIa1h6NGRMcGN1ZFMxNFBiekQ4N1Z3RDR1SDVjQ0UtYnltQmdUUmVZa2pQWE1NT2ZMWnRHQUc1T05IeGxjajZKUUdJQmdxVUc0djlEYlJfd1dMdFhWTG1R?oc=5"
  ]
 }
