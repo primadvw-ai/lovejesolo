@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:07:19.782Z",
+ "updated": "2026-12-27T05:42:00.970Z",
  "events": [
   {
    "id": "jesolo-sand-nativity-presepe-di-sabbia-2026-12-17",
@@ -26,45 +26,6 @@
    "url": "https://www.voloscontato.it/sagre-ed-eventi/natale-2026-a-jesolo-mercatini-e-sculture-di-sabbia-invadono-la-citta.php",
    "sourceName": "Voloscontato",
    "source": "redazione"
-  },
-  {
-   "id": "concerto-di-natale-i-musicisti-di-parma-2026-12-26",
-   "category": "cultura",
-   "title": "Concerto di Natale: I Musicisti di Parma",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Jesolo",
-   "place": "",
-   "sponda": "lido",
-   "url": "https://jesolo.it/eventi/",
-   "sourceName": "Jesolo.it",
-   "source": "redazione"
-  },
-  {
-   "id": "laser-show-di-santo-stefano-2026-12-26",
-   "category": "altro",
-   "title": "Laser Show di Santo Stefano",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Jesolo",
-   "place": "",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDliLVpHSElHNm1lVFRYSGxqSTVwZ2ZoczZVMV81dVNNY1BwWWZBNjVFZS1MZ1pFQ0psQUR2cEhqRWh5R2lXWTJhNU15NEtXNWlkbVhhZEx2aWNUQ3lyUDBUOXg3RDZNcWlpUVpuRTV2b1ZuamQ5LUNLN2dXdzZZbnVRRFd0LWZmdlJSdFlYVHh4V1JOb2wwRllsbWdvcWlpWERVenFtMTV5bVkta1RsZzFOMU93eTFvay1iX3JBS21WT2tWZ2c?oc=5",
-   "source": "notizie",
-   "sourceName": "VeneziaToday"
-  },
-  {
-   "id": "serata-di-santo-stefano-con-le-hit-degli-ultimi-25-anni-ingresso-gratu-2026-12-26",
-   "category": "altro",
-   "title": "Serata di Santo Stefano con le hit degli ultimi 25 anni, ingresso gratuito",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Cavallino-Treporti",
-   "place": "",
-   "sponda": "laguna",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkJJZnhoLW43UW9LTlM4Yldyc0ttSzhfTV95UVBhcFJXcmVlQjNFMXVmVk13bGd3SkV1RURnTUZQd0pCTkVGQmVYcUhvMzFCNjVZTm1URFhKbm04ZHRkbHhaMFBCVE54alRjdkU5VXpfdnRyRXhFYk1sXy1BTzBHN2lVbw?oc=5",
-   "source": "notizie",
-   "sourceName": "VeneziaToday"
   },
   {
    "id": "aurora-wind-band-batticuore-2026-12-28",
