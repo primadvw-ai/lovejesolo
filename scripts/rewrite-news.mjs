@@ -220,7 +220,7 @@ async function main() {
 
   const seenUrls = new Set(done.items.filter((d) => !d.failed || d.skipped).map((d) => d.url));
   const recentTitles = done.items.slice(-120).map((d) => d.title);
-  const cutoff = Date.now() - 1000 * 60 * 60 * 48;
+  const cutoff = Date.now() - 1000 * 60 * 60 * 96; // 4 giorni: nei periodi con poche notizie restano candidate anche quelle di 2-4 giorni fa
   const cands = [];
   for (const it of feed.items) {
     if (seenUrls.has(it.url) || new Date(it.date) < cutoff) continue;
