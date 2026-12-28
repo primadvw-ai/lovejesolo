@@ -8,6 +8,37 @@
    "gnews": true,
    "filter": true,
    "url": "https://news.google.com/rss/search?q=%22Jesolo%22%20OR%20%22Cavallino-Treporti%22%20OR%20%22Eraclea%20Mare%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  },
+  {
+   "id": "gnews-jesolo",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Jesolo%22%20when%3A7d&hl=it&gl=IT&ceid=IT%3Ait"
+  },
+  {
+   "id": "gnews-litorale",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Cavallino-Treporti%22%20OR%20%22Punta%20Sabbioni%22%20OR%20%22Eraclea%22%20OR%20%22litorale%20veneziano%22%20when%3A7d&hl=it&gl=IT&ceid=IT%3Ait"
+  },
+  {
+   "id": "gnews-de",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=Jesolo%20when%3A7d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  {
+   "id": "veneziatoday",
+   "name": "VeneziaToday",
+   "type": "rss",
+   "filter": true,
+   "url": "https://www.veneziatoday.it/rss"
   }
  ],
  "events": [
