@@ -1061,6 +1061,24 @@
    "title": "Primo dell'anno in musica al Teatro Astra di San Donà di Piave",
    "day": "2026-12-28",
    "slug": "san-dona-saluta-il-2027-con-il-concerto-di-capodanno-all-astra"
+  },
+  {
+   "url": "https://www.veneziatoday.it/attualita/primo-trapianti-organi-cuore-fermo-ospedale-san-dona.html",
+   "title": "Prima donazione di organi a cuore fermo all'ospedale di San Donà",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2F6NUZQbnhoY2x2bmpseFZGV1JqdkxGbUZCLVdGRzdyNFM3SkVPNWNXdzFwSnJpVUgya3dsZjBqVHpjNEVITGJ2OHhLajB1MUI3eVZxU2ExUnV0YnJWMmVLVzUweHlGYnliaWh0SE9SQk9RVGtuZ2VtaEROVmQ2OWRDU1MzYWUxU3RFS29oSUVBQzZIMFh3X3JiVS0?oc=5",
+   "title": "Jesolo e Caorle protagoniste del Capodanno tra droni, tuffi e discoteche",
+   "day": "2026-12-29",
+   "slug": "capodanno-sul-litorale-a-jesolo-e-caorle-droni-tuffi-e-notti-in-discot"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWG9SOVRISmc3TWFCUU5CNGhFVGVLZ1ljeFhuRjFnbS1qVlBBM0lhd3VyVU9OMU9tUHdVQlNBdFBSQkhOSjRzbjdqVFFqRFJycnZIaER4SjFUUFVxM2JxVUtTeEN1amwzS09OaGJSVEJsbEZHOUQ3R2JFb29SMG1XWk5lNHh5UTQ?oc=5",
+   "title": "Rischio alluvioni a Jesolo, rinnovato il certificato per l'Osservatorio dei cittadini",
+   "day": "2026-12-29",
+   "slug": "jesolo-e-alluvioni-l-osservatorio-dei-cittadini-ha-di-nuovo-il-suo-cer"
   }
  ],
  "events": [
@@ -1109,17 +1127,6 @@
    "sourceName": "VeneziaToday"
   },
   {
-   "title": "Aurora Wind Band: concerto «Batticuore»",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Jesolo",
-   "place": "Teatro Vivaldi",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXppbjVDRzNSQXR6VnpzckxEUnRLdjdpdXF5R0FyZlNwdzNhN0tpcUlLbGIxbDE0RXFabkdicHdGNndIMzI4a2FvYkR1QUtIQVBBOXZrZDlqZGpCQS1CaHVxVmRLUmVhTnJPQjF5MER6dFdIa1h6NGRMcGN1ZFMxNFBiekQ4N1Z3RDR1SDVjQ0UtYnltQmdUUmVZa2pQWE1NT2ZMWnRHQUc1T05IeGxjajZKUUdJQmdxVUc0djlEYlJfd1dMdFhWTG1R?oc=5",
-   "source": "notizie",
-   "sourceName": "portale notizie"
-  },
-  {
    "title": "Camminata della Befana e Miss Befana 2027",
    "start": "2027-01-06",
    "end": "2027-01-06",
@@ -1129,6 +1136,17 @@
    "url": "https://www.veneziatoday.it/eventi/jesolo-la-camminata-della-befana-e-l-elezione-di-miss-befana-2027.html",
    "source": "notizie",
    "sourceName": "VeneziaToday"
+  },
+  {
+   "title": "Capodanno a Jesolo tra droni, tuffi e discoteche",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Jesolo",
+   "place": "",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2F6NUZQbnhoY2x2bmpseFZGV1JqdkxGbUZCLVdGRzdyNFM3SkVPNWNXdzFwSnJpVUgya3dsZjBqVHpjNEVITGJ2OHhLajB1MUI3eVZxU2ExUnV0YnJWMmVLVzUweHlGYnliaWh0SE9SQk9RVGtuZ2VtaEROVmQ2OWRDU1MzYWUxU3RFS29oSUVBQzZIMFh3X3JiVS0?oc=5",
+   "source": "notizie",
+   "sourceName": "La Nuova Venezia"
   }
  ],
  "evSeen": [
@@ -1268,6 +1286,11 @@
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1VoOG1VeGtralJwWEJsVzF6Vlg2RUVYc1VEdUpYZTZjaU1BSnlrYVNrTGtjQzZXYmhzOFNKUlhIaGtPQWFEQXZ3UEEyalR1WDhqcEZKZ3F5OF9HeWE5YU5mamZGT2w3eVl2eUFFY2dNMWtHdDlHbF9kV09pWVVSeXU5bEFBVGJGNndXTEVuSzRQajBodWNxVE55QkQ3M1hmQ0JGODVScUdwc1RVbzBnVFlPaUZ1QWZSZVkzTQ?oc=5",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XemZqWWljQVhDVVJHeFlNN05qYW1aUkJmNkRnY3pKei12eE1tV3JJenZTd01Na1B5MTVpTWZRcVBPZEthb3hDN3RnbVhveWxfY3RFZTQxOWpJd25SNzZGY2tYQm1UdkJxMHVsTmFSaEkwa1d5eHc?oc=5",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkJHeDBjS01RaFd3dUhSUW5lYmlmdTJ1eTQ4QVJ5dUpHUGdwSEdQMi1TU3VSS3g4d1k0N2I3dDBFRGF4czIwdmhtVTg5c28zTmhjZDdFRW5CS2V5OFByY3E2MTBVVGtpWnYtRmlmZ01ocWdVYkh0TjBCbDE0ei1nRnVZNA?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnRwcmFQNXctbzJWOHQ2djJwQXlsWVRub1UxbENjTF9ESXNpWURhc0pNaDRzQjA3aE1DNjAtOEZnMzloNjZoVkg5R3k5T1F2c1EyT2hRc2xxYkdBd3BCN2NKMnpqWEV3N24zbFVHa3BrQ1luOEh2cVJLTzNhNm5rcExuYWF6RDJBakJVREFVNlV4cGd5aVlrOGo1azNfekF5LVE?oc=5"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnRwcmFQNXctbzJWOHQ2djJwQXlsWVRub1UxbENjTF9ESXNpWURhc0pNaDRzQjA3aE1DNjAtOEZnMzloNjZoVkg5R3k5T1F2c1EyT2hRc2xxYkdBd3BCN2NKMnpqWEV3N24zbFVHa3BrQ1luOEh2cVJLTzNhNm5rcExuYWF6RDJBakJVREFVNlV4cGd5aVlrOGo1azNfekF5LVE?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajdkc0Y4TUxRNjBGTFdfYWFYN3ZUZzVMaEcxSGZfbkdhRUtIOC03dnZ2c1JTVk9oSWlJUTlJT0VBVGZYbThoNEY1cHdXMHNhWGp4cXhnX1BRalJCSGdUTmVoS1RoREIzUGVVdV8xdEU5aUM4RUx6S1RtcXpDcWRWMDFZZE5MVVBOb3dmdEw5X2pSWjRUMHVZRWItM2c5QUxmS0F4ckRia3ZZVHhENkY5SkFoWDZWUDlh?oc=5",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGd0UWNPd2RXNjNzbzZZSUsybWdBeXNaeXBfZEYxc3JDWEpqaFhkR3k4a3loYU05ZWIxVnQ4VFhmd2V4bjVJdFAtVUNLbV9vNy01SHlYdUZQZlJyaTFYeXRXNDZEWEtwcWlGRUdFSE9aX1NPSU9kbGNUakRBWlVIb3ZDeFZXeWdFUkZiNkxyU3Zfb2VLak10dlkzM3ZGYlFXQ3dXblJBYXMwUjBWNm04VjRZRU9kVlJGUlI4a2o0T01rNmkxdVdiTnhWWTk4bW9nRm9KR29GeERrRDlSVkE0ZXJKeFlicU0?oc=5",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWG9SOVRISmc3TWFCUU5CNGhFVGVLZ1ljeFhuRjFnbS1qVlBBM0lhd3VyVU9OMU9tUHdVQlNBdFBSQkhOSjRzbjdqVFFqRFJycnZIaER4SjFUUFVxM2JxVUtTeEN1amwzS09OaGJSVEJsbEZHOUQ3R2JFb29SMG1XWk5lNHh5UTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2F6NUZQbnhoY2x2bmpseFZGV1JqdkxGbUZCLVdGRzdyNFM3SkVPNWNXdzFwSnJpVUgya3dsZjBqVHpjNEVITGJ2OHhLajB1MUI3eVZxU2ExUnV0YnJWMmVLVzUweHlGYnliaWh0SE9SQk9RVGtuZ2VtaEROVmQ2OWRDU1MzYWUxU3RFS29oSUVBQzZIMFh3X3JiVS0?oc=5",
+  "https://www.veneziatoday.it/attualita/primo-trapianti-organi-cuore-fermo-ospedale-san-dona.html"
  ]
 }
