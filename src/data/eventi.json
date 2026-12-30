@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:04:59.974Z",
+ "updated": "2026-12-30T22:04:27.824Z",
  "events": [
   {
    "id": "jesolo-sand-nativity-presepe-di-sabbia-2026-12-17",
@@ -54,6 +54,19 @@
    "sourceName": "portale notizie"
   },
   {
+   "id": "capodanno-in-piazza-kennedy-con-live-fuochi-e-dj-set-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno in Piazza Kennedy con live, fuochi e dj set",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Jesolo Lido",
+   "place": "Piazza Kennedy, dalle 21.30, ingresso libero",
+   "sponda": "lido",
+   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
+   "source": "notizie",
+   "sourceName": "VeneziaToday"
+  },
+  {
    "id": "capodanno-in-piazza-con-musica-fuochi-e-800-droni-2027-01-01",
    "category": "cultura",
    "title": "Capodanno in piazza con musica, fuochi e 800 droni",
@@ -65,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmlxaTNIbzRib21OMzFhcW12RXlWTV9reFgwRFg4b2hKZ1hqa3ZHbFkxeG0zbThIRjhiVjd5N2ZkbEczR0ZlZkF1Q2JwMXZJYkc0RHMzVFIxaVdqRDhobnFJT1IybFQwOEhkVjJfekx6RFdRa3c2R1ZKdnBDMjJiakdn?oc=5",
    "source": "notizie",
    "sourceName": "Padova24Ore"
+  },
+  {
+   "id": "festa-di-capodanno-e-big-droni-show-2027-01-01",
+   "category": "cultura",
+   "title": "Festa di Capodanno e Big Droni Show",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Jesolo Lido",
+   "place": "Piazza Kennedy, dalle 16.00 (droni dalle 18.30), ingresso libero",
+   "sponda": "lido",
+   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
+   "source": "notizie",
+   "sourceName": "VeneziaToday"
   },
   {
    "id": "tuffo-di-capodanno-2027-01-01",

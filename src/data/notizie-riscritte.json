@@ -1133,6 +1133,12 @@
    "title": "Due milioni per proteggere la foce del Piave e rafforzare le dune a Jesolo",
    "day": "2026-12-30",
    "slug": "jesolo-fondi-per-la-difesa-della-costa-al-centro-dune-e-foce-del-piave"
+  },
+  {
+   "url": "https://www.veneziatoday.it/attualita/ulss-4-bilancio-2026.html",
+   "title": "Ulss 4, il bilancio del 2026: calano le liste d'attesa e aumentano i dipendenti",
+   "day": "2026-12-30",
+   "skipped": true
   }
  ],
  "events": [
@@ -1201,6 +1207,28 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2F6NUZQbnhoY2x2bmpseFZGV1JqdkxGbUZCLVdGRzdyNFM3SkVPNWNXdzFwSnJpVUgya3dsZjBqVHpjNEVITGJ2OHhLajB1MUI3eVZxU2ExUnV0YnJWMmVLVzUweHlGYnliaWh0SE9SQk9RVGtuZ2VtaEROVmQ2OWRDU1MzYWUxU3RFS29oSUVBQzZIMFh3X3JiVS0?oc=5",
    "source": "notizie",
    "sourceName": "La Nuova Venezia"
+  },
+  {
+   "title": "Capodanno in Piazza Kennedy con live, fuochi e dj set",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Jesolo Lido",
+   "place": "Piazza Kennedy, dalle 21.30, ingresso libero",
+   "sponda": "lido",
+   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
+   "source": "notizie",
+   "sourceName": "VeneziaToday"
+  },
+  {
+   "title": "Festa di Capodanno e Big Droni Show",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Jesolo Lido",
+   "place": "Piazza Kennedy, dalle 16.00 (droni dalle 18.30), ingresso libero",
+   "sponda": "lido",
+   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
+   "source": "notizie",
+   "sourceName": "VeneziaToday"
   }
  ],
  "evSeen": [
@@ -1356,6 +1384,10 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc0hQVk8telFmM1R1S0FSQTl1QWRSWV9GSFFSbkk5dm5zVlJEanB5WE1lY25peVhxWXg0U3N4SWlpSlFFVUFnZlNCd21KcW9sbUtmaThOX3dibXlLa0VSRDRSZVhyc01tV0tQYm10ZDdTbTQxZnhxY2lwRDN2X0Y4bkVWdEg1S0xyblVoN2JZVTBOSk1ZSjVfamhTWGs2YkpQSkE?oc=5",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3c1cDI0XzZ3Y1RWbWE3bmRYTUlERUdBZ1JOSnFrTG1xV1RIYW1nQ2xsanJ6bW5zelViMDFqaW1wTG1CR3VBZ1JfeHh0bERnSEtCYzZ2dEkydWlLS0xFVGNKN0F1YmdubVNyYXZNd1BIN05IVnBISDdfanFuWWdDcUZSQV9DRHJaRWxF?oc=5",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcE00czhNc055cTRpQnBzdXJ0bFVzMkEzSDZReE1tUDRzeDJiSFAzZDhudmVWSTI5MkZ5TFpSOTZZQkM5dEpqMENuS1VzVTdwU19oVWdkMElRV0xtRW0yUmRkV2NMc3JmRFlTZXZQcEw4Q0taRlVDa0owQS16MkhMMDI2MmExeWZRWGtxZERSbFBSY25MblVuWmtWN0ljUjhyTDNqMW1KMXJQc2NhdWI0ZmlrMHE?oc=5",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TTjNwRF9hTXhZNTYtVTMwQ0hxWFZxaEo3WGhnRF9PeEwySVVWdzN3MGpUdGxGelNSTWg1QVBYTFF1azluejFDdGN6UTBldUF4Q09oZWhtYnhsZkItUkdXU080Y1VDamxRWlJnUU0yVUo0YlFEVTI2X1dGLWNFUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TTjNwRF9hTXhZNTYtVTMwQ0hxWFZxaEo3WGhnRF9PeEwySVVWdzN3MGpUdGxGelNSTWg1QVBYTFF1azluejFDdGN6UTBldUF4Q09oZWhtYnhsZkItUkdXU080Y1VDamxRWlJnUU0yVUo0YlFEVTI2X1dGLWNFUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLWJ5bVBsZFI5UTNabG5sTmRyZlVkRnNOQ0NXZUQwUDdKbW9LQ3phdE1xMUVOcVFHWmhDVGFCVEU4R1ZHS3NxVkJaVzQwSmpDUWZ1TF9ld29vVy1Rc2pISEM2Sy1qdDhFeG8ydm9KSzQ5c3NwU1NSTGN1cV80VWtjRnVuT0tGRUEydGwwRmljZkFKaTZmTjRXUE53Y0J5d3Y5VHExbzdvTXZGdWRJVElYbUlxQy1vaDBVdy1ubWxqZWFTVGctSWdILUpwU01UQ3FZSGZnS3hiSGdkeTNzT2ZtbXl2dWdKbXNV?oc=5",
+  "https://www.veneziatoday.it/attualita/ulss-4-bilancio-2026.html",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkphcjgweFh2bkpCaVNEcjliS2xuZGFVQjZfeExVc1BKQ1ZWTkhnOFZSV2V0aHFZNzNxdWRJaGtXY21KYzVDdHJtZTVadjZ5Z3JtY25peTh5UkdmZUE5dllidUdidXF2ZTFyQTlsMDVscF93Ql9vdU96eFNNV0p2X2dwMUdwcDZq?oc=5",
+  "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html"
  ]
 }
