@@ -8,6 +8,7 @@ image: "/img/loc-lido.jpg"
 source: "La Piazza Web"
 sourceUrl: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSDlqNWJGTlR2b3FJY0cyV1RSQ2hMSDQ0ZlZNZHQ5TFA2Q3dLQUNQOVU2ZXlDVlQ2NV9RaGc2R3pyS0FROXhTOVlSTjRTMl9OZG9OWmFLVVk1ZFA5M2VWbWJZdEh6WU9idUQyVkVEcjdESnNRWURFNE9OVTV1VnRPZ2tGWjdoalRmckxnV0RXa1l1OEJ0NnVYYlo3OGJWTEJXVnc3YlRYNE9QWEtleG5GTjNWY2k4RVVLVkFKSkxkVnVZRjBUUGUzbmRweEY5cEZ2bjBFLTFXSDB6bXNWNFh6ZXpB?oc=5"
 news: true
+draft: true
 ---
 Jesolo stimmt sich auf die Feiertage ein. Das Weihnachtsdorf Polar Village hat seine Pforten geöffnet und erstreckt sich über zwei Orte im Zentrum: die Piazza Marconi und die Piazza Drago.
 
