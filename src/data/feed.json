@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T11:04:31.819Z",
+  "updated": "2026-12-31T11:37:08.687Z",
   "items": [
     {
       "title": "Jesolo, rinnovato il riconoscimento per l’Osservatorio dei cittadini sulle piene",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVNSUmZyUElaVHBRVDRMWVBhanZ5NGhiU0Z4VV95bWVCWkZRYXNMcjlQSXdFd2FUM3dzRzk5M19mLXFLVmFxMWlIWXNFclFXQmYxRFB2RFNkSnlqQWFoaElWZjhjZTR4M2JqeUphZnJQVFNuOW04azFkRk52YTgyUDJGZUcta3pSQ0k5dUZOdm1rZUEtdzRkeFZNVTZ1LUZNbXZfLTg0TkpaX19PUG5SRU5wV0lad21jMUVVOURkNlBuR0lMQTNOcHBVNGIwZUZ6dUhN?oc=5",
-      "date": "2026-12-31T05:21:00.000Z",
+      "date": "2026-12-31T05:21:01.000Z",
       "source": "gnews",
       "sourceName": "La Piazza Web",
       "sponda": "lido",
@@ -423,25 +423,33 @@
     }
   ],
   "network": {
-    "updated": "2026-12-31T11:04:41.584Z",
+    "updated": "2026-12-31T11:37:22.789Z",
     "live": 23,
     "items": {
       "it": [
         {
           "p": "lovegarda",
-          "t": "Palloncini da controllare a Desenzano: il lotto segnalato è A7005-36",
-          "s": "Il Comune invita a non usare i palloncini di un lotto in cui è stata segnalata la presenza di nitrosammine. Attenzione soprattutto in famiglie, scuole e strutture per l'infanzia.",
+          "t": "Auto e moto in Trentino e Alto Adige: nel 2027 molti non pagheranno il bollo",
+          "s": "C'è l'intesa con lo Stato: l'esenzione vale per un veicolo a persona, con limiti di potenza per le auto. Ecco come funziona.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/notizie/palloncini-da-controllare-a-desenzano-il-lotto-segnalato-e-a7005-36/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/notizie/auto-e-moto-in-trentino-e-alto-adige-nel-2027-molti-non-pagheranno-il/",
+          "i": "https://lovegarda.eu/img/hero-2.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Cologne e il Monte Orfano: una gita tra storia e sentieri in Franciacorta",
-          "s": "Palazzo Martinelli, la piazza con la parrocchiale e i percorsi panoramici sul Monte Orfano: cosa vedere a Cologne.",
+          "t": "Iseo, l'Istituto Antonietti si aggiudica il Premio Mattei",
+          "s": "La scuola di Iseo è la vincitrice del Premio Mattei: un riconoscimento che porta il nome della cittadina sul Sebino nelle notizie dal mondo dell'istruzione.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/notizie/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/notizie/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Sinigaglia rivive in animazione: a gennaio il corto in Pinacoteca a Como",
+          "s": "Dal 5 al 31 gennaio 2027 la Pinacoteca civica di Como proietta alle 16 il cortometraggio sul campione di canottaggio e sul Monumento ai Caduti.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/notizie/sinigaglia-rivive-in-animazione-a-gennaio-il-corto-in-pinacoteca-a-com/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -500,6 +508,14 @@
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "San Silvestro a Capri, si fermano i mezzi veloci via mare",
+          "s": "Il 31 dicembre è segnato dallo stop ai collegamenti veloci per Capri. Chi deve viaggiare farebbe bene a controllare la propria corsa prima di muoversi.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/notizie/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Dormire tra i trulli e mangiare dall'orto: un indirizzo nella campagna salentina",
           "s": "Nove trulli immersi nel verde e un ristorante che porta in cucina i prodotti coltivati in proprio: un modo di vivere il Salento rurale.",
@@ -509,11 +525,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Risate a La Maddalena con la serata “Un 30 da ridere”",
-          "s": "La comicità è protagonista a La Maddalena con un appuntamento serale intitolato “Un 30 da ridere”.",
+          "t": "Il gallurese e i suoi ricordi: ad Arzachena c'è la «Chintina»",
+          "s": "Ad Arzachena la memoria della lingua gallurese torna viva attraverso la «Chintina».",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/notizie/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/notizie/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -532,28 +548,44 @@
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Autostrada del Nord, al via gli scavi per la terza corsia",
-          "s": "A Tenerife sono cominciati i movimenti di terra per aggiungere una terza corsia all'autostrada del Nord, la TF-5.",
+          "p": "lovelivigno",
+          "t": "Inverno a Livigno, arrivano le prove su strada con Geely",
+          "s": "Il marchio automobilistico è partner ufficiale di Livigno Next per la stagione 2026-2027. In programma test drive e l'iniziativa Rompi il ghiaccio.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/it/notizie/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovelivigno.eu/notizie/inverno-a-livigno-arrivano-le-prove-su-strada-con-geely/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "Lago di Como, che tempo farà per salutare il 2027",
-          "s": "Nuvole e qualche pioggia debole tra San Silvestro e il 2 gennaio, neve possibile sui monti. Domenica 3 attese più schiarite.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/notizie/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovecourmayeur",
+          "t": "Bronchite cronica ostruttiva, a Morgex e in Valle un percorso gratuito di controlli",
+          "s": "L'Usl contatta i pazienti con BPCO indicati dal medico di famiglia. Visite infermieristiche, spirometrie e valutazioni nelle Case della Comunità sono gratuite.",
+          "d": "2026-12-31",
+          "u": "https://lovecourmayeur.eu/notizie/bronchite-cronica-ostruttiva-a-morgex-e-in-valle-un-percorso-gratuito/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Malkovich e Jeon Do-yeon, i premi di Capri nel segno del talento",
-          "s": "L'isola rende omaggio ai due interpreti. Riotta mette l'accento sul valore del talento umano di fronte all'intelligenza artificiale.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/notizie/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "p": "lovecervinia",
+          "t": "Ai piedi del Cervino, la storia di una casa tornata a vivere",
+          "s": "Una casa risorta dalle proprie ceneri, in un angolo di montagna dove in una sola giornata si può sciare in due Paesi.",
+          "d": "2026-12-31",
+          "u": "https://lovecervinia.eu/notizie/ai-piedi-del-cervino-la-storia-di-una-casa-tornata-a-vivere/",
+          "i": "https://lovecervinia.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Tenerife risponde numerosa al passaggio di \"Reyes del Mundo\"",
+          "s": "La visita di \"Reyes del Mundo\" sull'isola si è chiusa con una buona partecipazione.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/it/notizie/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Sant Ferran, sportello per i cittadini chiuso per problemi di umidità",
+          "s": "L'ufficio di assistenza al cittadino di Sant Ferran, a Formentera, resta chiuso a causa dell'umidità. Per ora non c'è una data di riapertura.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/it/notizie/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
+          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
         },
         {
           "p": "lovetaormina",
@@ -564,44 +596,12 @@
           "i": "https://lovetaormina.eu/img/hero-2.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Sci di giorno e fiaccole la sera: il 29 dicembre di Livigno",
-          "s": "Tanti sciatori sulle piste di Livigno e, nella serata di martedì 29 dicembre, l'appuntamento con la fiaccolata.",
-          "d": "2026-12-30",
-          "u": "https://lovelivigno.eu/notizie/sci-di-giorno-e-fiaccole-la-sera-il-29-dicembre-di-livigno/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Scuole medie in Valdigne, sabato libero: Courmayeur apre la strada dal 2027",
-          "s": "Lezioni dal lunedì al venerdì con due pomeriggi a scuola. Courmayeur parte nell'anno scolastico 2027/2028, Morgex in quello successivo.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/notizie/scuole-medie-in-valdigne-sabato-libero-courmayeur-apre-la-strada-dal-2/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Diverespai conquista bambini e genitori a Formentera",
-          "s": "A fine dicembre le famiglie dell'isola si godono il Diverespai, e i più piccoli vorrebbero restarci per tutta la giornata.",
-          "d": "2026-12-30",
-          "u": "https://loveformentera.eu/it/notizie/diverespai-conquista-bambini-e-genitori-a-formentera/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Santorini e Naxos, le pietre vulcaniche parlano di antichi scambi",
           "s": "Alcune pietre di origine vulcanica indicano che in antichità le due isole delle Cicladi erano legate da rapporti commerciali.",
           "d": "2026-12-30",
           "u": "https://lovesantorini.eu/it/notizie/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
           "i": "https://lovesantorini.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Auto ferma e salita gratuita: il borgo a 2.100 metri che guarda il Cervino",
-          "s": "A 2.100 metri un villaggio italiano si raggiunge lasciando l'auto e salendo con un ascensore gratuito, con il Cervino davanti agli occhi.",
-          "d": "2026-12-29",
-          "u": "https://lovecervinia.eu/notizie/auto-ferma-e-salita-gratuita-il-borgo-a-2-100-metri-che-guarda-il-cerv/",
-          "i": "https://lovecervinia.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -613,19 +613,27 @@
         },
         {
           "p": "lovegarda",
-          "t": "Lonato aspetta la Fiera con una serata di spettacolo gratuita",
-          "s": "Sabato 9 gennaio 2027 il Palazzetto dello Sport ospita la 25ª edizione del Gran Galà Show, tra comicità, musica e danza. Ingresso libero.",
+          "t": "San Felice del Benaco, aree verdi destinate a parcheggio: documenti consultabili",
+          "s": "Fino al 12 gennaio 2027 si possono esaminare la delibera e gli atti tecnici sul cambio di destinazione di alcune aree, in Comune o online.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/notizie/lonato-aspetta-la-fiera-con-una-serata-di-spettacolo-gratuita/",
+          "u": "https://lovegarda.eu/notizie/san-felice-del-benaco-aree-verdi-destinate-a-parcheggio-documenti-cons/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Bornato, organo, tromba e voci liriche nel primo weekend del 2027",
-          "s": "Domenica 3 gennaio alle 15:30 la chiesa di San Bartolomeo a Bornato ospita un concerto gratuito della rassegna Voci dalle Pievi.",
+          "t": "Iseo, storie e creatività per i più piccoli nel segno del Natale",
+          "s": "A Iseo una proposta natalizia per bambini unisce letture e un laboratorio. Ecco cosa verificare prima di partecipare.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/notizie/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/notizie/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Alto Lario, il vecchio mulino di Dosso del Liro punta a tornare a macinare",
+          "s": "Parte un progetto di recupero del Mulino del Dosso, con il sostegno di Regione Lombardia. In futuro sono previste visite, laboratori e dimostrazioni di macinatura.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/notizie/alto-lario-il-vecchio-mulino-di-dosso-del-liro-punta-a-tornare-a-macin/",
+          "i": "https://lovecomo.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -668,6 +676,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "Parco di La Maddalena, tra il bilancio di un anno e le attese per il 2027",
+          "s": "A fine dicembre Rosanna Giudice ripercorre il 2026 del Parco Nazionale di La Maddalena e rivolge lo sguardo all'anno che sta per iniziare.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/notizie/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Traffico e parcheggi a Cortina: le feste accendono il confronto",
           "s": "Code e auto in sosta ovunque nei giorni di grande affluenza. L'opposizione critica la programmazione, il Comune non vede criticità particolari.",
@@ -684,12 +700,20 @@
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "Como e Brunate, dal 2027 cambia chi porta l'acqua: i nuovi numeri utili",
-          "s": "Dal 1° gennaio 2027 Como Acqua gestirà l'acquedotto di Como e Brunate. Nessun nuovo contratto per gli utenti, ma nuovi riferimenti per guasti e assistenza.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/notizie/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovetenerife",
+          "t": "Autostrada del Nord, al via gli scavi per la terza corsia",
+          "s": "A Tenerife sono cominciati i movimenti di terra per aggiungere una terza corsia all'autostrada del Nord, la TF-5.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/it/notizie/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Memoria a Formentera: tornano i nomi di cinque vittime del franchismo",
+          "s": "Florián, due uomini di nome Francisco, Eduardo e Gabriel: sono le cinque vittime della repressione franchista identificate a Formentera.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/it/notizie/memoria-a-formentera-tornano-i-nomi-di-cinque-vittime-del-franchismo/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
@@ -717,53 +741,37 @@
         },
         {
           "p": "lovecapri",
-          "t": "Capodanno di cinema a Capri: Assayas premiato da Martone, Venier assente",
-          "s": "Mara Venier dà forfait a Capri Hollywood a causa della febbre. Il 1° gennaio Mario Martone premierà Olivier Assayas.",
+          "t": "Malkovich e Jeon Do-yeon, i premi di Capri nel segno del talento",
+          "s": "L'isola rende omaggio ai due interpreti. Riotta mette l'accento sul valore del talento umano di fronte all'intelligenza artificiale.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/notizie/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/notizie/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Musica e solidarietà a Taormina: la banda di Mazzeo suona per l'Unicef",
-          "s": "Al Palazzo dei Congressi il concerto di fine anno della banda di Mazzeo, un appuntamento che sostiene l'Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/notizie/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Befana a Porto Cervo tra le note dei Beatles e i burattini",
-          "s": "Per la festa dell'Epifania Porto Cervo accosta il nome dei Beatles ai burattini di Nadia Imperio.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/notizie/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "La Thuile, previsti fino a 80 cm di neve entro sabato",
-          "s": "Le previsioni annunciano neve sulle Alpi fino al 2 gennaio, con accumuli molto diversi: abbondanti a La Thuile, nulli a Limone.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/notizie/la-thuile-previsti-fino-a-80-cm-di-neve-entro-sabato/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         }
       ],
       "de": [
         {
           "p": "lovegarda",
-          "t": "Desenzano warnt: Luftballons der Charge A7005-36 nicht verwenden",
-          "s": "In Luftballons einer bestimmten Charge wurden Nitrosamine gemeldet. Die Gemeinde bittet vor allem Familien, Schulen und Kindereinrichtungen, ihre Bestände zu prüfen.",
+          "t": "Trentino und Südtirol: Viele Autos und Motorräder sind 2027 von der Kfz-Steuer befreit",
+          "s": "Die Einigung mit dem Staat steht: Befreit wird ein Fahrzeug pro Person, für Autos gilt eine Leistungsgrenze.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/de/news/palloncini-da-controllare-a-desenzano-il-lotto-segnalato-e-a7005-36/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/de/news/auto-e-moto-in-trentino-e-alto-adige-nel-2027-molti-non-pagheranno-il/",
+          "i": "https://lovegarda.eu/img/hero-2.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Cologne und der Monte Orfano: Geschichte und Wanderwege in der Franciacorta",
-          "s": "Ein Adelspalast, die Piazza mit der Pfarrkirche und Panoramawege auf dem Monte Orfano: Das gibt es in Cologne zu sehen.",
+          "t": "Auszeichnung für eine Schule in Iseo: Istituto Antonietti gewinnt den Premio Mattei",
+          "s": "Das Istituto Antonietti, eine Schule in Iseo, hat den Premio Mattei gewonnen. Eine gute Nachricht aus der Bildungswelt am Iseosee.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/de/news/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/de/news/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Ruderlegende als Trickfilm: Comos Pinakothek zeigt Sinigaglias Geschichte",
+          "s": "Vom 5. bis 31. Januar 2027 läuft in der Städtischen Pinakothek von Como um 16 Uhr ein animierter Kurzfilm über einen Ruderweltmeister und das Gefallenendenkmal.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/de/news/sinigaglia-rivive-in-animazione-a-gennaio-il-corto-in-pinacoteca-a-com/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -822,6 +830,14 @@
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "Silvester auf Capri: Schnellverbindungen übers Meer fallen aus",
+          "s": "Am 31. Dezember sind die schnellen Schiffsverbindungen von und nach Capri eingestellt. Wer reisen muss, sollte seine Fahrt vorab prüfen.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/de/news/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Trulli and homegrown food: a countryside address in Salento",
           "s": "Nine trulli among the fields and a restaurant cooking what it grows: a different way to experience rural Salento.",
@@ -831,11 +847,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Comedy-Abend auf La Maddalena: „Un 30 da ridere“",
-          "s": "Auf La Maddalena steht ein Abend im Zeichen des Humors unter dem Titel „Un 30 da ridere“.",
+          "t": "Gallurese: In Arzachena lebt mit der «Chintina» eine Spracherinnerung auf",
+          "s": "In Arzachena wird die Erinnerung an die Sprache der Gallura durch die «Chintina» wieder lebendig.",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/de/news/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/de/news/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -854,28 +870,44 @@
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Nordautobahn: Erdarbeiten für dritte Spur haben begonnen",
-          "s": "Auf Teneriffa haben die Erdbewegungen für eine dritte Fahrspur auf der Nordautobahn TF-5 begonnen.",
+          "p": "lovelivigno",
+          "t": "Winter in Livigno: Probefahrten mit Geely geplant",
+          "s": "Die Automarke ist in der Saison 2026-2027 offizieller Partner von Livigno Next. Vorgesehen sind Testfahrten und die Initiative Rompi il ghiaccio.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/de/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovelivigno.eu/de/news/inverno-a-livigno-arrivano-le-prove-su-strada-con-geely/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "Jahreswechsel am Comer See: Wolken, etwas Regen und Schnee in den Bergen",
-          "s": "Von Silvester bis 2. Januar bleibt es wechselhaft, in den Bergen kann es schneien. Am Sonntag, 3. Januar, stehen die Chancen auf Sonne besser.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/de/news/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovecourmayeur",
+          "t": "COPD: kostenlose Kontrollen in Morgex und drei weiteren Orten",
+          "s": "Der örtliche Gesundheitsdienst begleitet Menschen mit COPD, die der Hausarzt auswählt. Pflegetermine, Lungenfunktionstests und ärztliche Beurteilungen sind kostenlos.",
+          "d": "2026-12-31",
+          "u": "https://lovecourmayeur.eu/de/news/bronchite-cronica-ostruttiva-a-morgex-e-in-valle-un-percorso-gratuito/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Capri ehrt Malkovich und Jeon Do-yeon: Talent im Mittelpunkt",
-          "s": "Die Insel würdigt den US-Schauspieler und die südkoreanische Schauspielerin. Riotta betont den Wert menschlichen Talents gegenüber künstlicher Intelligenz.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/de/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "p": "lovecervinia",
+          "t": "Am Fuß des Matterhorns: ein Haus, das zu neuem Leben fand",
+          "s": "Ein Haus, das aus seiner Asche wiedererstanden ist, in einer Bergwelt, in der man an einem Tag in zwei Ländern Ski fahren kann.",
+          "d": "2026-12-31",
+          "u": "https://lovecervinia.eu/de/news/ai-piedi-del-cervino-la-storia-di-una-casa-tornata-a-vivere/",
+          "i": "https://lovecervinia.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Großer Zuspruch für \"Reyes del Mundo\" auf Teneriffa",
+          "s": "Der Besuch von \"Reyes del Mundo\" auf der Insel stieß auf rege Beteiligung.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/de/news/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Feuchtigkeit: Bürgerbüro in Sant Ferran bleibt vorerst zu",
+          "s": "Das Bürgerbüro im Ort Sant Ferran auf Formentera ist wegen Feuchtigkeitsproblemen geschlossen. Ein Termin für die Wiedereröffnung steht noch nicht fest.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/de/news/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
+          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
         },
         {
           "p": "lovetaormina",
@@ -886,44 +918,12 @@
           "i": "https://lovetaormina.eu/img/hero-2.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Tagsüber Ski, abends Fackeln: der 29. Dezember in Livigno",
-          "s": "Viel Betrieb auf den Pisten von Livigno, und am Abend des 29. Dezember steht ein Fackelzug auf dem Programm.",
-          "d": "2026-12-30",
-          "u": "https://lovelivigno.eu/de/news/sci-di-giorno-e-fiaccole-la-sera-il-29-dicembre-di-livigno/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Samstags schulfrei: Courmayeur startet 2027 mit der Fünftagewoche an der Mittelschule",
-          "s": "Unterricht von Montag bis Freitag mit zwei Nachmittagen. Courmayeur beginnt im Schuljahr 2027/2028, Morgex ein Jahr später.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/de/news/scuole-medie-in-valdigne-sabato-libero-courmayeur-apre-la-strada-dal-2/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Diverespai begeistert Kinder und Eltern auf Formentera",
-          "s": "Ende Dezember genießen Familien auf der Insel das Diverespai, und die Kleinen würden am liebsten den ganzen Tag bleiben.",
-          "d": "2026-12-30",
-          "u": "https://loveformentera.eu/de/news/diverespai-conquista-bambini-e-genitori-a-formentera/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Vulkangestein erzählt von altem Handel zwischen Santorin und Naxos",
           "s": "Steine vulkanischen Ursprungs weisen darauf hin, dass die beiden Kykladeninseln in der Antike Handelsbeziehungen pflegten.",
           "d": "2026-12-30",
           "u": "https://lovesantorini.eu/de/news/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
           "i": "https://lovesantorini.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Auto abstellen und gratis hinauf: Ein Dorf auf 2.100 Metern mit Matterhornblick",
-          "s": "Ein italienisches Dorf auf 2.100 Metern erreicht man, indem man das Auto stehen lässt und einen kostenlosen Aufzug mit Blick aufs Matterhorn nimmt.",
-          "d": "2026-12-29",
-          "u": "https://lovecervinia.eu/de/news/auto-ferma-e-salita-gratuita-il-borgo-a-2-100-metri-che-guarda-il-cerv/",
-          "i": "https://lovecervinia.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -935,19 +935,27 @@
         },
         {
           "p": "lovegarda",
-          "t": "Gratis-Showabend in Lonato stimmt auf die große Messe ein",
-          "s": "Am Samstag, 9. Januar 2027, steigt in der Sporthalle die 25. Gran Galà Show mit Comedy, Musik und Tanz. Der Eintritt ist frei.",
+          "t": "San Felice del Benaco: Aus Grünflächen können Parkplätze werden, Unterlagen liegen aus",
+          "s": "Bis zum 12. Januar 2027 können Beschluss und technische Unterlagen zur Umwidmung einiger Flächen im Rathaus oder online eingesehen werden.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/de/news/lonato-aspetta-la-fiera-con-una-serata-di-spettacolo-gratuita/",
+          "u": "https://lovegarda.eu/de/news/san-felice-del-benaco-aree-verdi-destinate-a-parcheggio-documenti-cons/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Orgel, Trompete und Operngesang: Gratiskonzert in Bornato",
-          "s": "Am Sonntag, 3. Januar, um 15:30 Uhr erklingt in der Kirche San Bartolomeo in Bornato ein Konzert der Reihe Voci dalle Pievi bei freiem Eintritt.",
+          "t": "Iseo: Geschichten und Kreatives für Kinder zur Weihnachtszeit",
+          "s": "In Iseo verbindet ein weihnachtliches Angebot für Kinder Lesungen mit einem Workshop. Das sollten Sie vor dem Besuch prüfen.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/de/news/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/de/news/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Oberer Comer See: Alte Mühle in Dosso del Liro soll wieder mahlen",
+          "s": "Die historische Mulino del Dosso wird mit Unterstützung der Region Lombardei instand gesetzt. Später sind Führungen, Workshops und Mahlvorführungen geplant.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/de/news/alto-lario-il-vecchio-mulino-di-dosso-del-liro-punta-a-tornare-a-macin/",
+          "i": "https://lovecomo.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -990,6 +998,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "Nationalpark La Maddalena: Rückblick zum Jahresende und Blick auf 2027",
+          "s": "Ende Dezember zieht Rosanna Giudice Bilanz über das Jahr 2026 im Nationalpark La Maddalena und blickt auf das kommende Jahr.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/de/news/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Staus und Parkplatznot: Streit um den Verkehr in Cortina",
           "s": "Zu den Feiertagen wird es eng auf den Straßen. Die Opposition bemängelt die Planung, die Gemeinde sieht keine besonderen Probleme.",
@@ -1006,12 +1022,20 @@
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "Wasser in Como und Brunate: Ab 2027 neuer Versorger und neue Nummern",
-          "s": "Ab dem 1. Januar 2027 betreibt Como Acqua die Wasserversorgung in Como und Brunate. Neue Verträge sind nicht nötig, doch für Störungen und Kundenservice gelten neue Kontakte.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/de/news/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovetenerife",
+          "t": "Nordautobahn: Erdarbeiten für dritte Spur haben begonnen",
+          "s": "Auf Teneriffa haben die Erdbewegungen für eine dritte Fahrspur auf der Nordautobahn TF-5 begonnen.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/de/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Erinnerung auf Formentera: Fünf Opfer der Franco-Diktatur identifiziert",
+          "s": "Florián, zwei Männer namens Francisco, Eduardo und Gabriel sind die fünf auf Formentera identifizierten Opfer der Franco-Repression.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/de/news/memoria-a-formentera-tornano-i-nomi-di-cinque-vittime-del-franchismo/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
@@ -1039,53 +1063,37 @@
         },
         {
           "p": "lovecapri",
-          "t": "Kino zum Neujahr auf Capri: Martone ehrt Assayas, Mara Venier fehlt",
-          "s": "Mara Venier muss ihre Teilnahme an Capri Hollywood wegen Fieber absagen. Am 1. Januar zeichnet Mario Martone den Regisseur Olivier Assayas aus.",
+          "t": "Capri ehrt Malkovich und Jeon Do-yeon: Talent im Mittelpunkt",
+          "s": "Die Insel würdigt den US-Schauspieler und die südkoreanische Schauspielerin. Riotta betont den Wert menschlichen Talents gegenüber künstlicher Intelligenz.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/de/news/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/de/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Klänge für den guten Zweck: Kapelle aus Mazzeo spielt in Taormina für Unicef",
-          "s": "Im Kongresspalast von Taormina gibt die Musikkapelle aus Mazzeo ihr Jahresabschlusskonzert zur Unterstützung von Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/de/news/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Dreikönig in Porto Cervo: Beatles und Puppenspiel",
-          "s": "Zum Befana-Fest treffen in Porto Cervo der Name der Beatles und die Puppen von Nadia Imperio aufeinander.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/de/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "La Thuile: Bis Samstag sind bis zu 80 cm Neuschnee möglich",
-          "s": "Bis zum 2. Januar soll es in den Alpen schneien, allerdings sehr ungleich: viel in La Thuile, gar nichts in Limone.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/de/news/la-thuile-previsti-fino-a-80-cm-di-neve-entro-sabato/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         }
       ],
       "en": [
         {
           "p": "lovegarda",
-          "t": "Check your balloons: Desenzano flags batch A7005-36",
-          "s": "Nitrosamines have been reported in one batch of balloons. The town council is asking families, schools and childcare facilities in particular to check what they have.",
+          "t": "No road tax in 2027 for many car and motorbike owners in Trentino and South Tyrol",
+          "s": "A deal with the Italian state is in place: the exemption covers one vehicle per person, with a power limit for cars.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/en/news/palloncini-da-controllare-a-desenzano-il-lotto-segnalato-e-a7005-36/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/en/news/auto-e-moto-in-trentino-e-alto-adige-nel-2027-molti-non-pagheranno-il/",
+          "i": "https://lovegarda.eu/img/hero-2.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Cologne and Monte Orfano: history and hiking trails in Franciacorta",
-          "s": "A historic palace, the parish church square and scenic paths on Monte Orfano: what to see in Cologne.",
+          "t": "Iseo school takes home the Mattei Prize",
+          "s": "Istituto Antonietti, a school in the lakeside town of Iseo, has won the Mattei Prize, known in Italian as Premio Mattei.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "A rowing champion in animation: Como's art gallery screens Sinigaglia's story",
+          "s": "From 5 to 31 January 2027, Como's civic art gallery shows an animated short at 4 pm about a world rowing champion and the city's War Memorial.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/en/news/sinigaglia-rivive-in-animazione-a-gennaio-il-corto-in-pinacoteca-a-com/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -1144,6 +1152,14 @@
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "New Year's Eve on Capri: fast boat services come to a halt",
+          "s": "Fast sea links to and from Capri are stopped on 31 December. Anyone who needs to travel should check their crossing before setting out.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/en/news/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Trulli and homegrown food: a countryside address in Salento",
           "s": "Nine trulli among the fields and a restaurant cooking what it grows: a different way to experience rural Salento.",
@@ -1153,11 +1169,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "A night of comedy on La Maddalena with “Un 30 da ridere”",
-          "s": "Comedy takes centre stage on La Maddalena with an evening called “Un 30 da ridere”.",
+          "t": "Gallurese memories come alive in Arzachena with the «Chintina»",
+          "s": "In Arzachena, the memory of the local Gallurese language is being revived through the «Chintina».",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/en/news/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/en/news/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -1176,28 +1192,44 @@
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
-          "p": "lovetenerife",
-          "t": "Earthworks begin for a third lane on Tenerife's northern motorway",
-          "s": "Ground preparation has started in Tenerife to add a third lane to the northern motorway, the TF-5.",
+          "p": "lovelivigno",
+          "t": "Winter in Livigno to feature Geely test drives",
+          "s": "The car brand is an official partner of Livigno Next for the 2026-2027 season. Plans include test drives and an initiative called Rompi il ghiaccio.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovelivigno.eu/en/news/inverno-a-livigno-arrivano-le-prove-su-strada-con-geely/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "New Year on Lake Como: clouds, light rain and mountain snow",
-          "s": "Changeable weather from New Year's Eve to 2 January, with possible snow in the mountains. Sunday 3 January looks brighter.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/en/news/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovecourmayeur",
+          "t": "Free lung check-ups for COPD patients in Morgex and across the valley",
+          "s": "The local health service is following COPD patients selected by their family doctors. Nurse appointments, spirometry tests and medical assessments are free.",
+          "d": "2026-12-31",
+          "u": "https://lovecourmayeur.eu/en/news/bronchite-cronica-ostruttiva-a-morgex-e-in-valle-un-percorso-gratuito/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
-          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "p": "lovecervinia",
+          "t": "Below the Matterhorn, a house that found a second life",
+          "s": "A house that rose from its ashes, in a mountain setting where you can ski in two countries in a single day.",
+          "d": "2026-12-31",
+          "u": "https://lovecervinia.eu/en/news/ai-piedi-del-cervino-la-storia-di-una-casa-tornata-a-vivere/",
+          "i": "https://lovecervinia.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Strong turnout as \"Reyes del Mundo\" comes to Tenerife",
+          "s": "The visit by \"Reyes del Mundo\" to the island drew a successful level of participation.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/news/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Damp shuts the citizen service office in Sant Ferran",
+          "s": "The citizen service office in the village of Sant Ferran, Formentera, is closed because of damp. No reopening date has been given yet.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/news/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
+          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
         },
         {
           "p": "lovetaormina",
@@ -1208,44 +1240,12 @@
           "i": "https://lovetaormina.eu/img/hero-2.jpg"
         },
         {
-          "p": "lovelivigno",
-          "t": "Skiing by day, torches by night: December 29 in Livigno",
-          "s": "Livigno's ski slopes are busy, and a torchlight procession is planned for the evening of Tuesday, December 29.",
-          "d": "2026-12-30",
-          "u": "https://lovelivigno.eu/en/news/sci-di-giorno-e-fiaccole-la-sera-il-29-dicembre-di-livigno/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "No more Saturday classes: Courmayeur leads the switch to a five-day school week",
-          "s": "Lessons will run Monday to Friday with two afternoons at school. Courmayeur starts in the 2027/2028 school year, Morgex a year later.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/en/news/scuole-medie-in-valdigne-sabato-libero-courmayeur-apre-la-strada-dal-2/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Diverespai wins over children and parents in Formentera",
-          "s": "In late December, island families are enjoying Diverespai, and the little ones would happily stay all day.",
-          "d": "2026-12-30",
-          "u": "https://loveformentera.eu/news/diverespai-conquista-bambini-e-genitori-a-formentera/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
           "p": "lovesantorini",
           "t": "Volcanic rock points to old trading ties between Santorini and Naxos",
           "s": "Stones of volcanic origin suggest that the two Cycladic islands were connected by trade in ancient times.",
           "d": "2026-12-30",
           "u": "https://lovesantorini.eu/news/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
           "i": "https://lovesantorini.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Park the car and ride up for free: a village at 2,100 metres facing the Matterhorn",
-          "s": "An Italian village at 2,100 metres is reached by leaving your car and taking a free lift with views of the Matterhorn.",
-          "d": "2026-12-29",
-          "u": "https://lovecervinia.eu/en/news/auto-ferma-e-salita-gratuita-il-borgo-a-2-100-metri-che-guarda-il-cerv/",
-          "i": "https://lovecervinia.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1257,19 +1257,27 @@
         },
         {
           "p": "lovegarda",
-          "t": "A free night of entertainment opens the way to Lonato's fair",
-          "s": "On Saturday 9 January 2027 the sports hall hosts the 25th Gran Galà Show, with comedy, music and dance. Admission is free.",
+          "t": "San Felice del Benaco: green areas may become car parks, documents open to view",
+          "s": "Until 12 January 2027, the council resolution and technical papers on rezoning some areas can be examined at the town offices or online.",
           "d": "2026-12-31",
-          "u": "https://lovegarda.eu/en/news/lonato-aspetta-la-fiera-con-una-serata-di-spettacolo-gratuita/",
+          "u": "https://lovegarda.eu/en/news/san-felice-del-benaco-aree-verdi-destinate-a-parcheggio-documenti-cons/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
         },
         {
           "p": "loveiseo",
-          "t": "Organ, trumpet and opera voices: a free concert in Bornato",
-          "s": "On Sunday 3 January at 3:30 pm, the church of San Bartolomeo in Bornato hosts a free concert in the Voci dalle Pievi series.",
+          "t": "Stories and hands-on fun for children in Iseo this Christmas",
+          "s": "A Christmas offering for children in Iseo combines readings with a workshop. Here is what to check before you go.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Upper Lake Como: an old mountain mill aims to grind again in Dosso del Liro",
+          "s": "The historic Mulino del Dosso is set for restoration with support from the Lombardy Region. Visits, workshops and milling demonstrations are planned for the future.",
+          "d": "2026-12-31",
+          "u": "https://lovecomo.eu/en/news/alto-lario-il-vecchio-mulino-di-dosso-del-liro-punta-a-tornare-a-macin/",
+          "i": "https://lovecomo.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemaggiore",
@@ -1312,6 +1320,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "La Maddalena National Park: looking back on the year and ahead to 2027",
+          "s": "In late December, Rosanna Giudice reviews 2026 at La Maddalena National Park and turns her attention to the coming year.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/en/news/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Jams and scarce parking: Cortina debates holiday traffic",
           "s": "Roads are crowded over the festive season. The opposition blames poor planning, while the town administration sees no particular problem.",
@@ -1328,12 +1344,20 @@
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "New water operator for Como and Brunate from 2027: numbers to save",
-          "s": "From 1 January 2027, Como Acqua will run the water supply in Como and Brunate. No new contract is needed, but there are new contacts for faults and customer service.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/en/news/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
+          "p": "lovetenerife",
+          "t": "Earthworks begin for a third lane on Tenerife's northern motorway",
+          "s": "Ground preparation has started in Tenerife to add a third lane to the northern motorway, the TF-5.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Formentera remembers: five victims of the Franco regime identified",
+          "s": "Florián, two men named Francisco, Eduardo and Gabriel are the five victims of Francoist repression identified in Formentera.",
+          "d": "2026-12-31",
+          "u": "https://loveformentera.eu/news/memoria-a-formentera-tornano-i-nomi-di-cinque-vittime-del-franchismo/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
@@ -1361,35 +1385,11 @@
         },
         {
           "p": "lovecapri",
-          "t": "New Year cinema on Capri: Martone to honour Assayas as Venier drops out",
-          "s": "A fever keeps Mara Venier away from Capri Hollywood. On 1 January, Mario Martone will present an award to Olivier Assayas.",
+          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
+          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/en/news/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Music for children: Mazzeo's band plays for Unicef in Taormina",
-          "s": "The band from Mazzeo holds its end-of-year concert at Taormina's Palazzo dei Congressi in support of Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/en/news/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Epiphany in Porto Cervo: the Beatles meet puppets",
-          "s": "For the Befana holiday, Porto Cervo pairs the name of the Beatles with Nadia Imperio's puppets.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/en/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Up to 80 cm of snow possible in La Thuile by Saturday",
-          "s": "Snow is forecast in the Alps until 2 January, but very unevenly: plenty in La Thuile and none at all in Limone.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/en/news/la-thuile-previsti-fino-a-80-cm-di-neve-entro-sabato/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         }
       ]
     }
