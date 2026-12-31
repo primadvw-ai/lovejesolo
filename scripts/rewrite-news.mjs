@@ -219,7 +219,7 @@ async function main() {
   if (quota <= 0) { log(`quota del giorno raggiunta (${todayCount}/${PER_DAY}).`); return; }
 
   // PATCH2: le notizie scartate dal filtro troppo severo del 30-31/12 tornano valutabili
-  const reconsider = (d) => d.skipped && !d.failed && !d.reason && d.day >= '2026-12-30' && d.day <= '2026-12-31';
+  const reconsider = (d) => d.skipped && !d.failed && (!d.reason || d.reason === 'scelta') && d.day >= '2026-12-30' && d.day <= '2026-12-31'; // PATCH3
   const seenUrls = new Set(done.items.filter((d) => (!d.failed || d.skipped) && !reconsider(d)).map((d) => d.url));
   const recentTitles = done.items.slice(-120).filter((d) => !reconsider(d)).map((d) => d.title);
   // Titoli dei nostri articoli degli ultimi 5 giorni: servono a evitare doppioni da fonti diverse
@@ -241,9 +241,10 @@ async function main() {
   }
   if (!cands.length) { log('nessuna notizia nuova da valutare.'); return; }
 
-  const picked = await choose(cands, quota, published);
+  let picked = await choose(cands, quota, published);
+  if (!picked.length && cands.length) { log('nessuna scelta con elenco: nuovo tentativo'); picked = await choose(cands, quota); }
   // Le notizie scartate non vengono riproposte
-  for (const [i, c] of cands.entries()) if (!picked.includes(i)) done.items.push({ url: c.url, title: c.title, day: today, skipped: true, reason: 'scelta' });
+  for (const [i, c] of cands.entries()) if (!picked.includes(i)) done.items.push({ url: c.url, title: c.title, day: today, skipped: true, reason: 'scartata' });
 
   let n = todayCount;
   for (const i of picked) {
