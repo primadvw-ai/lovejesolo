@@ -242,7 +242,7 @@ async function main() {
   if (!cands.length) { log('nessuna notizia nuova da valutare.'); return; }
 
   let picked = await choose(cands, quota, published);
-  if (!picked.length && cands.length) { log('nessuna scelta con elenco: nuovo tentativo'); picked = await choose(cands, quota); }
+  if (!picked.length && cands.length) { log('nessuna scelta con elenco: nuovo tentativo'); picked = await choose(cands, quota, published.slice(-8)); } // PATCH4
   // Le notizie scartate non vengono riproposte
   for (const [i, c] of cands.entries()) if (!picked.includes(i)) done.items.push({ url: c.url, title: c.title, day: today, skipped: true, reason: 'scartata' });
 
