@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:50:54.323Z",
+ "updated": "2027-01-01T16:40:44.585Z",
  "events": [
   {
    "id": "jesolo-sand-nativity-presepe-di-sabbia-2026-12-17",
@@ -104,6 +104,19 @@
    "url": "https://jesolo.it/eventi/",
    "sourceName": "Jesolo.it",
    "source": "redazione"
+  },
+  {
+   "id": "villaggio-di-natale-apertura-prolungata-2027-01-01",
+   "category": "cultura",
+   "title": "Villaggio di Natale (apertura prolungata)",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "town": "Jesolo",
+   "place": "",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2xTZ2FOX3RQZXluc0RFaXZXZ1hEMGxJR1RrVXNYRXVqM1ZDREJUdDd4dnBaTC1pSkFONzdQR2p4OVpxSEh0ZFJialdieUxINUNEV2F2RXhJclpkZk5ZZzhyT1pLWklzaTRrOEg0dllLVVJ0T2J4RlpLcDlUaFZ4U3hURDBFM1MyZXZ2OXNn?oc=5",
+   "source": "notizie",
+   "sourceName": "Jesolo.it"
   },
   {
    "id": "jesolo-spirituals-joy-singers-2027-01-02",
