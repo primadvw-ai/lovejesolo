@@ -87,7 +87,8 @@ async function pickModel() {
 async function ask(system, user, maxTokens = 3000, schema = null, _try = 0) {
   // Con uno schema la risposta arriva come chiamata di strumento: JSON sempre valido.
   const body = { model: await pickModel(), max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] };
-  if (schema) { body.tools = [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }]; body.tool_choice = _try ? { type: 'tool', name: 'rispondi' } : { type: 'auto' }; body.system += '\nRispondi esclusivamente chiamando lo strumento "rispondi".'; }
+  if (schema && !_try) { body.tools = [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }]; body.tool_choice = { type: 'auto' }; body.system += '\nRispondi esclusivamente chiamando lo strumento "rispondi".'; } // PATCH5
+  else if (schema) body.system += '\nRispondi solo con un oggetto JSON valido, senza altro testo, conforme a questo schema: ' + JSON.stringify(schema); // PATCH5: 'tool' forzato non supportato dal modello
   const j = await api('messages', body);
   const tool = (j.content || []).find((c) => c.type === 'tool_use');
   if (tool) return tool.input;
