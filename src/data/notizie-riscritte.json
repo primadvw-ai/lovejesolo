@@ -1283,50 +1283,6 @@
  ],
  "events": [
   {
-   "title": "Capodanno in piazza con musica, fuochi e 800 droni",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Jesolo",
-   "place": "Piazza Kennedy, ore 23:00",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmlxaTNIbzRib21OMzFhcW12RXlWTV9reFgwRFg4b2hKZ1hqa3ZHbFkxeG0zbThIRjhiVjd5N2ZkbEczR0ZlZkF1Q2JwMXZJYkc0RHMzVFIxaVdqRDhobnFJT1IybFQwOEhkVjJfekx6RFdRa3c2R1ZKdnBDMjJiakdn?oc=5",
-   "source": "notizie",
-   "sourceName": "Padova24Ore"
-  },
-  {
-   "title": "Tuffo di Capodanno in mare per solidarietà",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Jesolo",
-   "place": "",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjh0QnJpejJwSjg5Vk1BTlJqOV9IZG5JSFgxM3pGLWFmOGRERWVqQTllXzJnbm9KZFA1ekVGS0MxQXc4SGJwUUpsVTFoR212ZmM5M1BGaHZ3Y25BRnlEQmREd3NFMGFFV3A3QzNINzh2SHNqeFlOSC0wY0lXZ0VqRGpFeHJULUpVcy1r?oc=5",
-   "source": "notizie",
-   "sourceName": "Veneto Orientale Informazione"
-  },
-  {
-   "title": "Capodanno 2027 a Jesolo: musica, fuochi d'artificio e droni",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Jesolo",
-   "place": "Jesolo",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHYzSmktUzBQall2ekZsMXpsSHlDdHJGNUdMQTg4VUtGbzNfNklLWWJULW1vUmxTdG1UYVhCNjFHMEhLN3ROODNNV2FRSXdjclRUVGZ2S0o3UEhTSmN3UFJLVW5TeUJCUFNCdXhWZ3VtZmFCOFBjR0JZeVdxcEFyS2hTbjQ0X25sRlpWRjZPVTZYMEZzS1BRQVhrR3BUX2tyQ3RTNnhIUnktaDBQbDViaTluRE1rMmxEWWRJcEduU1FjRFg5SThvMHFhSTkxLV93WnBMY3RHeEVqN0lC?oc=5",
-   "source": "notizie",
-   "sourceName": "portale notizie"
-  },
-  {
-   "title": "Tuffo di Capodanno a Jesolo",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Jesolo",
-   "place": "",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbWR1ZEZlNDJ4encyMEc1X1B5UVhfRk5BbHIxUjk2bUFoYVVXZU55UmVOaW1mT2IzTHpSajdFOXdROXdqdDdGbm9nUXBuZzh5SkZZeUdwQjRINHJkakxTOWNYZFBHN2x4ZmVkSHVISUlfbGFfTFE?oc=5",
-   "source": "notizie",
-   "sourceName": "VeneziaToday"
-  },
-  {
    "title": "Camminata della Befana e Miss Befana 2027",
    "start": "2027-01-06",
    "end": "2027-01-06",
@@ -1334,39 +1290,6 @@
    "place": "Piazza Aurora, accreditamento ore 9.00, partenza ore 10.00",
    "sponda": "lido",
    "url": "https://www.veneziatoday.it/eventi/jesolo-la-camminata-della-befana-e-l-elezione-di-miss-befana-2027.html",
-   "source": "notizie",
-   "sourceName": "VeneziaToday"
-  },
-  {
-   "title": "Capodanno a Jesolo tra droni, tuffi e discoteche",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Jesolo",
-   "place": "",
-   "sponda": "lido",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2F6NUZQbnhoY2x2bmpseFZGV1JqdkxGbUZCLVdGRzdyNFM3SkVPNWNXdzFwSnJpVUgya3dsZjBqVHpjNEVITGJ2OHhLajB1MUI3eVZxU2ExUnV0YnJWMmVLVzUweHlGYnliaWh0SE9SQk9RVGtuZ2VtaEROVmQ2OWRDU1MzYWUxU3RFS29oSUVBQzZIMFh3X3JiVS0?oc=5",
-   "source": "notizie",
-   "sourceName": "La Nuova Venezia"
-  },
-  {
-   "title": "Capodanno in Piazza Kennedy con live, fuochi e dj set",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Jesolo Lido",
-   "place": "Piazza Kennedy, dalle 21.30, ingresso libero",
-   "sponda": "lido",
-   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
-   "source": "notizie",
-   "sourceName": "VeneziaToday"
-  },
-  {
-   "title": "Festa di Capodanno e Big Droni Show",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Jesolo Lido",
-   "place": "Piazza Kennedy, dalle 16.00 (droni dalle 18.30), ingresso libero",
-   "sponda": "lido",
-   "url": "https://www.veneziatoday.it/eventi/capodanno-a-jesolo-2026.html",
    "source": "notizie",
    "sourceName": "VeneziaToday"
   },
@@ -1380,6 +1303,17 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2xTZ2FOX3RQZXluc0RFaXZXZ1hEMGxJR1RrVXNYRXVqM1ZDREJUdDd4dnBaTC1pSkFONzdQR2p4OVpxSEh0ZFJialdieUxINUNEV2F2RXhJclpkZk5ZZzhyT1pLWklzaTRrOEg0dllLVVJ0T2J4RlpLcDlUaFZ4U3hURDBFM1MyZXZ2OXNn?oc=5",
    "source": "notizie",
    "sourceName": "Jesolo.it"
+  },
+  {
+   "title": "Jesolo Città del Natale",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "town": "Jesolo",
+   "place": "",
+   "sponda": "lido",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkRyMHNTOHJnaFg0amEzS01QdmhGTUdtNm1Kd1lmQzVEY2pPYUd1V1R4bnRaVzk4STlHWThYT21QSFdjTm1pV0tmZXl5eXRFdjh1R0J4aC1CcldXN1VzandiVjVhR3piamFwNlZHbndpOTQ2cmlkY2V1dFE4WGc1YkFTN05ZaEgtMGNOMlFIY3hEdnBTWGc?oc=5",
+   "source": "notizie",
+   "sourceName": "Veneto Orientale Informazione"
   }
  ],
  "evSeen": [
@@ -1558,6 +1492,14 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xd29nV3Fjd1hhMDlINW0zOTJvNGVsSkt0dU9BQkdqY0lKTWlBTFlXSTUzMEp5S2NLQ0w5aDJpX205VmRISHRkM3g5VFFZUXVrZEYyRGRXVkQ5RmZYM1lIYndQaXFWc2lsVEVIQnZIMmhMWkhaTGc1ZmZzakQ?oc=5",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUpCclhRM0lXVUk5N25FUlJxamhvOUd0NEtocjR1YS1qTl9FNk5BUkJ4VTlxaXM5dTNQRDBxczh1UTVjLVVOZ2ZTN2lNdHhVNWZJd0N1TWVFLW4zbm16ZTUzbGJnZF96cjR0V1lZZU05S3k2ZFhTSzY1bFF4VzdjY085NWFjdkdFYjFUVjByRjdCNFRvNF84R001aw?oc=5",
   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vTUl3aUZGV3RLM2kwRjRwQjR6aDdkUDV5MmlmcUJEY0JubXkyV2FqRkZadElsRUUwby1N?oc=5",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2xTZ2FOX3RQZXluc0RFaXZXZ1hEMGxJR1RrVXNYRXVqM1ZDREJUdDd4dnBaTC1pSkFONzdQR2p4OVpxSEh0ZFJialdieUxINUNEV2F2RXhJclpkZk5ZZzhyT1pLWklzaTRrOEg0dllLVVJ0T2J4RlpLcDlUaFZ4U3hURDBFM1MyZXZ2OXNn?oc=5"
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2xTZ2FOX3RQZXluc0RFaXZXZ1hEMGxJR1RrVXNYRXVqM1ZDREJUdDd4dnBaTC1pSkFONzdQR2p4OVpxSEh0ZFJialdieUxINUNEV2F2RXhJclpkZk5ZZzhyT1pLWklzaTRrOEg0dllLVVJ0T2J4RlpLcDlUaFZ4U3hURDBFM1MyZXZ2OXNn?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnJtNWItWkk2VmEtZ0JBUm5vZGJ0MzdObktmR1JST1A1T0wyRU5EcUgtT24yUGlKVzdtWnJzMEpPWDZ3cU1wVkd0TmRLNXhPT1h1XzlUSHBPN1FDYjZVQ2ZZQ0xHNmtEMmVnbzRPN1ZzWHVrN3ZCZDRob1h4aHRTa2c1RDYxZjdHbVdTQmJ5aFBCV3hv?oc=5",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0Q0ZUFPRVVNYk0xUzNwZzBkQS1Od1JjMjRZdGhwSGNnemgxelNkYVFuYnNiU0pHeE9BcFd0OW51a3UyUXhDY19PbnRKVThpaGw4MXRUM0hVc3BKMklpcGU2UDJXb21zcUo3UVFrMHRVUmxQSVhDYkFhLTREdDRKZzc3Tkd2N010QWpTdHY3T253Z3hXSV9EajRRTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkRyMHNTOHJnaFg0amEzS01QdmhGTUdtNm1Kd1lmQzVEY2pPYUd1V1R4bnRaVzk4STlHWThYT21QSFdjTm1pV0tmZXl5eXRFdjh1R0J4aC1CcldXN1VzandiVjVhR3piamFwNlZHbndpOTQ2cmlkY2V1dFE4WGc1YkFTN05ZaEgtMGNOMlFIY3hEdnBTWGc?oc=5",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWlnR19EREliOEtwNWd2MnFJeHplSzhZeXVfM0dhLUh2SUl0Wnd6UnVrVXktTk5JSW9QOHR5SE51R1hYVDVIRFpOdlVIS3pldEJ0eElDcGUxX2RRMGNidlFIYy1CZW04UFROLUJFdkptVVlrQzV2SmZUQnBpMmRSQg?oc=5",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nUzBwU1FTM2wtVVFoOHhabUJsd004a2JpeGl4U1RXMUNMenpxa3hUUkROazV4TmRsSVVLclBCT05hU25OSy1YNkpjWEtMaDAyQ0tXa3dWQkNld3dsbWlSN01RVDdBaWxSTHo3YjY0R0I?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMXh0WjNnWG5lTk1KMjdHYWpZQjRjbWphNUUwUmNlMWFPRmp2REVKQTlOUnppUF9QUW9ENnAwRENOeHFMTUp4dFJCVl9qX0xTYkc4dTg3ZUh1TmN4dTlhX1lWQWQ2blZtSTdZREg3TkpoUUJtcEE1T0lSZ2JWd3dyUUg4Y19fV3A4bllSdy1lcFpzdjNqMkxrbmcwbHJiTXpnRm9pNEhoVXliNGRwUFQ2UVdBY2R0RkpPalJoUXVDWHAySnFGMEhYNk1wTU1XelRlaW1OdGEzZ3c0cTE1Z0FDadIB5gFBVV95cUxORU5mME92YUhNc2dTclZmQnoyRUlYMEsxeVJQVGpiRVFNR0pqRnRrMmRabkhiVFBaM3ZNU2RqM3ZDNFVNZE1xdzRfVWhsUmROQlhibkVkeFJYXzZmMHVybHBLdGVQWVBmTVdtNDdIRHdyNHJadUR0LUk0dkVYRzZvaVNkNmtXUEJjY3I3TWZDeE1WTFFHUWk5OUJybHFvWjFMWUw3WlBWRWZTaDE5RS1laWNTWWY3c0M1VERGY3pweUFNMmViZ2NONDdQR2V0MjFyczdoZ0VYYkk5VVgzQndzYU1QN3U4Zw?oc=5",
+  "https://www.veneziatoday.it/eventi/concerti-venezia-provincia-2027.html",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOE53MHNSeXE1WlRybE9RbXljVTFGN1ZCa2dFdUwzczhFb2czQ0JnSW9wN1lPZ2lHeV9abTVmbGNLOGxEWmdRb3d1WmI0M1MtNHFWU0RJMWNsSWNpRHZ4ZFhaR0NxLWFMV3RMeVAxeWRzb0s3RkVua2M0dTA3RkpuTWdrVUFWSm9vWGV6WFVRSQ?oc=5"
  ]
 }
