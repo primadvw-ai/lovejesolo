@@ -45,8 +45,8 @@ function pickImage(town, sponda, n) {
 /* ---------- Utilità ---------- */
 const romeDate = (d = new Date()) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' }).format(d);
 function slug(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70).replace(/-$/, ''); }
-const words = (s) => new Set(slug(s).split('-').filter((w) => w.length > 3));
-function similar(a, b) { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let i = 0; for (const w of A) if (B.has(w)) i++; return i / Math.min(A.size, B.size); }
+const words = (s) => new Set(String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 3)); // lettere di ogni alfabeto (greco incluso)
+function similar(a, b) { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let i = 0; for (const w of A) if (B.has(w)) i++; const k = Math.min(A.size, B.size); if (k < 2) return A.size === B.size && i === k ? 1 : 0; return i / k; }
 const noDash = (s) => String(s ?? '').replace(/\s*[—–]\s*/g, ', ').replace(/,\s*,/g, ',');
 const yq = (s) => JSON.stringify(noDash(s));
 async function readJson(u, fb) { try { return JSON.parse(await readFile(u, 'utf8')); } catch { return fb; } }
@@ -84,17 +84,18 @@ async function pickModel() {
   if (!MODEL) throw new Error('nessun modello disponibile');
   return MODEL;
 }
-async function ask(system, user, maxTokens = 3000, schema = null) {
+async function ask(system, user, maxTokens = 3000, schema = null, _try = 0) {
   // Con uno schema la risposta arriva come chiamata di strumento: JSON sempre valido.
   const body = { model: await pickModel(), max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] };
-  if (schema) { body.tools = [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }]; body.tool_choice = { type: 'auto' }; body.system += '\nRispondi esclusivamente chiamando lo strumento "rispondi".'; }
+  if (schema) { body.tools = [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }]; body.tool_choice = _try ? { type: 'tool', name: 'rispondi' } : { type: 'auto' }; body.system += '\nRispondi esclusivamente chiamando lo strumento "rispondi".'; }
   const j = await api('messages', body);
   const tool = (j.content || []).find((c) => c.type === 'tool_use');
   if (tool) return tool.input;
   const text = (j.content || []).map((c) => c.text || '').join('');
   const m = text.match(/\{[\s\S]*\}/);
-  if (!m) throw new Error('risposta senza JSON');
-  return JSON.parse(m[0]);
+  if (m) { try { return JSON.parse(m[0]); } catch {} }
+  if (_try < 2) { log('risposta senza JSON: nuovo tentativo'); return ask(system, user, maxTokens, schema, _try + 1); }
+  throw new Error('risposta senza JSON');
 }
 
 const VERSION = { type: 'object', properties: { title: { type: 'string' }, summary: { type: 'string' }, body: { type: 'string', description: 'paragrafi separati da una riga vuota' } }, required: ['title', 'summary', 'body'] };
